@@ -1,0 +1,2001 @@
+District,Soil_Type,Season,Rainfall,Temperature,pH,Nitrogen,Phosphorus,Potassium,Organic_Carbon
+Madurai,Sandy,Zaid (Summer),51.7,35.0,6.63,Low,Low,Low,Low
+Pudukkottai,Black Soil,Kharif (Monsoon),708.7,25.5,8.46,Low,Medium,Medium,Low
+Virudhunagar,Sandy,Zaid (Summer),14.3,36.9,6.54,Medium,Low,Medium,Medium
+Virudhunagar,Black Soil,Kharif (Monsoon),879.5,33.0,8.31,Medium,Medium,Medium,Medium
+Namakkal,Clay,Kharif (Monsoon),430.0,34.5,7.68,Low,Low,High,Low
+Viluppuram,Sandy,Zaid (Summer),59.0,38.1,5.09,Low,Medium,Low,Low
+Ramanathapuram,Alluvial,Zaid (Summer),56.6,31.8,6.51,High,High,Medium,High
+Tiruchirappalli,Black Soil,Rabi (Winter),91.1,25.7,7.03,Medium,High,High,Medium
+Cuddalore,Sandy,Kharif (Monsoon),986.9,31.6,5.03,Medium,Low,Low,Medium
+Tiruchirappalli,Loamy,Zaid (Summer),33.5,36.9,6.45,High,Low,Medium,High
+Cuddalore,Sandy,Rabi (Winter),147.3,29.1,6.01,Low,Medium,Low,Low
+Tenkasi,Loamy,Zaid (Summer),4.1,36.1,7.13,High,Medium,Medium,High
+Dharmapuri,Red Soil,Rabi (Winter),70.2,21.1,5.56,Medium,Medium,High,Medium
+Ramanathapuram,Sandy,Rabi (Winter),163.5,23.6,6.12,Medium,Low,Low,Medium
+Dindigul,Sandy,Kharif (Monsoon),510.3,33.8,5.23,Medium,Low,Low,Medium
+Virudhunagar,Clay,Kharif (Monsoon),798.6,28.6,7.86,Low,Medium,High,Low
+Perambalur,Black Soil,Kharif (Monsoon),787.0,34.9,7.47,Low,Medium,High,Low
+Kancheepuram,Sandy,Rabi (Winter),79.9,26.3,5.0,Medium,Low,Low,Medium
+Salem,Loamy,Rabi (Winter),188.3,25.3,6.7,Medium,Low,Low,Medium
+Chennai,Sandy,Kharif (Monsoon),726.9,25.3,5.65,Medium,Low,Low,Medium
+Kanyakumari,Black Soil,Kharif (Monsoon),602.1,27.8,6.7,Low,High,High,Low
+Kanyakumari,Sandy,Kharif (Monsoon),371.6,27.9,6.99,Medium,Low,Medium,Medium
+Tiruppur,Sandy,Kharif (Monsoon),343.9,34.5,6.25,Low,Low,Low,Low
+Tenkasi,Black Soil,Zaid (Summer),59.6,35.3,6.76,Low,High,High,Low
+Dharmapuri,Sandy,Kharif (Monsoon),938.8,28.6,6.04,Medium,Medium,Medium,Medium
+Kancheepuram,Red Soil,Kharif (Monsoon),742.8,31.7,6.67,Medium,Low,Medium,Medium
+Namakkal,Black Soil,Rabi (Winter),95.4,29.5,8.28,Low,High,High,Low
+Viluppuram,Black Soil,Zaid (Summer),36.4,30.8,7.31,Low,High,Medium,Low
+Namakkal,Alluvial,Rabi (Winter),191.9,24.7,6.38,Medium,Medium,Medium,Medium
+Theni,Loamy,Rabi (Winter),63.1,23.5,6.86,Medium,Medium,Medium,Medium
+Erode,Clay,Rabi (Winter),171.7,20.1,8.4,Medium,Low,High,Medium
+Chennai,Sandy,Kharif (Monsoon),416.0,32.5,5.79,Low,Low,Low,Low
+Thiruvallur,Alluvial,Zaid (Summer),78.6,35.1,6.23,Medium,Medium,Medium,Medium
+Kallakurichi,Sandy,Rabi (Winter),123.3,23.9,5.15,Low,Low,Medium,Low
+Kallakurichi,Red Soil,Kharif (Monsoon),391.8,28.4,5.93,Medium,Low,Medium,Medium
+Tiruvannamalai,Alluvial,Kharif (Monsoon),710.6,29.2,7.4,Medium,High,Medium,Medium
+Chennai,Black Soil,Zaid (Summer),45.1,35.0,7.99,Low,High,High,Low
+Pudukkottai,Clay,Rabi (Winter),164.9,23.6,7.06,Low,Medium,High,Low
+Theni,Clay,Kharif (Monsoon),364.0,29.8,8.15,Low,Low,High,Low
+Tiruvannamalai,Red Soil,Rabi (Winter),79.9,27.4,5.99,Low,Medium,Medium,Low
+Ariyalur,Black Soil,Zaid (Summer),62.8,31.5,7.49,Medium,Medium,High,Medium
+Ranipet,Alluvial,Zaid (Summer),10.3,32.0,6.02,Medium,Medium,Medium,Medium
+Coimbatore,Sandy,Rabi (Winter),71.9,29.6,5.25,Low,Low,Medium,Low
+The Nilgiris,Alluvial,Kharif (Monsoon),714.3,27.4,7.61,Medium,Medium,Low,Medium
+Mayiladuthurai,Black Soil,Rabi (Winter),148.0,23.3,6.92,Low,Medium,High,Low
+Thiruvarur,Black Soil,Kharif (Monsoon),636.8,31.7,7.44,Medium,High,High,Medium
+Tiruchirappalli,Black Soil,Zaid (Summer),8.1,30.0,8.03,Low,High,Medium,Low
+Mayiladuthurai,Loamy,Zaid (Summer),86.6,34.9,6.76,Medium,Low,Low,Medium
+The Nilgiris,Red Soil,Kharif (Monsoon),843.5,30.1,6.44,Low,Low,Medium,Low
+Chengalpattu,Alluvial,Kharif (Monsoon),927.8,26.9,7.18,High,Medium,Medium,High
+Kanyakumari,Loamy,Zaid (Summer),67.7,30.9,6.8,High,Medium,Low,High
+Tiruvannamalai,Clay,Zaid (Summer),96.1,37.1,7.8,Medium,Medium,Medium,Medium
+Tirunelveli,Loamy,Kharif (Monsoon),755.1,30.2,7.26,High,Low,Low,High
+Tirunelveli,Loamy,Kharif (Monsoon),952.1,30.9,6.83,High,Medium,Medium,High
+Madurai,Black Soil,Kharif (Monsoon),702.7,30.1,7.29,Medium,Medium,High,Medium
+Chennai,Alluvial,Rabi (Winter),139.2,24.0,6.29,Medium,High,Medium,Medium
+Tirunelveli,Alluvial,Rabi (Winter),131.4,22.7,6.57,High,High,Medium,High
+Madurai,Clay,Rabi (Winter),64.6,22.5,7.37,Medium,Low,Medium,Medium
+Theni,Black Soil,Kharif (Monsoon),629.1,25.3,6.9,Medium,High,High,Medium
+Thoothukudi,Red Soil,Rabi (Winter),186.7,29.1,6.96,Low,Low,Medium,Low
+Thiruvarur,Loamy,Rabi (Winter),56.4,23.6,7.09,High,Low,Low,High
+Sivaganga,Sandy,Zaid (Summer),18.0,39.9,5.11,Medium,Medium,Medium,Medium
+Theni,Alluvial,Rabi (Winter),176.1,28.5,6.6,Medium,High,Medium,Medium
+Thoothukudi,Sandy,Rabi (Winter),102.6,21.7,5.67,Low,Low,Low,Low
+The Nilgiris,Sandy,Rabi (Winter),135.7,27.6,5.73,Low,Low,Medium,Low
+Ariyalur,Clay,Rabi (Winter),166.6,26.5,7.74,Medium,Low,High,Medium
+Thiruvarur,Sandy,Zaid (Summer),93.7,36.9,6.94,Low,Low,Low,Low
+Tenkasi,Red Soil,Kharif (Monsoon),497.1,30.1,5.66,Low,Low,Medium,Low
+Salem,Clay,Zaid (Summer),45.5,35.1,7.41,Medium,Medium,Medium,Medium
+Salem,Alluvial,Rabi (Winter),194.4,27.6,6.44,High,Medium,Low,High
+Virudhunagar,Clay,Zaid (Summer),17.4,38.5,8.34,Low,Low,High,Low
+Coimbatore,Alluvial,Kharif (Monsoon),775.1,32.6,7.08,High,High,Medium,High
+Ramanathapuram,Black Soil,Zaid (Summer),88.9,35.4,7.24,Medium,High,High,Medium
+Tiruppur,Loamy,Kharif (Monsoon),311.0,31.3,7.29,Medium,Low,Medium,Medium
+Namakkal,Clay,Rabi (Winter),99.5,20.9,8.34,Medium,Low,Medium,Medium
+Nagapattinam,Black Soil,Zaid (Summer),93.0,32.5,7.75,Low,Medium,High,Low
+Ranipet,Clay,Rabi (Winter),188.1,22.4,8.07,Medium,Medium,High,Medium
+The Nilgiris,Red Soil,Zaid (Summer),12.0,34.1,6.75,Medium,Low,High,Medium
+The Nilgiris,Black Soil,Zaid (Summer),16.9,31.9,7.33,Low,Medium,High,Low
+Thoothukudi,Sandy,Kharif (Monsoon),391.4,32.7,5.5,Low,Medium,Medium,Low
+Namakkal,Clay,Rabi (Winter),104.5,21.6,7.31,Low,Low,Medium,Low
+Krishnagiri,Sandy,Kharif (Monsoon),982.3,29.6,5.58,Medium,Low,Low,Medium
+Tiruchirappalli,Black Soil,Kharif (Monsoon),650.4,28.2,7.78,Medium,High,High,Medium
+Kanyakumari,Black Soil,Rabi (Winter),100.5,28.3,6.97,Low,Medium,High,Low
+Tirunelveli,Red Soil,Kharif (Monsoon),615.4,27.8,5.93,Low,Medium,Medium,Low
+Pudukkottai,Red Soil,Zaid (Summer),80.8,32.7,6.13,Low,Low,Medium,Low
+Kancheepuram,Clay,Zaid (Summer),38.7,34.5,7.11,Low,Medium,High,Low
+Tiruppur,Loamy,Rabi (Winter),150.8,21.6,6.73,High,Medium,Medium,High
+The Nilgiris,Clay,Rabi (Winter),159.9,27.8,7.42,Low,Low,High,Low
+Thiruvallur,Clay,Rabi (Winter),129.1,26.2,7.65,Low,Low,High,Low
+Tirupathur,Sandy,Rabi (Winter),101.9,24.7,5.54,Medium,Medium,Medium,Medium
+Salem,Loamy,Rabi (Winter),53.6,28.4,6.06,Medium,Low,Low,Medium
+The Nilgiris,Clay,Kharif (Monsoon),946.1,33.5,8.28,Low,Low,High,Low
+Perambalur,Clay,Rabi (Winter),107.7,23.1,8.49,Low,Low,Medium,Low
+Ramanathapuram,Clay,Zaid (Summer),63.5,38.3,8.07,Low,Medium,Medium,Low
+Perambalur,Red Soil,Zaid (Summer),85.0,38.6,6.72,Low,Medium,Medium,Low
+Dindigul,Clay,Rabi (Winter),145.5,24.1,8.36,Low,Low,High,Low
+Dindigul,Clay,Kharif (Monsoon),715.9,33.7,8.3,Low,Low,High,Low
+Chengalpattu,Clay,Rabi (Winter),120.8,24.1,7.09,Low,Low,High,Low
+Thiruvarur,Alluvial,Zaid (Summer),45.0,36.0,7.07,High,Medium,Medium,High
+Cuddalore,Red Soil,Zaid (Summer),2.5,35.5,6.85,Medium,Medium,Medium,Medium
+Thiruvallur,Red Soil,Rabi (Winter),122.3,20.3,5.74,Medium,Low,Medium,Medium
+Tirupathur,Alluvial,Kharif (Monsoon),761.3,33.7,6.12,High,Medium,Medium,High
+Perambalur,Red Soil,Rabi (Winter),50.3,29.7,6.2,Low,Medium,High,Low
+Salem,Black Soil,Rabi (Winter),175.8,24.7,8.24,Low,High,High,Low
+Erode,Loamy,Zaid (Summer),10.3,38.6,6.21,Medium,Low,Medium,Medium
+Mayiladuthurai,Loamy,Rabi (Winter),113.7,26.2,6.28,Medium,Medium,Low,Medium
+Tiruchirappalli,Loamy,Zaid (Summer),2.8,36.1,6.09,High,Low,Low,High
+Kanyakumari,Sandy,Rabi (Winter),94.8,26.8,6.55,Medium,Medium,Low,Medium
+Kallakurichi,Alluvial,Zaid (Summer),88.6,33.6,6.13,High,High,Low,High
+Viluppuram,Sandy,Rabi (Winter),76.7,20.2,6.79,Low,Low,Medium,Low
+Erode,Sandy,Zaid (Summer),29.5,30.1,6.62,Low,Low,Low,Low
+Viluppuram,Alluvial,Rabi (Winter),91.6,29.1,6.92,Medium,High,Medium,Medium
+Kallakurichi,Black Soil,Zaid (Summer),22.5,31.1,7.72,Low,High,High,Low
+Kanyakumari,Loamy,Zaid (Summer),65.3,36.4,6.52,Medium,Low,Low,Medium
+Cuddalore,Alluvial,Rabi (Winter),157.4,28.2,6.57,High,High,Medium,High
+Ariyalur,Alluvial,Kharif (Monsoon),578.3,31.1,7.47,Medium,High,Low,Medium
+Thanjavur,Alluvial,Kharif (Monsoon),711.8,32.5,6.49,High,Medium,Low,High
+Tenkasi,Red Soil,Zaid (Summer),75.1,34.6,6.82,Low,Medium,High,Low
+Cuddalore,Loamy,Kharif (Monsoon),832.5,30.5,6.81,Medium,Medium,Low,Medium
+Ariyalur,Loamy,Kharif (Monsoon),561.2,25.1,7.38,Medium,Medium,Low,Medium
+Tiruppur,Clay,Zaid (Summer),72.7,38.6,8.33,Medium,Low,High,Medium
+Sivaganga,Loamy,Kharif (Monsoon),543.7,30.8,6.63,High,Medium,Medium,High
+Ranipet,Red Soil,Rabi (Winter),193.6,24.1,5.84,Medium,Low,High,Medium
+Kancheepuram,Clay,Rabi (Winter),172.7,21.6,7.02,Low,Low,High,Low
+Thiruvallur,Alluvial,Rabi (Winter),76.7,29.8,6.95,High,Medium,Medium,High
+Ranipet,Red Soil,Kharif (Monsoon),729.6,33.8,6.16,Medium,Medium,Medium,Medium
+Tenkasi,Loamy,Rabi (Winter),197.4,22.3,7.12,High,Medium,Medium,High
+Coimbatore,Alluvial,Kharif (Monsoon),904.8,34.1,7.01,High,High,Low,High
+Kallakurichi,Loamy,Rabi (Winter),181.0,21.2,7.17,High,Low,Low,High
+Sivaganga,Alluvial,Kharif (Monsoon),464.9,34.2,6.17,High,Medium,Medium,High
+Erode,Clay,Kharif (Monsoon),421.4,26.9,7.04,Low,Medium,Medium,Low
+Thiruvarur,Red Soil,Rabi (Winter),87.7,20.4,6.3,Low,Medium,High,Low
+Dharmapuri,Alluvial,Zaid (Summer),31.1,31.0,6.48,High,Medium,Low,High
+Ariyalur,Sandy,Rabi (Winter),60.4,22.1,5.68,Medium,Medium,Low,Medium
+Vellore,Red Soil,Kharif (Monsoon),968.1,25.0,6.24,Low,Low,High,Low
+Ramanathapuram,Loamy,Rabi (Winter),109.7,26.1,7.28,High,Low,Low,High
+Kanyakumari,Alluvial,Rabi (Winter),112.6,27.7,7.95,Medium,High,Medium,Medium
+Thoothukudi,Alluvial,Rabi (Winter),85.3,24.4,6.11,High,High,Medium,High
+Ramanathapuram,Loamy,Kharif (Monsoon),534.0,34.3,6.95,High,Low,Medium,High
+Perambalur,Black Soil,Kharif (Monsoon),780.2,33.3,7.46,Low,High,Medium,Low
+Tiruppur,Red Soil,Zaid (Summer),12.7,33.9,6.55,Low,Low,Medium,Low
+Karur,Black Soil,Rabi (Winter),78.1,22.8,8.03,Low,High,High,Low
+Tiruvannamalai,Red Soil,Zaid (Summer),21.2,36.5,6.4,Low,Low,Medium,Low
+Vellore,Loamy,Zaid (Summer),56.5,32.1,7.37,Medium,Medium,Medium,Medium
+Kancheepuram,Alluvial,Zaid (Summer),11.6,40.0,6.55,High,Medium,Low,High
+Ranipet,Black Soil,Rabi (Winter),134.8,22.1,8.21,Low,Medium,Medium,Low
+Viluppuram,Alluvial,Rabi (Winter),177.6,21.5,7.62,High,Medium,Low,High
+Dindigul,Clay,Zaid (Summer),47.4,31.5,7.99,Low,Medium,Medium,Low
+Tirunelveli,Alluvial,Kharif (Monsoon),440.3,25.6,6.24,High,High,Medium,High
+Erode,Alluvial,Rabi (Winter),150.3,24.3,6.51,Medium,Medium,Medium,Medium
+Thiruvarur,Loamy,Zaid (Summer),19.2,39.9,6.35,Medium,Medium,Medium,Medium
+Thiruvarur,Sandy,Kharif (Monsoon),719.3,25.2,5.57,Low,Low,Medium,Low
+Cuddalore,Clay,Zaid (Summer),17.5,38.9,7.82,Low,Medium,High,Low
+Kancheepuram,Black Soil,Rabi (Winter),161.3,23.4,7.32,Low,Medium,High,Low
+Kanyakumari,Black Soil,Rabi (Winter),196.9,30.0,8.31,Medium,Medium,High,Medium
+Ranipet,Black Soil,Zaid (Summer),29.4,35.4,8.36,Medium,Medium,Medium,Medium
+Theni,Clay,Zaid (Summer),27.7,32.2,7.22,Low,Low,High,Low
+Thiruvarur,Red Soil,Rabi (Winter),79.2,22.4,5.81,Low,Low,Medium,Low
+Virudhunagar,Black Soil,Zaid (Summer),85.8,33.7,8.29,Low,Medium,High,Low
+Cuddalore,Red Soil,Rabi (Winter),64.5,21.6,6.38,Low,Low,Medium,Low
+Theni,Alluvial,Zaid (Summer),63.5,31.3,7.71,Medium,High,Medium,Medium
+Krishnagiri,Loamy,Rabi (Winter),141.6,28.4,6.7,High,Medium,Medium,High
+Thiruvarur,Sandy,Rabi (Winter),96.2,29.6,5.41,Medium,Low,Medium,Medium
+Dindigul,Sandy,Kharif (Monsoon),750.8,27.0,5.16,Low,Medium,Low,Low
+Thiruvallur,Sandy,Kharif (Monsoon),776.8,33.3,6.38,Low,Low,Medium,Low
+Perambalur,Clay,Rabi (Winter),148.3,26.1,8.23,Low,Low,High,Low
+Theni,Red Soil,Rabi (Winter),76.6,21.2,6.42,Medium,Low,Medium,Medium
+Thanjavur,Alluvial,Kharif (Monsoon),648.1,30.5,6.55,High,Medium,Medium,High
+Vellore,Black Soil,Zaid (Summer),57.1,31.1,7.05,Medium,Medium,High,Medium
+Sivaganga,Clay,Zaid (Summer),16.4,34.7,7.89,Low,Medium,High,Low
+Karur,Sandy,Kharif (Monsoon),546.4,34.7,5.18,Medium,Low,Medium,Medium
+Namakkal,Alluvial,Kharif (Monsoon),503.1,26.5,6.77,High,Medium,Low,High
+Pudukkottai,Sandy,Zaid (Summer),40.8,38.9,6.27,Low,Medium,Low,Low
+Ariyalur,Black Soil,Kharif (Monsoon),797.2,28.5,7.76,Low,Medium,High,Low
+Erode,Black Soil,Kharif (Monsoon),535.8,29.5,7.34,Low,Medium,High,Low
+Ranipet,Sandy,Kharif (Monsoon),863.2,26.7,5.72,Low,Low,Low,Low
+Cuddalore,Red Soil,Kharif (Monsoon),804.9,31.2,6.84,Medium,Low,High,Medium
+Tenkasi,Clay,Rabi (Winter),141.3,28.5,8.46,Low,Low,High,Low
+Salem,Black Soil,Kharif (Monsoon),437.5,34.5,6.59,Low,Medium,High,Low
+Chengalpattu,Clay,Rabi (Winter),110.5,26.8,7.92,Medium,Low,High,Medium
+Madurai,Sandy,Rabi (Winter),127.7,20.7,5.25,Medium,Low,Medium,Medium
+Tiruchirappalli,Alluvial,Rabi (Winter),116.8,21.6,6.67,High,Medium,Medium,High
+Tiruppur,Alluvial,Kharif (Monsoon),772.3,31.8,7.99,High,Medium,Medium,High
+Tiruppur,Alluvial,Zaid (Summer),15.9,35.0,7.78,High,Medium,Low,High
+Chengalpattu,Black Soil,Rabi (Winter),146.1,24.4,8.42,Medium,High,High,Medium
+Tenkasi,Black Soil,Kharif (Monsoon),505.4,32.7,7.12,Medium,Medium,High,Medium
+Krishnagiri,Black Soil,Kharif (Monsoon),639.8,32.7,8.31,Medium,Medium,High,Medium
+Ranipet,Sandy,Zaid (Summer),33.6,30.6,5.88,Low,Medium,Medium,Low
+Erode,Sandy,Kharif (Monsoon),443.0,27.1,6.35,Low,Low,Low,Low
+Ariyalur,Clay,Kharif (Monsoon),519.6,30.6,8.32,Low,Low,High,Low
+Mayiladuthurai,Clay,Kharif (Monsoon),961.1,31.8,8.1,Low,Low,High,Low
+Perambalur,Clay,Kharif (Monsoon),602.7,25.5,7.82,Low,Medium,High,Low
+Karur,Alluvial,Kharif (Monsoon),864.3,27.4,7.46,High,Medium,Medium,High
+Perambalur,Red Soil,Kharif (Monsoon),806.7,27.3,6.09,Low,Low,Medium,Low
+Theni,Red Soil,Rabi (Winter),166.9,21.3,6.72,Medium,Low,Medium,Medium
+Thiruvallur,Alluvial,Zaid (Summer),68.0,38.0,6.65,High,Medium,Medium,High
+Mayiladuthurai,Sandy,Zaid (Summer),50.6,38.9,5.1,Low,Low,Low,Low
+Coimbatore,Clay,Rabi (Winter),65.6,27.0,8.22,Medium,Low,High,Medium
+Namakkal,Alluvial,Zaid (Summer),73.7,38.4,7.97,Medium,Medium,Low,Medium
+Coimbatore,Black Soil,Kharif (Monsoon),966.7,31.8,8.36,Low,Medium,High,Low
+Coimbatore,Clay,Kharif (Monsoon),454.0,28.9,8.41,Medium,Low,High,Medium
+Kanyakumari,Loamy,Kharif (Monsoon),508.3,33.3,6.14,Medium,Medium,Medium,Medium
+Thanjavur,Sandy,Kharif (Monsoon),939.1,34.6,6.47,Low,Low,Medium,Low
+Tenkasi,Red Soil,Zaid (Summer),43.1,30.4,6.55,Medium,Medium,High,Medium
+Ariyalur,Clay,Kharif (Monsoon),534.4,31.7,8.35,Low,Medium,High,Low
+Ariyalur,Red Soil,Kharif (Monsoon),564.1,31.5,6.38,Low,Low,High,Low
+Viluppuram,Sandy,Kharif (Monsoon),334.4,26.5,5.73,Low,Low,Low,Low
+Tiruppur,Red Soil,Zaid (Summer),23.8,30.8,6.59,Low,Low,High,Low
+Karur,Sandy,Rabi (Winter),107.0,24.5,5.79,Low,Medium,Low,Low
+Kanyakumari,Sandy,Rabi (Winter),92.9,24.2,6.95,Medium,Low,Low,Medium
+Madurai,Clay,Zaid (Summer),23.8,34.5,7.27,Low,Medium,High,Low
+Tiruchirappalli,Clay,Zaid (Summer),14.8,39.2,8.19,Medium,Medium,Medium,Medium
+Kallakurichi,Red Soil,Kharif (Monsoon),476.5,34.7,6.5,Low,Low,Medium,Low
+Mayiladuthurai,Loamy,Kharif (Monsoon),951.0,32.1,6.07,High,Low,Low,High
+Erode,Loamy,Rabi (Winter),87.0,27.3,6.21,High,Low,Medium,High
+Krishnagiri,Clay,Zaid (Summer),4.9,33.4,8.2,Low,Low,High,Low
+Tiruvannamalai,Sandy,Rabi (Winter),157.4,26.1,6.82,Medium,Medium,Low,Medium
+Perambalur,Black Soil,Rabi (Winter),148.5,28.0,7.59,Medium,Medium,High,Medium
+Erode,Alluvial,Rabi (Winter),131.4,25.5,7.85,Medium,Medium,Low,Medium
+Salem,Sandy,Zaid (Summer),38.9,32.0,6.81,Medium,Medium,Medium,Medium
+Pudukkottai,Sandy,Zaid (Summer),54.8,36.9,6.66,Low,Medium,Medium,Low
+Virudhunagar,Clay,Rabi (Winter),177.6,28.7,7.31,Low,Low,High,Low
+Ranipet,Red Soil,Zaid (Summer),95.5,38.1,6.6,Low,Medium,Medium,Low
+Mayiladuthurai,Sandy,Kharif (Monsoon),440.8,27.1,5.33,Low,Low,Low,Low
+Chennai,Clay,Rabi (Winter),195.7,29.8,7.95,Low,Medium,Medium,Low
+Sivaganga,Loamy,Rabi (Winter),67.9,28.1,6.57,High,Medium,Low,High
+Thiruvarur,Clay,Rabi (Winter),94.2,28.5,7.69,Low,Low,High,Low
+Perambalur,Sandy,Kharif (Monsoon),388.0,25.1,5.57,Low,Low,Low,Low
+Karur,Clay,Zaid (Summer),20.1,39.9,7.54,Low,Medium,Medium,Low
+Tirupathur,Black Soil,Rabi (Winter),61.6,30.0,7.4,Low,Medium,High,Low
+Cuddalore,Clay,Zaid (Summer),41.7,36.1,7.24,Medium,Medium,High,Medium
+Coimbatore,Black Soil,Zaid (Summer),23.1,30.1,7.05,Medium,High,High,Medium
+Chengalpattu,Loamy,Rabi (Winter),141.7,29.1,6.09,High,Low,Low,High
+Perambalur,Sandy,Rabi (Winter),75.8,27.3,5.35,Low,Low,Low,Low
+Tiruchirappalli,Alluvial,Rabi (Winter),107.3,28.8,6.96,Medium,High,Medium,Medium
+Coimbatore,Sandy,Zaid (Summer),98.5,35.4,5.06,Low,Low,Medium,Low
+Pudukkottai,Loamy,Rabi (Winter),83.9,25.6,6.31,Medium,Low,Low,Medium
+Dharmapuri,Alluvial,Zaid (Summer),38.8,37.1,6.63,High,Medium,Medium,High
+Thoothukudi,Loamy,Rabi (Winter),87.8,25.4,7.35,Medium,Medium,Low,Medium
+Kallakurichi,Sandy,Zaid (Summer),46.3,36.0,6.53,Low,Low,Low,Low
+Madurai,Sandy,Zaid (Summer),98.1,35.3,5.6,Low,Medium,Low,Low
+Mayiladuthurai,Loamy,Zaid (Summer),33.0,35.8,6.47,Medium,Low,Medium,Medium
+Dindigul,Alluvial,Rabi (Winter),113.9,22.2,7.29,Medium,Medium,Medium,Medium
+Ranipet,Alluvial,Zaid (Summer),44.4,36.1,7.47,High,Medium,Medium,High
+Tiruvannamalai,Black Soil,Kharif (Monsoon),593.3,32.1,8.03,Low,Medium,Medium,Low
+Perambalur,Red Soil,Zaid (Summer),77.0,33.3,5.71,Low,Medium,High,Low
+Krishnagiri,Alluvial,Kharif (Monsoon),712.3,35.0,7.5,High,High,Medium,High
+Ramanathapuram,Clay,Kharif (Monsoon),659.1,30.0,7.75,Medium,Medium,High,Medium
+Kancheepuram,Clay,Zaid (Summer),44.5,39.3,7.03,Medium,Low,Medium,Medium
+Perambalur,Alluvial,Zaid (Summer),87.1,39.8,7.37,High,High,Medium,High
+Tirupathur,Clay,Rabi (Winter),185.0,25.1,8.14,Medium,Low,Medium,Medium
+Sivaganga,Loamy,Kharif (Monsoon),491.0,34.1,6.21,High,Low,Low,High
+Chengalpattu,Clay,Zaid (Summer),10.4,38.2,7.94,Low,Low,High,Low
+Cuddalore,Alluvial,Rabi (Winter),169.6,24.8,7.17,High,Medium,Medium,High
+Chengalpattu,Red Soil,Rabi (Winter),109.3,27.8,6.27,Medium,Low,Medium,Medium
+Thanjavur,Sandy,Zaid (Summer),35.3,32.3,5.15,Low,Low,Low,Low
+Tenkasi,Black Soil,Rabi (Winter),104.3,26.3,8.14,Medium,High,High,Medium
+Thiruvallur,Loamy,Zaid (Summer),53.6,35.5,6.21,Medium,Medium,Medium,Medium
+Tiruvannamalai,Black Soil,Kharif (Monsoon),546.8,34.3,7.36,Low,Medium,High,Low
+Salem,Black Soil,Kharif (Monsoon),587.8,32.7,6.5,Medium,Medium,High,Medium
+Chengalpattu,Sandy,Kharif (Monsoon),903.5,30.2,6.65,Medium,Low,Medium,Medium
+Kallakurichi,Sandy,Kharif (Monsoon),608.0,33.6,5.68,Low,Low,Low,Low
+Kancheepuram,Loamy,Zaid (Summer),83.5,30.9,6.4,High,Low,Medium,High
+Virudhunagar,Sandy,Rabi (Winter),163.9,24.2,6.37,Medium,Low,Medium,Medium
+Cuddalore,Clay,Kharif (Monsoon),785.5,30.2,8.39,Low,Medium,High,Low
+Mayiladuthurai,Alluvial,Rabi (Winter),109.2,24.2,6.68,Medium,High,Medium,Medium
+Virudhunagar,Sandy,Zaid (Summer),49.0,37.7,5.55,Low,Medium,Medium,Low
+Coimbatore,Sandy,Rabi (Winter),198.1,22.5,5.93,Medium,Low,Low,Medium
+Ramanathapuram,Alluvial,Rabi (Winter),199.6,28.6,7.72,High,Medium,Medium,High
+The Nilgiris,Alluvial,Zaid (Summer),78.9,32.3,6.61,High,Medium,Medium,High
+Pudukkottai,Black Soil,Kharif (Monsoon),382.7,28.1,7.9,Low,Medium,High,Low
+Madurai,Clay,Zaid (Summer),73.5,35.5,7.28,Medium,Low,High,Medium
+Tirupathur,Sandy,Zaid (Summer),90.8,33.5,6.38,Low,Low,Medium,Low
+Tiruchirappalli,Sandy,Zaid (Summer),50.6,32.8,5.62,Medium,Low,Low,Medium
+Kancheepuram,Loamy,Kharif (Monsoon),925.5,28.2,6.61,High,Low,Medium,High
+Ranipet,Black Soil,Zaid (Summer),33.1,30.2,7.29,Medium,High,High,Medium
+Tirunelveli,Red Soil,Zaid (Summer),95.2,30.6,6.65,Medium,Low,High,Medium
+Ariyalur,Red Soil,Kharif (Monsoon),439.0,34.5,5.59,Low,Low,Medium,Low
+Krishnagiri,Clay,Kharif (Monsoon),681.6,28.2,7.11,Low,Low,Medium,Low
+Kallakurichi,Loamy,Zaid (Summer),67.3,32.7,6.01,High,Low,Low,High
+Perambalur,Black Soil,Kharif (Monsoon),658.9,32.7,7.8,Low,High,Medium,Low
+Chennai,Alluvial,Zaid (Summer),34.6,31.5,6.71,High,Medium,Medium,High
+Cuddalore,Black Soil,Kharif (Monsoon),658.1,33.9,7.2,Low,High,High,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),177.1,25.9,6.59,Medium,Medium,High,Medium
+Thiruvallur,Alluvial,Zaid (Summer),50.5,37.9,7.26,High,High,Low,High
+Karur,Sandy,Kharif (Monsoon),417.3,28.2,6.91,Low,Medium,Medium,Low
+Salem,Red Soil,Zaid (Summer),19.2,38.2,5.79,Low,Low,Medium,Low
+Cuddalore,Red Soil,Zaid (Summer),16.7,38.9,6.53,Low,Low,Medium,Low
+The Nilgiris,Red Soil,Rabi (Winter),110.2,27.7,5.96,Medium,Low,High,Medium
+Tenkasi,Alluvial,Kharif (Monsoon),989.7,34.2,7.77,Medium,High,Low,Medium
+Erode,Sandy,Zaid (Summer),30.2,36.1,6.79,Low,Medium,Medium,Low
+Dharmapuri,Sandy,Rabi (Winter),176.5,29.8,5.78,Medium,Low,Medium,Medium
+Tiruppur,Sandy,Rabi (Winter),122.4,27.2,6.76,Low,Medium,Medium,Low
+Sivaganga,Clay,Zaid (Summer),35.3,39.0,8.35,Low,Low,High,Low
+Kanyakumari,Clay,Zaid (Summer),35.3,34.6,7.43,Medium,Medium,High,Medium
+Kancheepuram,Sandy,Rabi (Winter),117.6,26.3,5.12,Medium,Medium,Medium,Medium
+Tenkasi,Alluvial,Kharif (Monsoon),834.1,26.7,7.43,Medium,High,Low,Medium
+Namakkal,Alluvial,Kharif (Monsoon),594.0,25.8,7.64,Medium,High,Low,Medium
+Dindigul,Alluvial,Zaid (Summer),75.4,38.3,6.51,High,High,Low,High
+Chengalpattu,Alluvial,Zaid (Summer),92.5,39.7,6.68,Medium,Medium,Low,Medium
+Dindigul,Clay,Kharif (Monsoon),464.7,32.9,7.26,Medium,Low,High,Medium
+Tiruvannamalai,Sandy,Rabi (Winter),163.7,29.6,5.21,Low,Medium,Medium,Low
+Chengalpattu,Black Soil,Rabi (Winter),130.1,24.6,7.31,Medium,High,Medium,Medium
+Thiruvarur,Clay,Rabi (Winter),119.2,24.5,8.0,Medium,Low,High,Medium
+Thiruvarur,Loamy,Kharif (Monsoon),411.7,31.1,7.1,High,Medium,Low,High
+Cuddalore,Alluvial,Kharif (Monsoon),421.6,27.7,7.51,High,High,Low,High
+Dharmapuri,Red Soil,Kharif (Monsoon),402.6,27.7,6.77,Medium,Low,High,Medium
+Krishnagiri,Alluvial,Kharif (Monsoon),876.3,31.2,6.35,High,Medium,Low,High
+Vellore,Clay,Kharif (Monsoon),399.3,28.2,7.11,Low,Low,Medium,Low
+Tiruchirappalli,Red Soil,Zaid (Summer),86.2,33.0,6.41,Medium,Low,Medium,Medium
+Sivaganga,Clay,Kharif (Monsoon),617.8,26.4,7.47,Medium,Medium,High,Medium
+Dindigul,Sandy,Zaid (Summer),34.1,32.2,5.41,Low,Low,Medium,Low
+Nagapattinam,Loamy,Rabi (Winter),51.8,29.7,6.1,High,Medium,Medium,High
+Chennai,Sandy,Zaid (Summer),89.7,39.2,6.19,Low,Low,Medium,Low
+Tirunelveli,Clay,Kharif (Monsoon),660.3,25.9,7.78,Low,Low,Medium,Low
+Dharmapuri,Sandy,Rabi (Winter),57.1,20.5,5.52,Low,Medium,Low,Low
+Dharmapuri,Red Soil,Rabi (Winter),176.7,21.8,5.6,Low,Low,High,Low
+Ranipet,Black Soil,Kharif (Monsoon),754.0,29.5,7.46,Low,High,High,Low
+Tirunelveli,Red Soil,Zaid (Summer),28.2,31.5,6.76,Low,Low,Medium,Low
+The Nilgiris,Loamy,Kharif (Monsoon),684.8,31.0,6.55,High,Medium,Medium,High
+Kallakurichi,Black Soil,Rabi (Winter),74.6,27.0,6.94,Low,Medium,High,Low
+Madurai,Black Soil,Kharif (Monsoon),916.5,31.1,8.16,Low,Medium,High,Low
+Kanyakumari,Loamy,Zaid (Summer),0.8,31.5,7.04,Medium,Low,Low,Medium
+Tenkasi,Red Soil,Kharif (Monsoon),575.0,26.2,5.94,Medium,Low,High,Medium
+Kancheepuram,Alluvial,Kharif (Monsoon),461.8,32.7,6.75,Medium,Medium,Medium,Medium
+Karur,Clay,Kharif (Monsoon),537.8,29.3,7.81,Low,Medium,High,Low
+Tiruppur,Alluvial,Kharif (Monsoon),819.1,30.3,7.16,High,High,Medium,High
+Sivaganga,Black Soil,Zaid (Summer),76.7,33.8,7.08,Low,Medium,High,Low
+Kallakurichi,Clay,Rabi (Winter),82.6,23.4,8.45,Medium,Medium,High,Medium
+Tiruppur,Red Soil,Kharif (Monsoon),501.8,27.0,5.86,Low,Low,High,Low
+Virudhunagar,Sandy,Kharif (Monsoon),657.4,29.7,5.02,Low,Medium,Low,Low
+Karur,Loamy,Kharif (Monsoon),370.2,25.7,6.14,Medium,Low,Medium,Medium
+Madurai,Black Soil,Rabi (Winter),159.5,21.3,7.16,Low,Medium,Medium,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),162.6,23.9,7.75,Medium,High,High,Medium
+Krishnagiri,Black Soil,Zaid (Summer),49.6,33.4,7.37,Low,Medium,Medium,Low
+Theni,Alluvial,Rabi (Winter),94.0,26.3,7.92,High,Medium,Low,High
+Kancheepuram,Loamy,Rabi (Winter),51.5,26.2,6.76,High,Medium,Low,High
+Salem,Alluvial,Zaid (Summer),35.7,31.8,6.37,High,Medium,Medium,High
+Dindigul,Clay,Rabi (Winter),153.2,20.0,8.22,Low,Low,Medium,Low
+Vellore,Clay,Kharif (Monsoon),953.4,34.9,7.35,Medium,Medium,High,Medium
+Thanjavur,Clay,Rabi (Winter),104.4,22.1,8.25,Low,Low,High,Low
+Tiruvannamalai,Loamy,Rabi (Winter),121.9,26.1,6.95,High,Low,Medium,High
+Sivaganga,Sandy,Zaid (Summer),67.1,33.7,6.62,Low,Low,Medium,Low
+Viluppuram,Loamy,Rabi (Winter),118.2,24.9,7.11,Medium,Low,Medium,Medium
+Erode,Sandy,Rabi (Winter),181.2,27.7,6.63,Low,Medium,Medium,Low
+Theni,Red Soil,Rabi (Winter),153.0,20.8,6.83,Low,Low,High,Low
+Thanjavur,Loamy,Rabi (Winter),112.5,24.0,7.47,Medium,Medium,Low,Medium
+Theni,Sandy,Rabi (Winter),147.7,26.4,6.39,Medium,Medium,Medium,Medium
+Perambalur,Loamy,Zaid (Summer),65.6,34.6,6.11,High,Medium,Low,High
+Erode,Alluvial,Rabi (Winter),93.9,22.5,7.38,Medium,High,Medium,Medium
+Kallakurichi,Clay,Kharif (Monsoon),861.5,27.8,7.07,Low,Low,High,Low
+Tirupathur,Sandy,Zaid (Summer),73.9,34.6,5.04,Low,Medium,Medium,Low
+Tenkasi,Sandy,Kharif (Monsoon),474.0,26.7,6.95,Medium,Medium,Medium,Medium
+Viluppuram,Black Soil,Rabi (Winter),88.4,25.1,7.96,Low,High,High,Low
+Ramanathapuram,Black Soil,Kharif (Monsoon),563.2,27.2,7.3,Low,High,High,Low
+Salem,Clay,Zaid (Summer),37.8,39.6,7.96,Low,Medium,High,Low
+Viluppuram,Loamy,Rabi (Winter),105.4,24.8,6.04,Medium,Medium,Medium,Medium
+Madurai,Loamy,Rabi (Winter),174.6,20.2,6.8,High,Medium,Medium,High
+Ranipet,Clay,Kharif (Monsoon),571.8,28.0,7.8,Low,Medium,Medium,Low
+Vellore,Red Soil,Zaid (Summer),18.5,38.2,5.92,Low,Medium,Medium,Low
+Dindigul,Loamy,Rabi (Winter),114.8,25.7,6.89,High,Medium,Medium,High
+Pudukkottai,Black Soil,Zaid (Summer),23.4,33.0,8.28,Low,Medium,High,Low
+Ariyalur,Loamy,Kharif (Monsoon),617.5,27.4,6.74,High,Low,Medium,High
+Kanyakumari,Clay,Zaid (Summer),43.8,31.3,8.25,Medium,Medium,High,Medium
+Kancheepuram,Sandy,Kharif (Monsoon),639.8,31.2,6.88,Low,Medium,Low,Low
+Chennai,Sandy,Rabi (Winter),187.1,26.0,5.41,Low,Low,Low,Low
+Theni,Clay,Zaid (Summer),38.0,34.2,8.38,Low,Low,High,Low
+Erode,Loamy,Kharif (Monsoon),605.3,28.0,7.16,Medium,Low,Medium,Medium
+Dindigul,Sandy,Rabi (Winter),98.4,23.1,6.17,Medium,Medium,Low,Medium
+Thiruvarur,Loamy,Rabi (Winter),175.1,25.2,6.48,High,Low,Medium,High
+Erode,Loamy,Zaid (Summer),46.0,32.0,7.02,High,Low,Medium,High
+Dharmapuri,Sandy,Rabi (Winter),164.5,23.0,5.61,Low,Medium,Medium,Low
+Sivaganga,Clay,Zaid (Summer),64.3,32.4,7.4,Medium,Low,High,Medium
+Kancheepuram,Sandy,Zaid (Summer),38.9,33.5,5.17,Medium,Medium,Medium,Medium
+Ramanathapuram,Alluvial,Kharif (Monsoon),629.7,28.1,7.2,High,High,Medium,High
+Tiruvannamalai,Black Soil,Zaid (Summer),27.1,34.2,7.78,Medium,High,High,Medium
+Nagapattinam,Black Soil,Zaid (Summer),34.3,38.2,7.44,Low,Medium,Medium,Low
+Theni,Sandy,Kharif (Monsoon),839.9,33.8,5.76,Low,Low,Medium,Low
+Chengalpattu,Clay,Rabi (Winter),89.8,28.2,8.27,Low,Low,High,Low
+Tirupathur,Clay,Zaid (Summer),82.2,34.8,7.88,Low,Low,High,Low
+Mayiladuthurai,Loamy,Rabi (Winter),144.1,29.1,6.27,High,Low,Medium,High
+Thiruvarur,Clay,Kharif (Monsoon),378.1,26.8,7.53,Medium,Low,High,Medium
+Viluppuram,Loamy,Kharif (Monsoon),536.0,27.5,6.61,Medium,Low,Medium,Medium
+Dindigul,Black Soil,Zaid (Summer),33.9,36.3,7.57,Low,Medium,Medium,Low
+Cuddalore,Sandy,Kharif (Monsoon),822.2,33.5,5.41,Low,Medium,Medium,Low
+Thiruvarur,Black Soil,Rabi (Winter),86.7,22.0,7.62,Low,High,Medium,Low
+Kallakurichi,Sandy,Zaid (Summer),42.7,33.2,6.2,Low,Medium,Low,Low
+Ariyalur,Clay,Kharif (Monsoon),835.8,25.7,8.07,Medium,Low,High,Medium
+Tirunelveli,Alluvial,Zaid (Summer),2.3,34.3,6.61,High,High,Low,High
+Dharmapuri,Black Soil,Zaid (Summer),68.4,37.2,7.22,Medium,Medium,Medium,Medium
+Tiruppur,Sandy,Rabi (Winter),78.7,25.9,6.87,Low,Medium,Low,Low
+Ariyalur,Sandy,Zaid (Summer),2.1,38.3,6.48,Low,Low,Medium,Low
+Thanjavur,Alluvial,Rabi (Winter),171.3,20.4,6.39,High,High,Medium,High
+Thoothukudi,Sandy,Kharif (Monsoon),362.3,32.8,6.44,Low,Medium,Medium,Low
+Vellore,Red Soil,Rabi (Winter),106.8,20.9,5.63,Low,Low,High,Low
+Tenkasi,Black Soil,Zaid (Summer),76.3,39.5,6.58,Low,High,High,Low
+Perambalur,Loamy,Zaid (Summer),6.6,32.7,7.07,Medium,Low,Medium,Medium
+Tiruchirappalli,Sandy,Zaid (Summer),46.8,34.6,5.91,Low,Low,Low,Low
+Pudukkottai,Alluvial,Rabi (Winter),80.6,29.7,6.88,Medium,Medium,Low,Medium
+Dindigul,Sandy,Rabi (Winter),150.7,26.9,5.11,Low,Low,Medium,Low
+Viluppuram,Clay,Rabi (Winter),69.7,23.3,8.13,Medium,Medium,High,Medium
+Kancheepuram,Clay,Rabi (Winter),163.5,24.4,7.71,Low,Medium,High,Low
+Ramanathapuram,Loamy,Zaid (Summer),65.9,35.4,6.44,Medium,Medium,Medium,Medium
+Tiruchirappalli,Red Soil,Kharif (Monsoon),635.2,34.0,6.91,Low,Medium,Medium,Low
+Thiruvarur,Black Soil,Zaid (Summer),73.8,38.7,8.44,Low,High,Medium,Low
+Erode,Alluvial,Rabi (Winter),172.6,23.8,6.25,High,Medium,Low,High
+Tiruvannamalai,Sandy,Zaid (Summer),17.0,32.1,6.42,Low,Low,Medium,Low
+Tiruchirappalli,Black Soil,Kharif (Monsoon),610.4,34.1,7.34,Medium,High,High,Medium
+Perambalur,Black Soil,Rabi (Winter),126.3,26.2,7.99,Low,Medium,High,Low
+Chennai,Sandy,Zaid (Summer),20.6,35.8,5.68,Low,Low,Medium,Low
+Tiruchirappalli,Red Soil,Zaid (Summer),60.5,37.7,5.61,Medium,Low,High,Medium
+Nagapattinam,Loamy,Kharif (Monsoon),640.9,31.0,7.33,Medium,Low,Medium,Medium
+Theni,Alluvial,Rabi (Winter),140.6,27.4,7.8,High,Medium,Low,High
+Tenkasi,Alluvial,Rabi (Winter),77.9,24.8,6.57,High,High,Low,High
+Tirunelveli,Sandy,Kharif (Monsoon),773.8,34.8,5.48,Low,Medium,Medium,Low
+Thiruvallur,Black Soil,Zaid (Summer),36.7,32.9,7.75,Medium,High,High,Medium
+Chengalpattu,Loamy,Kharif (Monsoon),834.4,28.1,7.28,Medium,Medium,Low,Medium
+Thiruvallur,Black Soil,Zaid (Summer),88.8,37.8,7.61,Medium,High,High,Medium
+Sivaganga,Red Soil,Rabi (Winter),173.8,23.4,6.8,Low,Low,High,Low
+Namakkal,Loamy,Zaid (Summer),44.6,37.5,6.43,Medium,Low,Low,Medium
+Kancheepuram,Clay,Kharif (Monsoon),458.7,31.3,8.5,Low,Low,High,Low
+Viluppuram,Red Soil,Zaid (Summer),81.9,32.2,6.97,Low,Medium,High,Low
+Chennai,Black Soil,Rabi (Winter),136.8,29.8,6.74,Low,Medium,High,Low
+Coimbatore,Red Soil,Zaid (Summer),72.8,30.6,5.96,Low,Low,Medium,Low
+Thoothukudi,Alluvial,Kharif (Monsoon),795.6,31.3,6.9,Medium,High,Medium,Medium
+Krishnagiri,Red Soil,Rabi (Winter),60.2,25.3,7.0,Low,Low,High,Low
+Dharmapuri,Alluvial,Zaid (Summer),70.8,32.4,7.43,Medium,Medium,Medium,Medium
+Tirunelveli,Sandy,Kharif (Monsoon),910.5,33.7,6.77,Medium,Low,Medium,Medium
+Pudukkottai,Clay,Kharif (Monsoon),609.3,26.7,8.14,Low,Medium,High,Low
+Tiruvannamalai,Loamy,Zaid (Summer),83.3,30.1,7.02,High,Low,Low,High
+Karur,Alluvial,Zaid (Summer),31.4,30.7,6.78,Medium,Medium,Low,Medium
+Vellore,Black Soil,Rabi (Winter),191.3,29.9,7.8,Medium,Medium,High,Medium
+Viluppuram,Loamy,Kharif (Monsoon),781.8,34.2,7.21,Medium,Medium,Medium,Medium
+Krishnagiri,Black Soil,Rabi (Winter),143.2,24.6,8.06,Low,High,High,Low
+Karur,Black Soil,Zaid (Summer),16.5,38.4,7.99,Low,High,High,Low
+Tiruvannamalai,Sandy,Kharif (Monsoon),755.8,34.5,6.11,Low,Low,Medium,Low
+Ramanathapuram,Black Soil,Zaid (Summer),75.7,32.6,7.05,Medium,High,Medium,Medium
+Tenkasi,Red Soil,Zaid (Summer),72.6,33.1,6.38,Low,Low,High,Low
+Mayiladuthurai,Alluvial,Zaid (Summer),24.3,38.8,7.81,High,High,Low,High
+Ranipet,Black Soil,Kharif (Monsoon),773.7,31.7,7.38,Low,Medium,High,Low
+Sivaganga,Sandy,Kharif (Monsoon),308.1,26.4,6.41,Low,Low,Medium,Low
+Chengalpattu,Black Soil,Zaid (Summer),48.8,32.0,8.23,Low,Medium,High,Low
+Sivaganga,Sandy,Kharif (Monsoon),503.2,30.6,5.28,Medium,Low,Medium,Medium
+Chengalpattu,Sandy,Kharif (Monsoon),652.8,32.6,6.01,Medium,Low,Low,Medium
+Salem,Clay,Zaid (Summer),33.4,31.0,7.05,Low,Low,Medium,Low
+Chennai,Alluvial,Rabi (Winter),64.3,24.8,7.56,Medium,High,Low,Medium
+Thoothukudi,Sandy,Rabi (Winter),92.7,20.9,6.34,Medium,Low,Low,Medium
+Dharmapuri,Black Soil,Rabi (Winter),72.3,20.5,6.5,Low,Medium,High,Low
+Ramanathapuram,Sandy,Rabi (Winter),150.8,28.9,6.68,Medium,Low,Low,Medium
+Nagapattinam,Alluvial,Kharif (Monsoon),742.4,33.3,7.71,High,High,Low,High
+The Nilgiris,Sandy,Zaid (Summer),20.2,32.7,5.04,Medium,Medium,Low,Medium
+Kallakurichi,Alluvial,Kharif (Monsoon),720.0,29.7,7.55,High,Medium,Medium,High
+Ramanathapuram,Clay,Zaid (Summer),2.5,36.4,7.61,Low,Low,High,Low
+Thiruvallur,Clay,Rabi (Winter),123.2,23.7,7.86,Low,Low,High,Low
+Salem,Clay,Zaid (Summer),95.7,31.9,8.47,Low,Medium,High,Low
+Nagapattinam,Black Soil,Kharif (Monsoon),475.0,33.4,8.34,Medium,Medium,High,Medium
+Coimbatore,Alluvial,Kharif (Monsoon),559.7,30.6,7.53,Medium,High,Medium,Medium
+Tiruvannamalai,Loamy,Kharif (Monsoon),489.3,32.5,6.86,Medium,Low,Low,Medium
+Mayiladuthurai,Sandy,Kharif (Monsoon),463.0,29.3,6.99,Medium,Low,Low,Medium
+Pudukkottai,Alluvial,Rabi (Winter),157.1,21.8,7.55,Medium,Medium,Medium,Medium
+Tirupathur,Black Soil,Zaid (Summer),44.6,37.9,6.84,Low,Medium,High,Low
+Dindigul,Clay,Kharif (Monsoon),594.8,33.7,8.12,Medium,Low,High,Medium
+Chennai,Loamy,Zaid (Summer),42.9,30.2,7.37,High,Medium,Low,High
+Namakkal,Alluvial,Rabi (Winter),181.9,20.5,7.88,Medium,High,Low,Medium
+Ramanathapuram,Black Soil,Kharif (Monsoon),381.1,33.0,6.86,Medium,Medium,High,Medium
+Theni,Clay,Rabi (Winter),63.9,21.6,7.83,Medium,Medium,High,Medium
+Karur,Sandy,Zaid (Summer),86.9,36.5,6.92,Low,Medium,Low,Low
+Krishnagiri,Loamy,Kharif (Monsoon),358.8,30.5,6.17,Medium,Low,Low,Medium
+Vellore,Black Soil,Zaid (Summer),71.1,32.2,7.58,Low,High,High,Low
+Cuddalore,Clay,Zaid (Summer),35.0,34.1,7.18,Low,Low,Medium,Low
+Virudhunagar,Clay,Zaid (Summer),88.2,33.6,7.73,Low,Low,High,Low
+Karur,Sandy,Zaid (Summer),23.8,39.7,5.46,Low,Low,Low,Low
+Thiruvarur,Sandy,Zaid (Summer),23.7,35.1,5.49,Low,Low,Medium,Low
+Madurai,Alluvial,Kharif (Monsoon),919.9,27.0,7.19,High,Medium,Medium,High
+Tiruppur,Alluvial,Zaid (Summer),83.3,32.2,6.57,High,High,Low,High
+Perambalur,Black Soil,Rabi (Winter),85.7,23.4,7.61,Low,Medium,High,Low
+Theni,Loamy,Zaid (Summer),18.6,37.6,6.36,High,Low,Medium,High
+Madurai,Sandy,Kharif (Monsoon),980.0,25.4,5.14,Low,Medium,Low,Low
+Tiruchirappalli,Loamy,Kharif (Monsoon),642.8,30.1,7.01,Medium,Medium,Low,Medium
+Kallakurichi,Sandy,Zaid (Summer),24.9,34.4,6.1,Medium,Low,Medium,Medium
+Sivaganga,Sandy,Zaid (Summer),23.7,38.3,6.3,Low,Medium,Medium,Low
+Sivaganga,Clay,Kharif (Monsoon),670.9,27.4,7.7,Medium,Medium,High,Medium
+Dharmapuri,Alluvial,Rabi (Winter),52.1,28.6,6.48,Medium,Medium,Low,Medium
+Thoothukudi,Sandy,Zaid (Summer),92.5,36.8,6.31,Low,Low,Medium,Low
+Thiruvallur,Loamy,Zaid (Summer),6.4,33.7,7.09,Medium,Low,Medium,Medium
+Ariyalur,Sandy,Kharif (Monsoon),591.6,32.0,5.33,Medium,Medium,Low,Medium
+Thiruvarur,Alluvial,Zaid (Summer),1.3,39.3,6.23,Medium,High,Medium,Medium
+Krishnagiri,Red Soil,Rabi (Winter),193.3,26.7,6.95,Low,Low,High,Low
+Tiruchirappalli,Alluvial,Zaid (Summer),10.8,39.0,6.5,Medium,Medium,Medium,Medium
+Thoothukudi,Loamy,Rabi (Winter),79.3,22.1,7.12,High,Low,Medium,High
+Namakkal,Loamy,Zaid (Summer),53.6,32.5,6.94,High,Medium,Medium,High
+Chengalpattu,Black Soil,Rabi (Winter),114.5,25.4,7.2,Medium,High,High,Medium
+Tirupathur,Sandy,Kharif (Monsoon),377.6,29.3,6.06,Low,Low,Low,Low
+Erode,Alluvial,Zaid (Summer),18.9,37.2,6.8,High,High,Low,High
+Thiruvallur,Sandy,Zaid (Summer),96.2,39.5,6.72,Low,Medium,Medium,Low
+Karur,Clay,Kharif (Monsoon),996.1,28.9,7.59,Medium,Low,High,Medium
+Theni,Sandy,Kharif (Monsoon),946.0,31.3,5.38,Low,Medium,Low,Low
+Tirunelveli,Alluvial,Rabi (Winter),173.2,30.0,7.83,Medium,High,Medium,Medium
+Viluppuram,Alluvial,Rabi (Winter),93.5,20.1,6.56,High,Medium,Low,High
+Tiruchirappalli,Loamy,Rabi (Winter),138.3,24.4,6.83,High,Low,Low,High
+Ranipet,Loamy,Kharif (Monsoon),765.8,30.6,6.92,Medium,Low,Medium,Medium
+Tiruchirappalli,Black Soil,Rabi (Winter),154.4,28.7,7.17,Medium,Medium,High,Medium
+Dharmapuri,Sandy,Rabi (Winter),186.1,20.1,5.57,Low,Low,Low,Low
+Virudhunagar,Sandy,Zaid (Summer),5.5,30.4,6.97,Medium,Medium,Low,Medium
+Nagapattinam,Sandy,Kharif (Monsoon),651.3,26.6,5.38,Low,Medium,Medium,Low
+Thanjavur,Alluvial,Zaid (Summer),71.4,39.5,7.29,Medium,Medium,Medium,Medium
+Coimbatore,Alluvial,Kharif (Monsoon),453.3,34.0,7.78,Medium,High,Medium,Medium
+Cuddalore,Red Soil,Kharif (Monsoon),473.0,30.6,5.55,Medium,Low,Medium,Medium
+Karur,Loamy,Zaid (Summer),87.2,32.9,6.37,High,Low,Low,High
+Dindigul,Red Soil,Kharif (Monsoon),552.0,26.2,6.32,Low,Medium,High,Low
+The Nilgiris,Sandy,Kharif (Monsoon),688.9,26.0,6.8,Low,Low,Low,Low
+Dindigul,Loamy,Zaid (Summer),92.8,33.5,6.41,High,Medium,Medium,High
+Sivaganga,Black Soil,Rabi (Winter),175.7,22.6,7.56,Low,High,Medium,Low
+Namakkal,Clay,Zaid (Summer),57.9,32.2,7.73,Low,Low,High,Low
+Ranipet,Red Soil,Kharif (Monsoon),305.8,34.9,6.96,Low,Low,High,Low
+Sivaganga,Alluvial,Rabi (Winter),97.3,29.8,6.65,High,Medium,Medium,High
+Virudhunagar,Clay,Rabi (Winter),151.3,22.7,7.52,Low,Low,High,Low
+Chennai,Sandy,Zaid (Summer),79.3,32.9,6.37,Low,Low,Low,Low
+Mayiladuthurai,Black Soil,Zaid (Summer),69.7,38.1,7.6,Medium,Medium,High,Medium
+Salem,Black Soil,Rabi (Winter),57.5,27.7,7.46,Low,High,High,Low
+Viluppuram,Loamy,Rabi (Winter),90.4,26.2,7.15,High,Low,Low,High
+Pudukkottai,Loamy,Kharif (Monsoon),724.7,27.0,7.03,High,Medium,Medium,High
+Pudukkottai,Alluvial,Rabi (Winter),183.2,27.7,6.49,Medium,High,Low,Medium
+Ariyalur,Clay,Zaid (Summer),76.8,36.8,7.5,Low,Medium,High,Low
+Kanyakumari,Red Soil,Zaid (Summer),33.2,34.2,6.39,Medium,Medium,High,Medium
+Tiruvannamalai,Clay,Rabi (Winter),179.5,28.7,8.33,Low,Medium,High,Low
+Tiruchirappalli,Black Soil,Kharif (Monsoon),784.8,32.3,8.42,Low,Medium,High,Low
+Chengalpattu,Black Soil,Zaid (Summer),61.1,38.6,8.07,Low,Medium,High,Low
+Tirunelveli,Loamy,Kharif (Monsoon),775.5,26.2,6.71,High,Low,Low,High
+Madurai,Alluvial,Zaid (Summer),61.3,35.6,7.63,High,High,Low,High
+Kanyakumari,Loamy,Zaid (Summer),1.8,32.5,7.13,Medium,Low,Low,Medium
+Thiruvarur,Sandy,Zaid (Summer),6.3,36.8,6.94,Low,Low,Low,Low
+Salem,Red Soil,Rabi (Winter),114.7,24.9,6.18,Low,Low,Medium,Low
+Namakkal,Loamy,Rabi (Winter),100.0,20.9,6.93,Medium,Medium,Low,Medium
+Tirunelveli,Black Soil,Rabi (Winter),86.6,23.2,7.89,Low,Medium,High,Low
+Theni,Sandy,Kharif (Monsoon),348.4,29.9,6.02,Low,Low,Low,Low
+Coimbatore,Alluvial,Rabi (Winter),189.4,28.4,7.41,High,Medium,Medium,High
+Nagapattinam,Black Soil,Kharif (Monsoon),678.9,34.4,8.06,Low,Medium,High,Low
+Perambalur,Loamy,Kharif (Monsoon),643.9,29.4,6.75,High,Low,Medium,High
+Ranipet,Loamy,Kharif (Monsoon),502.2,26.6,7.36,High,Medium,Low,High
+Erode,Loamy,Kharif (Monsoon),861.3,30.8,7.47,High,Low,Medium,High
+Erode,Alluvial,Kharif (Monsoon),690.7,34.7,7.1,High,Medium,Medium,High
+Thanjavur,Clay,Kharif (Monsoon),469.7,26.3,7.28,Medium,Low,High,Medium
+Krishnagiri,Loamy,Kharif (Monsoon),729.0,32.2,7.43,Medium,Low,Medium,Medium
+Kanyakumari,Black Soil,Rabi (Winter),50.0,21.8,8.11,Low,Medium,High,Low
+Viluppuram,Loamy,Kharif (Monsoon),635.3,27.5,6.55,Medium,Low,Low,Medium
+Tiruvannamalai,Clay,Kharif (Monsoon),674.8,32.1,7.78,Low,Low,High,Low
+Chengalpattu,Red Soil,Zaid (Summer),54.9,33.7,6.1,Low,Low,High,Low
+Tenkasi,Clay,Zaid (Summer),71.0,30.3,7.69,Medium,Low,Medium,Medium
+Thanjavur,Black Soil,Rabi (Winter),149.1,25.1,7.31,Medium,High,High,Medium
+Salem,Clay,Zaid (Summer),58.4,32.1,7.64,Low,Low,High,Low
+Ramanathapuram,Clay,Rabi (Winter),72.3,29.3,7.72,Low,Low,High,Low
+Mayiladuthurai,Loamy,Kharif (Monsoon),660.0,25.5,6.76,High,Medium,Low,High
+Tirupathur,Sandy,Rabi (Winter),81.9,22.0,6.76,Medium,Low,Low,Medium
+Sivaganga,Red Soil,Rabi (Winter),115.2,25.3,5.54,Medium,Low,Medium,Medium
+Madurai,Sandy,Zaid (Summer),89.0,38.8,6.72,Low,Low,Medium,Low
+Thoothukudi,Sandy,Zaid (Summer),67.9,33.6,6.06,Medium,Low,Low,Medium
+Viluppuram,Black Soil,Kharif (Monsoon),805.5,28.6,7.61,Low,High,High,Low
+Viluppuram,Sandy,Rabi (Winter),77.7,23.2,6.99,Low,Low,Medium,Low
+Tirupathur,Sandy,Kharif (Monsoon),385.9,27.9,6.78,Low,Low,Medium,Low
+Nagapattinam,Red Soil,Rabi (Winter),128.3,28.9,5.72,Low,Medium,High,Low
+Chengalpattu,Loamy,Zaid (Summer),88.9,30.8,6.1,High,Low,Low,High
+Tirunelveli,Red Soil,Kharif (Monsoon),457.8,28.9,5.95,Low,Low,Medium,Low
+Kallakurichi,Clay,Kharif (Monsoon),988.5,27.6,8.44,Medium,Low,Medium,Medium
+Mayiladuthurai,Black Soil,Kharif (Monsoon),528.7,25.5,7.54,Low,High,High,Low
+Thiruvarur,Clay,Zaid (Summer),98.8,39.7,7.99,Low,Low,High,Low
+Cuddalore,Alluvial,Zaid (Summer),8.5,35.2,7.79,High,Medium,Low,High
+Dindigul,Loamy,Kharif (Monsoon),983.4,25.0,6.36,High,Low,Low,High
+Chennai,Clay,Rabi (Winter),194.1,20.1,7.99,Low,Low,High,Low
+Dharmapuri,Alluvial,Rabi (Winter),130.7,22.5,6.95,High,Medium,Medium,High
+Madurai,Clay,Zaid (Summer),63.6,33.6,7.06,Low,Medium,High,Low
+Tiruchirappalli,Red Soil,Zaid (Summer),58.3,39.5,6.37,Low,Low,Medium,Low
+Salem,Loamy,Rabi (Winter),112.4,21.6,6.32,Medium,Medium,Medium,Medium
+Salem,Loamy,Kharif (Monsoon),654.5,26.2,6.17,Medium,Low,Medium,Medium
+Vellore,Loamy,Rabi (Winter),50.8,25.5,6.27,Medium,Low,Low,Medium
+Tirupathur,Sandy,Zaid (Summer),79.9,35.1,5.97,Medium,Medium,Low,Medium
+Vellore,Black Soil,Kharif (Monsoon),705.4,28.8,8.38,Medium,High,High,Medium
+Mayiladuthurai,Red Soil,Zaid (Summer),4.2,32.6,6.6,Low,Low,High,Low
+Tiruchirappalli,Clay,Zaid (Summer),8.9,37.3,8.16,Low,Low,High,Low
+Vellore,Alluvial,Kharif (Monsoon),947.4,26.1,7.43,Medium,Medium,Low,Medium
+Krishnagiri,Loamy,Rabi (Winter),183.2,23.3,7.3,High,Low,Low,High
+Sivaganga,Loamy,Rabi (Winter),179.1,29.5,6.18,High,Low,Low,High
+Tirupathur,Clay,Rabi (Winter),106.8,22.2,8.22,Medium,Low,High,Medium
+Mayiladuthurai,Black Soil,Zaid (Summer),90.9,37.5,8.13,Medium,Medium,Medium,Medium
+Karur,Red Soil,Zaid (Summer),60.9,33.3,5.81,Medium,Medium,High,Medium
+Tenkasi,Alluvial,Rabi (Winter),190.4,24.6,7.45,High,Medium,Medium,High
+Tirunelveli,Alluvial,Zaid (Summer),65.8,37.5,6.16,High,High,Low,High
+Tenkasi,Alluvial,Kharif (Monsoon),614.0,26.5,7.92,High,Medium,Medium,High
+Thiruvarur,Red Soil,Rabi (Winter),95.8,27.1,5.67,Low,Low,Medium,Low
+Ramanathapuram,Black Soil,Rabi (Winter),66.7,20.9,8.12,Low,Medium,High,Low
+Tirunelveli,Loamy,Kharif (Monsoon),914.1,33.1,6.84,High,Medium,Low,High
+Tenkasi,Clay,Kharif (Monsoon),615.2,29.0,7.78,Low,Low,High,Low
+Namakkal,Black Soil,Zaid (Summer),84.7,36.9,8.23,Medium,High,High,Medium
+Perambalur,Alluvial,Zaid (Summer),29.0,32.1,6.29,Medium,High,Medium,Medium
+Thiruvarur,Black Soil,Rabi (Winter),195.7,26.7,7.7,Low,High,High,Low
+Nagapattinam,Sandy,Zaid (Summer),30.7,30.6,6.96,Low,Low,Low,Low
+Thiruvallur,Red Soil,Rabi (Winter),181.0,25.2,5.95,Low,Low,Medium,Low
+Thoothukudi,Clay,Rabi (Winter),75.7,22.5,7.67,Low,Low,High,Low
+Thanjavur,Sandy,Rabi (Winter),85.0,20.3,6.96,Medium,Low,Medium,Medium
+Dharmapuri,Alluvial,Rabi (Winter),109.1,25.1,7.84,Medium,High,Low,Medium
+Kanyakumari,Clay,Rabi (Winter),133.5,21.2,7.36,Low,Low,High,Low
+Perambalur,Black Soil,Zaid (Summer),52.4,34.8,8.29,Low,High,High,Low
+Vellore,Red Soil,Rabi (Winter),85.6,25.4,5.83,Low,Low,High,Low
+Thoothukudi,Alluvial,Kharif (Monsoon),858.0,29.6,7.44,Medium,High,Low,Medium
+Tiruchirappalli,Red Soil,Zaid (Summer),93.9,38.3,5.72,Low,Low,Medium,Low
+Kanyakumari,Loamy,Kharif (Monsoon),473.7,29.2,7.33,High,Medium,Medium,High
+Kanyakumari,Loamy,Rabi (Winter),161.4,26.3,6.12,High,Low,Low,High
+Dindigul,Black Soil,Rabi (Winter),80.0,29.1,7.24,Medium,High,High,Medium
+Tirunelveli,Clay,Kharif (Monsoon),614.6,29.0,8.04,Low,Low,High,Low
+Madurai,Loamy,Rabi (Winter),82.3,22.2,6.22,High,Medium,Medium,High
+Tenkasi,Black Soil,Zaid (Summer),9.6,32.0,7.91,Medium,High,High,Medium
+Thoothukudi,Sandy,Rabi (Winter),115.6,29.2,6.96,Medium,Medium,Low,Medium
+Thiruvallur,Loamy,Kharif (Monsoon),586.4,33.7,6.63,Medium,Medium,Low,Medium
+Thiruvarur,Loamy,Rabi (Winter),175.2,22.6,7.27,Medium,Medium,Medium,Medium
+Chengalpattu,Loamy,Zaid (Summer),78.0,32.2,7.2,High,Medium,Medium,High
+Ariyalur,Loamy,Zaid (Summer),33.3,32.7,6.55,High,Low,Low,High
+Chennai,Red Soil,Rabi (Winter),96.7,20.7,6.61,Medium,Low,High,Medium
+Thanjavur,Alluvial,Zaid (Summer),65.5,31.1,7.38,High,High,Low,High
+Krishnagiri,Sandy,Kharif (Monsoon),320.2,34.4,5.04,Low,Low,Low,Low
+Chengalpattu,Clay,Kharif (Monsoon),956.2,30.6,7.36,Medium,Low,Medium,Medium
+Virudhunagar,Sandy,Rabi (Winter),153.1,24.3,6.74,Low,Medium,Medium,Low
+Thoothukudi,Clay,Rabi (Winter),56.1,28.4,7.66,Low,Medium,High,Low
+Ranipet,Red Soil,Zaid (Summer),44.3,35.4,6.29,Low,Low,High,Low
+Salem,Black Soil,Kharif (Monsoon),877.3,26.2,6.99,Medium,Medium,High,Medium
+Krishnagiri,Loamy,Kharif (Monsoon),812.0,25.5,7.23,Medium,Low,Medium,Medium
+Nagapattinam,Clay,Kharif (Monsoon),954.1,31.9,7.36,Low,Medium,Medium,Low
+Ramanathapuram,Red Soil,Zaid (Summer),56.8,35.7,6.09,Low,Medium,High,Low
+Vellore,Loamy,Zaid (Summer),28.2,30.6,6.78,Medium,Low,Medium,Medium
+Tiruppur,Clay,Zaid (Summer),64.9,35.5,7.25,Low,Medium,High,Low
+Theni,Black Soil,Zaid (Summer),29.0,36.6,8.19,Medium,Medium,High,Medium
+Chengalpattu,Red Soil,Zaid (Summer),9.6,35.6,5.61,Medium,Medium,Medium,Medium
+Viluppuram,Loamy,Rabi (Winter),85.8,21.8,6.75,High,Medium,Low,High
+Dharmapuri,Clay,Rabi (Winter),56.7,21.1,7.16,Low,Low,High,Low
+Krishnagiri,Sandy,Zaid (Summer),71.8,32.8,6.54,Low,Medium,Low,Low
+Tirunelveli,Sandy,Zaid (Summer),15.0,35.3,5.98,Medium,Low,Medium,Medium
+Krishnagiri,Clay,Zaid (Summer),21.3,32.4,8.01,Low,Medium,Medium,Low
+Sivaganga,Loamy,Zaid (Summer),39.6,31.2,6.5,Medium,Medium,Medium,Medium
+Kallakurichi,Clay,Kharif (Monsoon),746.0,30.1,7.37,Low,Low,High,Low
+Ranipet,Alluvial,Kharif (Monsoon),503.7,26.8,6.67,Medium,Medium,Medium,Medium
+Pudukkottai,Black Soil,Zaid (Summer),79.6,31.0,7.35,Low,Medium,High,Low
+Tiruvannamalai,Sandy,Rabi (Winter),83.3,20.1,6.78,Medium,Low,Medium,Medium
+Kanyakumari,Loamy,Rabi (Winter),163.6,28.2,7.37,High,Medium,Medium,High
+Kanyakumari,Sandy,Zaid (Summer),37.8,39.2,5.63,Low,Low,Medium,Low
+Tiruvannamalai,Loamy,Rabi (Winter),195.3,24.2,6.49,High,Low,Medium,High
+Pudukkottai,Red Soil,Kharif (Monsoon),494.6,32.2,6.26,Low,Low,Medium,Low
+Tirunelveli,Red Soil,Kharif (Monsoon),886.4,30.4,5.96,Low,Low,High,Low
+Tirupathur,Red Soil,Zaid (Summer),11.8,38.5,5.99,Low,Low,High,Low
+The Nilgiris,Alluvial,Kharif (Monsoon),511.9,34.1,7.51,Medium,High,Low,Medium
+The Nilgiris,Loamy,Rabi (Winter),126.0,24.3,6.85,Medium,Medium,Medium,Medium
+Sivaganga,Black Soil,Zaid (Summer),42.7,32.9,7.47,Low,High,High,Low
+Cuddalore,Sandy,Zaid (Summer),56.3,33.4,6.63,Low,Low,Low,Low
+Tirunelveli,Black Soil,Zaid (Summer),70.1,37.1,7.2,Medium,Medium,Medium,Medium
+Chennai,Loamy,Zaid (Summer),29.6,33.2,6.22,High,Medium,Medium,High
+Ariyalur,Black Soil,Kharif (Monsoon),864.7,30.7,7.09,Low,Medium,High,Low
+Nagapattinam,Alluvial,Kharif (Monsoon),683.5,27.4,6.39,High,Medium,Medium,High
+Theni,Sandy,Kharif (Monsoon),647.0,25.4,5.17,Medium,Low,Medium,Medium
+Chennai,Black Soil,Zaid (Summer),42.0,32.8,7.09,Low,Medium,High,Low
+Sivaganga,Alluvial,Rabi (Winter),62.9,23.1,7.02,High,Medium,Medium,High
+Nagapattinam,Red Soil,Kharif (Monsoon),998.7,33.8,5.84,Low,Low,High,Low
+Salem,Clay,Kharif (Monsoon),329.9,29.0,7.69,Medium,Medium,High,Medium
+Kanyakumari,Red Soil,Kharif (Monsoon),305.4,29.5,6.12,Low,Medium,High,Low
+Tiruppur,Alluvial,Kharif (Monsoon),518.4,32.7,6.29,Medium,High,Low,Medium
+The Nilgiris,Black Soil,Rabi (Winter),124.0,24.4,7.55,Low,High,High,Low
+Kallakurichi,Alluvial,Kharif (Monsoon),879.8,27.4,6.01,High,High,Medium,High
+Tiruvannamalai,Sandy,Kharif (Monsoon),394.4,34.6,6.52,Low,Medium,Low,Low
+Kallakurichi,Black Soil,Zaid (Summer),13.2,34.0,7.07,Low,Medium,High,Low
+Sivaganga,Loamy,Rabi (Winter),107.0,20.0,7.0,High,Low,Low,High
+Salem,Black Soil,Kharif (Monsoon),898.8,28.4,8.08,Medium,High,High,Medium
+Cuddalore,Black Soil,Zaid (Summer),24.0,37.8,7.84,Medium,High,High,Medium
+Ranipet,Loamy,Zaid (Summer),70.7,37.7,6.07,High,Low,Low,High
+Theni,Clay,Zaid (Summer),41.7,33.2,7.22,Low,Medium,High,Low
+The Nilgiris,Sandy,Rabi (Winter),92.7,28.8,6.6,Low,Low,Medium,Low
+Ramanathapuram,Alluvial,Zaid (Summer),34.3,34.2,7.21,High,High,Low,High
+Kancheepuram,Red Soil,Rabi (Winter),156.1,26.0,5.58,Low,Low,Medium,Low
+Tiruchirappalli,Sandy,Zaid (Summer),78.5,33.5,5.38,Medium,Low,Low,Medium
+Perambalur,Loamy,Zaid (Summer),73.7,38.6,7.1,High,Low,Medium,High
+Tirupathur,Alluvial,Rabi (Winter),181.6,28.6,7.25,High,High,Low,High
+Namakkal,Alluvial,Rabi (Winter),54.3,23.5,6.59,Medium,High,Medium,Medium
+Kanyakumari,Alluvial,Rabi (Winter),186.4,25.7,6.13,High,High,Low,High
+Tenkasi,Sandy,Rabi (Winter),150.2,27.4,6.52,Low,Low,Low,Low
+Namakkal,Sandy,Kharif (Monsoon),856.8,27.4,6.28,Low,Low,Medium,Low
+Chennai,Black Soil,Rabi (Winter),114.9,23.9,8.2,Low,High,High,Low
+Ranipet,Alluvial,Rabi (Winter),81.9,23.1,7.67,Medium,Medium,Medium,Medium
+Dharmapuri,Sandy,Zaid (Summer),31.9,37.8,6.79,Low,Low,Low,Low
+Dindigul,Sandy,Kharif (Monsoon),802.6,32.1,5.25,Low,Low,Low,Low
+Virudhunagar,Loamy,Zaid (Summer),80.8,34.4,7.09,Medium,Low,Medium,Medium
+Salem,Red Soil,Rabi (Winter),132.4,24.8,6.6,Low,Low,Medium,Low
+Tirupathur,Loamy,Rabi (Winter),50.8,20.4,6.64,High,Low,Medium,High
+Ariyalur,Loamy,Zaid (Summer),8.2,38.0,6.19,High,Medium,Low,High
+The Nilgiris,Black Soil,Rabi (Winter),170.8,29.4,7.68,Low,High,High,Low
+Namakkal,Sandy,Zaid (Summer),11.7,33.7,6.9,Medium,Medium,Low,Medium
+Tiruchirappalli,Red Soil,Rabi (Winter),197.6,29.4,6.48,Medium,Low,Medium,Medium
+Sivaganga,Alluvial,Rabi (Winter),65.2,21.8,6.75,High,High,Medium,High
+Tiruchirappalli,Red Soil,Rabi (Winter),198.0,26.6,5.55,Low,Medium,Medium,Low
+The Nilgiris,Red Soil,Rabi (Winter),50.5,28.6,5.51,Low,Low,Medium,Low
+Salem,Black Soil,Zaid (Summer),38.7,31.9,7.23,Medium,Medium,High,Medium
+Madurai,Loamy,Rabi (Winter),62.6,27.5,7.43,Medium,Medium,Low,Medium
+Kallakurichi,Sandy,Kharif (Monsoon),621.2,30.8,6.9,Low,Medium,Low,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),179.4,25.7,6.93,Low,Medium,High,Low
+The Nilgiris,Clay,Zaid (Summer),2.4,32.3,7.97,Low,Low,High,Low
+Ariyalur,Alluvial,Rabi (Winter),53.4,27.0,7.95,Medium,Medium,Medium,Medium
+Thoothukudi,Black Soil,Zaid (Summer),57.0,39.0,7.38,Medium,High,High,Medium
+Vellore,Red Soil,Rabi (Winter),140.9,26.6,6.53,Medium,Low,Medium,Medium
+Ramanathapuram,Alluvial,Zaid (Summer),13.8,35.9,7.95,High,Medium,Low,High
+Tiruvannamalai,Sandy,Zaid (Summer),54.3,35.0,6.4,Medium,Medium,Low,Medium
+Chengalpattu,Black Soil,Zaid (Summer),87.6,31.9,8.06,Low,Medium,Medium,Low
+Tiruvannamalai,Loamy,Zaid (Summer),78.9,39.2,6.53,High,Medium,Low,High
+Sivaganga,Sandy,Kharif (Monsoon),322.7,28.2,6.56,Low,Low,Low,Low
+Ranipet,Black Soil,Zaid (Summer),42.5,38.7,7.84,Low,High,High,Low
+Chengalpattu,Sandy,Zaid (Summer),98.9,38.3,5.63,Medium,Low,Low,Medium
+Pudukkottai,Loamy,Kharif (Monsoon),691.3,30.7,6.83,Medium,Low,Medium,Medium
+Vellore,Black Soil,Rabi (Winter),185.8,27.8,6.96,Low,High,High,Low
+Tirupathur,Alluvial,Kharif (Monsoon),575.4,31.7,6.73,High,Medium,Low,High
+Kallakurichi,Clay,Rabi (Winter),109.3,23.6,7.03,Low,Medium,High,Low
+Viluppuram,Black Soil,Rabi (Winter),97.8,21.5,8.34,Medium,Medium,High,Medium
+Erode,Alluvial,Zaid (Summer),67.8,37.6,6.03,High,High,Medium,High
+Chengalpattu,Red Soil,Kharif (Monsoon),770.7,29.0,6.66,Low,Low,Medium,Low
+Dharmapuri,Black Soil,Rabi (Winter),158.1,29.7,7.97,Medium,High,High,Medium
+Kallakurichi,Loamy,Rabi (Winter),129.2,21.1,6.81,High,Low,Low,High
+The Nilgiris,Sandy,Rabi (Winter),132.4,21.7,5.19,Medium,Medium,Low,Medium
+Krishnagiri,Clay,Rabi (Winter),104.3,24.2,8.36,Low,Low,High,Low
+Tiruchirappalli,Loamy,Kharif (Monsoon),943.0,27.3,6.26,Medium,Medium,Low,Medium
+Nagapattinam,Alluvial,Kharif (Monsoon),428.9,33.2,7.15,High,Medium,Low,High
+Cuddalore,Red Soil,Rabi (Winter),93.1,23.1,5.99,Low,Medium,Medium,Low
+Ariyalur,Sandy,Kharif (Monsoon),809.4,27.2,6.35,Low,Low,Low,Low
+Salem,Red Soil,Rabi (Winter),68.1,21.0,5.82,Medium,Medium,High,Medium
+Ariyalur,Alluvial,Kharif (Monsoon),999.6,30.5,6.42,High,High,Medium,High
+Madurai,Clay,Kharif (Monsoon),830.8,33.2,7.99,Low,Medium,High,Low
+Vellore,Clay,Kharif (Monsoon),349.8,31.2,7.96,Medium,Medium,High,Medium
+Thanjavur,Loamy,Rabi (Winter),60.8,24.5,6.84,High,Low,Low,High
+Kanyakumari,Red Soil,Kharif (Monsoon),757.3,25.5,5.86,Low,Low,Medium,Low
+Perambalur,Clay,Rabi (Winter),124.8,26.7,7.54,Low,Low,High,Low
+Thiruvarur,Clay,Zaid (Summer),66.1,31.8,7.28,Low,Medium,High,Low
+Nagapattinam,Sandy,Rabi (Winter),105.6,20.4,6.3,Medium,Low,Medium,Medium
+Pudukkottai,Black Soil,Zaid (Summer),19.8,34.1,7.49,Low,High,High,Low
+Chengalpattu,Red Soil,Rabi (Winter),136.8,28.8,6.72,Low,Low,High,Low
+Tenkasi,Clay,Rabi (Winter),83.3,24.4,7.19,Low,Low,High,Low
+Dharmapuri,Alluvial,Kharif (Monsoon),685.3,27.6,6.53,Medium,Medium,Low,Medium
+The Nilgiris,Alluvial,Rabi (Winter),115.6,26.2,7.06,Medium,High,Medium,Medium
+Madurai,Black Soil,Zaid (Summer),66.9,35.4,7.9,Medium,Medium,High,Medium
+Perambalur,Loamy,Zaid (Summer),82.6,35.6,6.52,Medium,Medium,Low,Medium
+Mayiladuthurai,Red Soil,Kharif (Monsoon),862.7,31.4,5.96,Low,Medium,Medium,Low
+Viluppuram,Alluvial,Zaid (Summer),59.5,30.4,7.47,High,Medium,Medium,High
+The Nilgiris,Red Soil,Zaid (Summer),46.0,39.9,6.09,Medium,Medium,Medium,Medium
+Tiruvannamalai,Clay,Rabi (Winter),56.5,22.9,7.27,Medium,Low,High,Medium
+Kallakurichi,Loamy,Kharif (Monsoon),335.8,25.8,6.22,Medium,Low,Low,Medium
+Tirupathur,Clay,Zaid (Summer),82.3,36.0,8.26,Low,Low,Medium,Low
+Erode,Alluvial,Zaid (Summer),84.7,34.5,7.7,High,Medium,Low,High
+Tirupathur,Alluvial,Zaid (Summer),83.1,39.2,7.04,High,Medium,Medium,High
+Mayiladuthurai,Clay,Rabi (Winter),197.6,20.8,7.74,Low,Low,Medium,Low
+Dharmapuri,Clay,Rabi (Winter),135.8,23.6,7.33,Low,Low,High,Low
+Kallakurichi,Loamy,Rabi (Winter),140.4,23.8,7.47,Medium,Medium,Low,Medium
+Tiruchirappalli,Clay,Rabi (Winter),145.1,25.1,8.06,Low,Medium,High,Low
+Tirupathur,Loamy,Zaid (Summer),6.7,31.5,7.39,Medium,Low,Medium,Medium
+Chennai,Alluvial,Zaid (Summer),26.1,36.3,6.98,High,Medium,Low,High
+Perambalur,Sandy,Rabi (Winter),85.1,25.4,5.04,Medium,Medium,Medium,Medium
+Cuddalore,Red Soil,Kharif (Monsoon),326.2,29.5,6.6,Low,Low,Medium,Low
+Krishnagiri,Sandy,Zaid (Summer),2.8,34.7,5.48,Medium,Low,Low,Medium
+Dindigul,Red Soil,Zaid (Summer),95.8,36.8,5.53,Medium,Medium,Medium,Medium
+Dindigul,Red Soil,Zaid (Summer),2.9,30.9,5.75,Low,Low,Medium,Low
+Theni,Loamy,Rabi (Winter),176.9,28.6,7.01,High,Low,Low,High
+Thoothukudi,Red Soil,Zaid (Summer),53.9,35.2,6.05,Low,Low,Medium,Low
+Thoothukudi,Red Soil,Rabi (Winter),173.9,27.9,6.01,Low,Low,Medium,Low
+Kanyakumari,Loamy,Rabi (Winter),185.9,29.5,6.07,Medium,Medium,Low,Medium
+Erode,Sandy,Zaid (Summer),32.2,37.7,5.39,Low,Medium,Low,Low
+Thiruvarur,Alluvial,Rabi (Winter),71.6,20.0,7.99,Medium,High,Medium,Medium
+Tiruppur,Sandy,Rabi (Winter),188.6,28.6,6.46,Medium,Low,Medium,Medium
+Tirupathur,Clay,Zaid (Summer),40.2,39.4,7.34,Medium,Low,High,Medium
+Pudukkottai,Clay,Kharif (Monsoon),972.8,31.2,8.02,Low,Low,High,Low
+Thanjavur,Black Soil,Kharif (Monsoon),542.9,27.2,7.02,Medium,Medium,High,Medium
+Viluppuram,Clay,Zaid (Summer),60.8,36.3,7.95,Low,Medium,High,Low
+Tiruppur,Sandy,Rabi (Winter),163.3,23.2,6.99,Low,Low,Medium,Low
+Tiruvannamalai,Alluvial,Kharif (Monsoon),411.7,27.3,7.51,High,High,Medium,High
+Theni,Alluvial,Kharif (Monsoon),376.1,33.9,6.79,High,Medium,Low,High
+Tiruppur,Sandy,Zaid (Summer),13.9,35.4,6.71,Medium,Low,Medium,Medium
+Perambalur,Clay,Zaid (Summer),20.7,30.1,7.4,Medium,Medium,High,Medium
+Thoothukudi,Clay,Rabi (Winter),142.3,26.9,8.07,Low,Low,High,Low
+Thoothukudi,Black Soil,Kharif (Monsoon),626.6,28.6,7.58,Low,High,Medium,Low
+Theni,Clay,Kharif (Monsoon),587.7,33.2,7.49,Low,Low,Medium,Low
+Tiruvannamalai,Clay,Zaid (Summer),96.7,30.4,7.36,Low,Low,High,Low
+Virudhunagar,Red Soil,Rabi (Winter),83.9,24.4,6.38,Low,Low,Medium,Low
+Kallakurichi,Clay,Kharif (Monsoon),747.0,25.3,7.24,Medium,Low,High,Medium
+Kanyakumari,Black Soil,Zaid (Summer),32.8,37.5,7.59,Medium,Medium,High,Medium
+Vellore,Black Soil,Rabi (Winter),117.2,26.2,8.42,Low,Medium,Medium,Low
+Dharmapuri,Loamy,Zaid (Summer),37.8,38.3,6.93,Medium,Medium,Medium,Medium
+Erode,Alluvial,Rabi (Winter),106.1,29.7,7.38,High,Medium,Medium,High
+Karur,Black Soil,Kharif (Monsoon),987.3,33.1,7.85,Medium,Medium,High,Medium
+Thiruvallur,Loamy,Rabi (Winter),61.0,22.7,6.19,High,Medium,Medium,High
+Krishnagiri,Black Soil,Rabi (Winter),82.7,21.4,6.55,Low,Medium,High,Low
+Viluppuram,Loamy,Zaid (Summer),61.2,36.7,7.19,High,Medium,Low,High
+Ramanathapuram,Alluvial,Kharif (Monsoon),572.3,29.4,7.36,High,High,Low,High
+Thanjavur,Clay,Zaid (Summer),0.4,34.7,7.52,Medium,Medium,High,Medium
+Dindigul,Red Soil,Rabi (Winter),69.4,21.5,6.49,Low,Low,High,Low
+Tiruppur,Red Soil,Zaid (Summer),25.1,32.3,6.35,Low,Medium,High,Low
+Madurai,Red Soil,Rabi (Winter),80.3,27.0,5.62,Low,Low,Medium,Low
+Tirupathur,Loamy,Rabi (Winter),181.0,25.6,6.39,Medium,Medium,Low,Medium
+Chennai,Sandy,Zaid (Summer),21.8,39.6,6.12,Medium,Low,Medium,Medium
+Perambalur,Clay,Kharif (Monsoon),363.4,28.9,7.51,Medium,Medium,High,Medium
+Virudhunagar,Alluvial,Kharif (Monsoon),512.1,25.9,6.7,Medium,Medium,Medium,Medium
+Thiruvallur,Clay,Zaid (Summer),98.5,32.7,7.81,Low,Low,High,Low
+Pudukkottai,Red Soil,Kharif (Monsoon),567.8,34.8,5.64,Medium,Low,Medium,Medium
+Tenkasi,Loamy,Zaid (Summer),31.1,32.9,7.42,High,Low,Medium,High
+Mayiladuthurai,Black Soil,Zaid (Summer),73.2,39.6,7.52,Medium,High,High,Medium
+Tiruchirappalli,Black Soil,Kharif (Monsoon),628.4,25.5,8.01,Medium,High,High,Medium
+Tirupathur,Black Soil,Zaid (Summer),40.0,37.9,7.27,Medium,Medium,High,Medium
+Tirunelveli,Clay,Zaid (Summer),56.1,37.7,8.02,Low,Medium,High,Low
+Ariyalur,Red Soil,Kharif (Monsoon),866.4,33.7,6.91,Low,Low,Medium,Low
+Vellore,Loamy,Zaid (Summer),54.2,36.9,6.1,Medium,Medium,Low,Medium
+Tiruppur,Clay,Kharif (Monsoon),713.7,33.0,8.26,Low,Low,High,Low
+Sivaganga,Clay,Rabi (Winter),61.4,25.5,8.42,Low,Low,High,Low
+Kanyakumari,Black Soil,Kharif (Monsoon),619.8,34.3,6.82,Medium,Medium,High,Medium
+Coimbatore,Red Soil,Rabi (Winter),132.6,28.3,5.96,Low,Medium,Medium,Low
+Virudhunagar,Black Soil,Zaid (Summer),39.8,33.0,6.55,Low,High,High,Low
+Erode,Sandy,Kharif (Monsoon),479.7,34.1,6.49,Low,Low,Medium,Low
+Tiruchirappalli,Sandy,Zaid (Summer),39.0,34.4,6.27,Low,Low,Medium,Low
+Virudhunagar,Clay,Kharif (Monsoon),997.6,33.2,7.71,Low,Medium,High,Low
+Viluppuram,Clay,Rabi (Winter),98.0,24.0,7.11,Medium,Medium,Medium,Medium
+Perambalur,Black Soil,Zaid (Summer),22.5,39.3,6.87,Low,Medium,Medium,Low
+Ranipet,Alluvial,Zaid (Summer),58.3,33.3,6.96,High,High,Medium,High
+Sivaganga,Clay,Rabi (Winter),136.1,21.1,8.08,Low,Medium,Medium,Low
+Tiruchirappalli,Loamy,Zaid (Summer),93.0,37.7,6.75,High,Medium,Low,High
+Thiruvarur,Loamy,Kharif (Monsoon),733.2,31.2,6.34,Medium,Medium,Medium,Medium
+Vellore,Sandy,Kharif (Monsoon),385.0,26.4,5.61,Low,Low,Medium,Low
+Kanyakumari,Alluvial,Zaid (Summer),85.9,39.1,7.79,High,Medium,Medium,High
+Dharmapuri,Loamy,Zaid (Summer),45.1,38.8,6.98,High,Low,Low,High
+Ramanathapuram,Sandy,Rabi (Winter),153.3,24.2,5.97,Medium,Low,Medium,Medium
+Virudhunagar,Alluvial,Zaid (Summer),8.0,33.0,6.8,Medium,Medium,Medium,Medium
+Thiruvarur,Loamy,Kharif (Monsoon),517.6,27.1,6.93,High,Low,Low,High
+Tenkasi,Alluvial,Rabi (Winter),92.2,23.9,6.14,High,Medium,Medium,High
+Viluppuram,Loamy,Zaid (Summer),83.3,35.8,6.46,High,Low,Low,High
+Vellore,Clay,Rabi (Winter),176.6,30.0,7.99,Low,Medium,High,Low
+Erode,Loamy,Zaid (Summer),32.8,34.8,6.29,Medium,Low,Medium,Medium
+Perambalur,Sandy,Rabi (Winter),142.0,24.2,5.36,Low,Low,Low,Low
+Thiruvarur,Clay,Kharif (Monsoon),401.7,32.7,7.13,Low,Low,High,Low
+Dharmapuri,Sandy,Kharif (Monsoon),843.5,31.4,6.0,Medium,Low,Medium,Medium
+Thanjavur,Sandy,Zaid (Summer),72.5,33.3,5.01,Low,Low,Medium,Low
+Tirupathur,Black Soil,Kharif (Monsoon),512.9,27.4,7.15,Low,Medium,High,Low
+Chennai,Alluvial,Zaid (Summer),59.6,36.3,6.88,Medium,Medium,Medium,Medium
+Tenkasi,Black Soil,Zaid (Summer),23.8,31.0,6.76,Low,High,High,Low
+Chennai,Red Soil,Kharif (Monsoon),347.0,26.2,5.9,Low,Medium,Medium,Low
+Karur,Alluvial,Kharif (Monsoon),984.6,27.4,6.06,High,High,Low,High
+Thiruvarur,Loamy,Kharif (Monsoon),689.4,25.9,6.7,High,Low,Medium,High
+Dharmapuri,Clay,Zaid (Summer),69.3,30.5,7.97,Low,Low,High,Low
+Namakkal,Clay,Zaid (Summer),45.5,34.2,7.28,Low,Low,Medium,Low
+Pudukkottai,Black Soil,Zaid (Summer),1.3,38.7,6.67,Medium,Medium,Medium,Medium
+Tirupathur,Clay,Rabi (Winter),53.4,27.1,7.6,Low,Low,High,Low
+Mayiladuthurai,Sandy,Zaid (Summer),60.6,35.1,5.79,Low,Low,Low,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),89.1,24.5,8.47,Medium,High,High,Medium
+Ramanathapuram,Sandy,Rabi (Winter),187.4,23.5,6.79,Medium,Low,Medium,Medium
+Kanyakumari,Clay,Zaid (Summer),2.4,37.2,8.04,Low,Low,High,Low
+Chennai,Clay,Kharif (Monsoon),417.9,25.3,7.04,Low,Low,High,Low
+Viluppuram,Clay,Zaid (Summer),48.6,32.3,7.76,Low,Low,High,Low
+Ranipet,Loamy,Kharif (Monsoon),303.7,29.1,7.01,High,Low,Medium,High
+Thiruvarur,Clay,Rabi (Winter),118.9,29.1,7.7,Medium,Medium,High,Medium
+Tiruvannamalai,Black Soil,Zaid (Summer),72.0,32.0,7.12,Medium,Medium,High,Medium
+Thiruvallur,Black Soil,Kharif (Monsoon),702.3,25.9,7.73,Medium,High,High,Medium
+Tiruvannamalai,Sandy,Kharif (Monsoon),901.6,32.6,5.78,Low,Low,Medium,Low
+Dharmapuri,Alluvial,Zaid (Summer),47.5,37.0,7.3,High,Medium,Medium,High
+Namakkal,Clay,Rabi (Winter),92.2,25.6,7.05,Medium,Medium,High,Medium
+Namakkal,Clay,Zaid (Summer),9.5,37.6,7.76,Medium,Medium,Medium,Medium
+Thoothukudi,Alluvial,Zaid (Summer),36.3,30.7,6.67,Medium,High,Medium,Medium
+Thiruvallur,Clay,Kharif (Monsoon),592.1,30.3,7.06,Medium,Low,High,Medium
+Tirupathur,Black Soil,Zaid (Summer),19.2,33.6,7.89,Low,Medium,High,Low
+Mayiladuthurai,Loamy,Zaid (Summer),74.2,38.3,6.34,Medium,Low,Low,Medium
+Vellore,Alluvial,Kharif (Monsoon),407.8,29.7,7.11,High,Medium,Medium,High
+Perambalur,Sandy,Rabi (Winter),199.7,27.2,5.4,Low,Low,Low,Low
+Krishnagiri,Loamy,Zaid (Summer),33.9,37.2,6.63,High,Low,Low,High
+Dindigul,Alluvial,Rabi (Winter),135.4,28.4,6.19,Medium,Medium,Low,Medium
+Thiruvarur,Alluvial,Kharif (Monsoon),847.4,30.3,6.14,High,High,Medium,High
+Ariyalur,Clay,Zaid (Summer),68.6,35.6,7.69,Medium,Low,Medium,Medium
+Thiruvallur,Loamy,Rabi (Winter),120.2,25.0,6.62,Medium,Low,Low,Medium
+Kallakurichi,Loamy,Rabi (Winter),69.1,24.9,6.9,Medium,Medium,Medium,Medium
+Cuddalore,Black Soil,Rabi (Winter),134.3,27.1,8.06,Low,Medium,High,Low
+Thanjavur,Loamy,Zaid (Summer),73.9,31.7,7.39,Medium,Low,Medium,Medium
+Tiruvannamalai,Clay,Rabi (Winter),111.0,27.8,8.12,Low,Low,High,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),143.0,22.0,8.04,Medium,High,High,Medium
+Ranipet,Loamy,Kharif (Monsoon),796.7,32.6,7.19,Medium,Medium,Medium,Medium
+Tiruchirappalli,Black Soil,Rabi (Winter),98.2,27.7,8.22,Low,Medium,High,Low
+Ranipet,Red Soil,Rabi (Winter),122.8,22.8,6.34,Low,Medium,High,Low
+Theni,Alluvial,Zaid (Summer),57.4,38.9,6.98,Medium,High,Medium,Medium
+Chengalpattu,Red Soil,Kharif (Monsoon),618.2,29.1,6.68,Medium,Medium,Medium,Medium
+Perambalur,Loamy,Kharif (Monsoon),757.2,26.1,6.44,High,Low,Medium,High
+Sivaganga,Red Soil,Kharif (Monsoon),393.8,34.4,6.84,Low,Low,Medium,Low
+Tiruvannamalai,Loamy,Rabi (Winter),121.5,20.3,6.86,High,Low,Medium,High
+Tirunelveli,Alluvial,Rabi (Winter),149.7,26.0,6.28,Medium,Medium,Medium,Medium
+Namakkal,Sandy,Rabi (Winter),83.5,27.7,6.07,Low,Low,Medium,Low
+Madurai,Loamy,Kharif (Monsoon),422.1,25.1,7.17,High,Low,Low,High
+Salem,Black Soil,Zaid (Summer),42.7,34.8,7.04,Low,High,High,Low
+Chennai,Sandy,Kharif (Monsoon),994.6,27.3,6.63,Low,Low,Low,Low
+Vellore,Loamy,Zaid (Summer),17.8,38.1,6.1,High,Low,Medium,High
+Karur,Red Soil,Kharif (Monsoon),829.9,26.1,5.75,Low,Low,High,Low
+Pudukkottai,Alluvial,Zaid (Summer),16.2,34.3,6.59,Medium,Medium,Low,Medium
+Erode,Sandy,Rabi (Winter),157.6,20.1,5.35,Low,Low,Medium,Low
+The Nilgiris,Red Soil,Rabi (Winter),121.2,26.4,6.01,Medium,Low,Medium,Medium
+Ariyalur,Black Soil,Kharif (Monsoon),629.8,26.2,8.26,Medium,Medium,High,Medium
+Kanyakumari,Sandy,Kharif (Monsoon),562.6,33.6,5.14,Low,Medium,Low,Low
+Madurai,Clay,Kharif (Monsoon),767.8,33.9,7.69,Low,Medium,High,Low
+Cuddalore,Sandy,Rabi (Winter),95.0,21.2,5.86,Medium,Medium,Low,Medium
+Pudukkottai,Clay,Kharif (Monsoon),498.2,29.9,7.91,Low,Low,Medium,Low
+Ariyalur,Clay,Zaid (Summer),11.9,37.2,8.08,Medium,Low,High,Medium
+Viluppuram,Clay,Zaid (Summer),68.5,30.9,8.37,Low,Medium,High,Low
+Pudukkottai,Clay,Kharif (Monsoon),826.1,33.1,7.1,Low,Low,High,Low
+Sivaganga,Black Soil,Kharif (Monsoon),890.2,30.1,7.37,Medium,Medium,High,Medium
+Tirupathur,Alluvial,Rabi (Winter),184.4,21.2,6.74,Medium,Medium,Medium,Medium
+Thiruvallur,Black Soil,Rabi (Winter),90.3,25.9,6.63,Medium,High,High,Medium
+Tirunelveli,Black Soil,Rabi (Winter),70.7,27.5,7.68,Low,High,High,Low
+Erode,Sandy,Zaid (Summer),85.1,34.3,6.94,Low,Low,Medium,Low
+Theni,Loamy,Kharif (Monsoon),648.1,33.3,6.95,High,Low,Low,High
+Pudukkottai,Black Soil,Rabi (Winter),81.7,22.5,7.65,Low,Medium,High,Low
+Tirunelveli,Alluvial,Rabi (Winter),108.0,27.4,6.39,Medium,High,Low,Medium
+Salem,Alluvial,Zaid (Summer),35.0,38.1,6.35,High,High,Low,High
+The Nilgiris,Black Soil,Kharif (Monsoon),755.7,29.8,8.33,Low,Medium,High,Low
+Karur,Loamy,Rabi (Winter),140.1,22.2,6.3,Medium,Medium,Low,Medium
+Virudhunagar,Red Soil,Kharif (Monsoon),789.1,25.7,6.63,Low,Medium,Medium,Low
+Tirunelveli,Black Soil,Rabi (Winter),170.8,21.9,7.48,Low,High,High,Low
+Dharmapuri,Clay,Zaid (Summer),52.4,31.4,7.84,Medium,Low,High,Medium
+Tirupathur,Sandy,Rabi (Winter),93.4,23.1,6.74,Low,Low,Low,Low
+Kallakurichi,Red Soil,Zaid (Summer),32.0,38.2,5.86,Low,Medium,Medium,Low
+Dharmapuri,Clay,Kharif (Monsoon),402.2,34.7,8.23,Low,Low,High,Low
+Perambalur,Sandy,Kharif (Monsoon),765.7,33.9,6.5,Low,Low,Medium,Low
+Tenkasi,Alluvial,Zaid (Summer),8.9,38.9,7.79,High,High,Low,High
+Viluppuram,Alluvial,Rabi (Winter),140.4,20.4,7.22,Medium,Medium,Medium,Medium
+Karur,Clay,Zaid (Summer),20.8,30.8,8.19,Low,Medium,High,Low
+Krishnagiri,Black Soil,Kharif (Monsoon),525.2,31.7,6.72,Medium,Medium,High,Medium
+Ranipet,Clay,Zaid (Summer),47.6,35.1,7.29,Low,Medium,High,Low
+Sivaganga,Loamy,Zaid (Summer),66.4,32.1,6.12,High,Low,Medium,High
+Thiruvallur,Alluvial,Zaid (Summer),56.4,37.8,7.84,Medium,High,Medium,Medium
+Coimbatore,Clay,Zaid (Summer),56.9,33.2,7.09,Low,Medium,High,Low
+Ariyalur,Sandy,Kharif (Monsoon),399.0,26.0,6.12,Medium,Medium,Medium,Medium
+Chennai,Black Soil,Rabi (Winter),142.4,29.7,6.52,Low,High,High,Low
+Dharmapuri,Clay,Kharif (Monsoon),671.8,34.1,7.8,Medium,Low,High,Medium
+Viluppuram,Loamy,Kharif (Monsoon),705.8,33.9,7.41,High,Medium,Low,High
+Viluppuram,Sandy,Kharif (Monsoon),860.0,29.5,5.37,Medium,Medium,Medium,Medium
+Cuddalore,Sandy,Kharif (Monsoon),553.5,30.6,5.92,Low,Low,Medium,Low
+Chengalpattu,Black Soil,Zaid (Summer),58.5,31.9,7.83,Medium,Medium,Medium,Medium
+Vellore,Clay,Zaid (Summer),49.3,37.4,7.66,Low,Medium,High,Low
+Tirunelveli,Sandy,Zaid (Summer),11.7,30.3,5.59,Low,Low,Medium,Low
+Chennai,Clay,Kharif (Monsoon),383.4,26.5,8.14,Low,Low,High,Low
+Mayiladuthurai,Loamy,Rabi (Winter),195.0,29.3,6.91,High,Low,Low,High
+The Nilgiris,Red Soil,Rabi (Winter),75.2,23.3,5.95,Low,Medium,Medium,Low
+Pudukkottai,Red Soil,Kharif (Monsoon),476.4,25.5,5.52,Low,Medium,Medium,Low
+Erode,Clay,Zaid (Summer),73.9,34.1,8.35,Medium,Low,High,Medium
+Namakkal,Sandy,Zaid (Summer),89.6,34.5,6.28,Low,Low,Low,Low
+Cuddalore,Red Soil,Kharif (Monsoon),368.0,30.9,6.67,Low,Medium,High,Low
+Sivaganga,Red Soil,Kharif (Monsoon),931.3,34.8,5.93,Low,Low,Medium,Low
+Ariyalur,Red Soil,Zaid (Summer),8.7,34.0,6.1,Low,Low,High,Low
+Virudhunagar,Sandy,Zaid (Summer),43.2,31.6,5.52,Medium,Medium,Medium,Medium
+Erode,Sandy,Kharif (Monsoon),717.5,25.1,5.1,Low,Low,Low,Low
+Krishnagiri,Alluvial,Rabi (Winter),74.0,21.1,6.11,High,High,Low,High
+Ramanathapuram,Alluvial,Rabi (Winter),50.4,24.8,7.03,High,High,Medium,High
+Ariyalur,Black Soil,Rabi (Winter),120.5,23.4,8.39,Medium,Medium,High,Medium
+Tirupathur,Sandy,Rabi (Winter),84.9,29.9,5.36,Low,Low,Low,Low
+Tirupathur,Black Soil,Zaid (Summer),73.4,32.0,6.88,Medium,Medium,High,Medium
+Thoothukudi,Black Soil,Rabi (Winter),95.3,21.0,6.98,Low,High,Medium,Low
+Chennai,Loamy,Kharif (Monsoon),962.6,25.9,6.62,High,Medium,Medium,High
+Ranipet,Clay,Zaid (Summer),89.6,38.6,8.29,Low,Medium,High,Low
+Tirunelveli,Clay,Kharif (Monsoon),728.8,28.5,7.95,Low,Low,High,Low
+Viluppuram,Clay,Zaid (Summer),84.7,31.2,7.51,Medium,Low,High,Medium
+The Nilgiris,Sandy,Rabi (Winter),89.6,27.6,5.36,Medium,Low,Medium,Medium
+Tiruchirappalli,Red Soil,Zaid (Summer),89.5,39.8,5.94,Low,Low,Medium,Low
+Tiruchirappalli,Black Soil,Rabi (Winter),90.3,23.4,6.85,Medium,Medium,High,Medium
+Madurai,Black Soil,Rabi (Winter),57.1,23.4,8.17,Medium,Medium,High,Medium
+Coimbatore,Sandy,Rabi (Winter),77.5,22.6,6.06,Low,Medium,Medium,Low
+Tiruchirappalli,Black Soil,Kharif (Monsoon),979.1,31.4,7.24,Low,High,High,Low
+Salem,Red Soil,Kharif (Monsoon),362.6,34.2,6.5,Medium,Low,Medium,Medium
+Ranipet,Black Soil,Zaid (Summer),54.3,33.0,7.24,Low,High,Medium,Low
+Pudukkottai,Alluvial,Zaid (Summer),71.6,32.4,7.13,High,Medium,Medium,High
+Tiruvannamalai,Alluvial,Zaid (Summer),95.8,34.7,7.25,High,Medium,Medium,High
+Chennai,Loamy,Rabi (Winter),86.4,22.6,7.32,Medium,Low,Medium,Medium
+Perambalur,Alluvial,Kharif (Monsoon),653.9,25.8,6.19,High,High,Low,High
+Tiruchirappalli,Sandy,Rabi (Winter),91.7,24.2,6.64,Medium,Medium,Medium,Medium
+Ranipet,Red Soil,Kharif (Monsoon),774.8,34.0,5.79,Low,Low,Medium,Low
+Cuddalore,Black Soil,Zaid (Summer),66.8,39.0,6.62,Medium,High,High,Medium
+Ramanathapuram,Clay,Zaid (Summer),40.8,38.8,7.25,Low,Low,Medium,Low
+Mayiladuthurai,Red Soil,Kharif (Monsoon),857.6,26.8,6.21,Low,Low,Medium,Low
+Mayiladuthurai,Clay,Kharif (Monsoon),496.6,28.9,7.27,Low,Medium,High,Low
+Tiruppur,Clay,Zaid (Summer),27.7,34.3,8.09,Medium,Medium,High,Medium
+Mayiladuthurai,Alluvial,Rabi (Winter),85.8,24.0,6.83,Medium,High,Low,Medium
+Viluppuram,Sandy,Kharif (Monsoon),443.9,35.0,5.84,Low,Low,Medium,Low
+Perambalur,Clay,Rabi (Winter),126.6,27.1,7.43,Low,Medium,High,Low
+Tenkasi,Black Soil,Kharif (Monsoon),832.7,31.0,6.81,Low,High,Medium,Low
+Tenkasi,Black Soil,Kharif (Monsoon),963.4,33.2,7.28,Medium,Medium,Medium,Medium
+Mayiladuthurai,Sandy,Zaid (Summer),21.3,35.4,6.79,Low,Low,Low,Low
+Tenkasi,Loamy,Zaid (Summer),83.0,31.4,7.46,Medium,Medium,Low,Medium
+Pudukkottai,Black Soil,Kharif (Monsoon),893.1,32.4,6.7,Low,High,Medium,Low
+Pudukkottai,Red Soil,Rabi (Winter),141.3,27.9,6.09,Low,Low,Medium,Low
+Erode,Black Soil,Zaid (Summer),3.6,30.8,8.46,Medium,Medium,High,Medium
+Thanjavur,Alluvial,Kharif (Monsoon),429.3,33.8,6.09,High,High,Low,High
+Vellore,Sandy,Rabi (Winter),51.5,29.9,6.81,Medium,Low,Low,Medium
+Dharmapuri,Sandy,Rabi (Winter),88.0,27.1,5.03,Low,Medium,Medium,Low
+Kancheepuram,Red Soil,Kharif (Monsoon),376.9,28.8,6.69,Low,Low,Medium,Low
+Coimbatore,Alluvial,Rabi (Winter),55.6,27.0,7.71,Medium,Medium,Low,Medium
+Viluppuram,Loamy,Zaid (Summer),85.3,32.4,6.33,Medium,Medium,Medium,Medium
+Tiruppur,Red Soil,Kharif (Monsoon),401.6,34.0,6.35,Low,Low,Medium,Low
+Perambalur,Loamy,Rabi (Winter),186.3,21.0,7.03,Medium,Low,Medium,Medium
+Tenkasi,Loamy,Kharif (Monsoon),455.4,30.3,6.9,Medium,Medium,Low,Medium
+Nagapattinam,Loamy,Zaid (Summer),83.9,35.1,6.03,High,Medium,Low,High
+Ariyalur,Black Soil,Rabi (Winter),73.5,24.8,7.78,Medium,Medium,High,Medium
+Vellore,Alluvial,Zaid (Summer),41.4,33.4,7.34,High,High,Medium,High
+Tirunelveli,Sandy,Zaid (Summer),35.8,36.5,5.23,Medium,Low,Low,Medium
+Krishnagiri,Alluvial,Zaid (Summer),28.1,39.2,7.3,Medium,High,Low,Medium
+The Nilgiris,Alluvial,Kharif (Monsoon),699.3,28.3,6.44,Medium,Medium,Low,Medium
+Salem,Red Soil,Kharif (Monsoon),729.3,27.1,6.52,Low,Low,Medium,Low
+Tirunelveli,Sandy,Zaid (Summer),78.8,34.6,5.06,Medium,Low,Medium,Medium
+Ariyalur,Sandy,Rabi (Winter),81.2,28.0,6.11,Medium,Low,Low,Medium
+Madurai,Red Soil,Rabi (Winter),155.3,24.8,5.86,Low,Medium,Medium,Low
+Erode,Clay,Rabi (Winter),123.8,22.8,7.81,Low,Medium,High,Low
+Salem,Red Soil,Zaid (Summer),83.1,34.2,6.5,Medium,Low,High,Medium
+Kancheepuram,Clay,Kharif (Monsoon),377.6,29.5,7.53,Low,Low,Medium,Low
+Pudukkottai,Alluvial,Rabi (Winter),71.1,27.0,6.5,High,Medium,Medium,High
+Tiruchirappalli,Clay,Zaid (Summer),54.2,34.6,7.68,Low,Medium,High,Low
+Tiruppur,Black Soil,Zaid (Summer),64.7,32.0,6.88,Medium,High,High,Medium
+Tenkasi,Clay,Rabi (Winter),142.3,26.1,8.17,Low,Low,High,Low
+Pudukkottai,Sandy,Kharif (Monsoon),924.7,28.4,6.12,Low,Low,Medium,Low
+Sivaganga,Clay,Zaid (Summer),1.9,30.6,7.71,Low,Low,Medium,Low
+The Nilgiris,Black Soil,Kharif (Monsoon),342.0,32.5,6.8,Low,Medium,High,Low
+Mayiladuthurai,Loamy,Zaid (Summer),96.7,35.9,7.37,High,Low,Medium,High
+Kanyakumari,Black Soil,Zaid (Summer),67.1,39.2,7.32,Low,Medium,High,Low
+Nagapattinam,Clay,Zaid (Summer),60.0,37.3,7.3,Low,Medium,High,Low
+The Nilgiris,Red Soil,Rabi (Winter),52.5,25.1,6.06,Medium,Low,Medium,Medium
+Tenkasi,Sandy,Kharif (Monsoon),947.0,32.5,6.31,Low,Low,Medium,Low
+Karur,Clay,Rabi (Winter),189.6,26.1,8.43,Medium,Low,High,Medium
+Vellore,Clay,Rabi (Winter),57.4,25.2,7.59,Medium,Low,High,Medium
+Ariyalur,Black Soil,Zaid (Summer),98.7,39.2,7.2,Low,High,High,Low
+Ramanathapuram,Sandy,Zaid (Summer),43.7,34.2,5.77,Low,Medium,Low,Low
+Thiruvarur,Black Soil,Rabi (Winter),182.8,22.7,7.68,Low,Medium,High,Low
+Kallakurichi,Sandy,Zaid (Summer),64.0,39.9,5.0,Medium,Low,Low,Medium
+Karur,Black Soil,Zaid (Summer),8.3,35.7,8.14,Low,Medium,High,Low
+Tiruvannamalai,Clay,Kharif (Monsoon),909.3,28.0,8.48,Low,Medium,High,Low
+Kallakurichi,Black Soil,Zaid (Summer),60.1,40.0,7.31,Low,Medium,High,Low
+Chennai,Alluvial,Kharif (Monsoon),394.0,32.9,7.31,Medium,Medium,Medium,Medium
+Chennai,Sandy,Zaid (Summer),37.2,31.7,5.1,Medium,Low,Medium,Medium
+Virudhunagar,Red Soil,Kharif (Monsoon),581.6,30.6,5.72,Low,Low,Medium,Low
+Virudhunagar,Alluvial,Rabi (Winter),171.4,22.2,7.2,Medium,High,Low,Medium
+Perambalur,Loamy,Zaid (Summer),38.9,33.1,6.79,High,Low,Medium,High
+Salem,Black Soil,Kharif (Monsoon),541.9,26.5,6.78,Low,High,Medium,Low
+The Nilgiris,Black Soil,Zaid (Summer),82.4,32.4,8.23,Medium,High,High,Medium
+Tiruppur,Sandy,Kharif (Monsoon),923.2,28.1,5.98,Low,Low,Medium,Low
+Vellore,Alluvial,Kharif (Monsoon),879.8,28.8,7.17,High,Medium,Medium,High
+Ariyalur,Sandy,Zaid (Summer),45.1,34.9,5.1,Low,Low,Low,Low
+Namakkal,Red Soil,Rabi (Winter),124.9,20.5,6.49,Low,Low,Medium,Low
+Erode,Alluvial,Zaid (Summer),90.9,38.8,7.56,High,High,Medium,High
+Tiruvannamalai,Black Soil,Zaid (Summer),6.0,37.3,7.83,Low,Medium,High,Low
+Theni,Clay,Zaid (Summer),61.6,31.3,7.62,Low,Medium,High,Low
+Thiruvallur,Loamy,Rabi (Winter),90.5,22.4,6.25,High,Low,Medium,High
+Karur,Sandy,Zaid (Summer),69.3,33.9,6.56,Low,Medium,Low,Low
+Viluppuram,Sandy,Zaid (Summer),34.8,39.5,5.01,Low,Low,Medium,Low
+Nagapattinam,Sandy,Zaid (Summer),86.9,32.1,5.96,Medium,Medium,Low,Medium
+Krishnagiri,Loamy,Rabi (Winter),135.2,23.8,6.53,High,Medium,Medium,High
+Ramanathapuram,Alluvial,Zaid (Summer),96.7,35.3,6.26,High,Medium,Medium,High
+Erode,Alluvial,Kharif (Monsoon),547.4,32.2,6.61,Medium,High,Low,Medium
+Tiruvannamalai,Loamy,Zaid (Summer),5.5,32.6,6.79,Medium,Low,Low,Medium
+Erode,Sandy,Kharif (Monsoon),569.2,30.0,6.29,Low,Medium,Low,Low
+Ramanathapuram,Loamy,Kharif (Monsoon),651.8,29.8,6.44,High,Low,Medium,High
+Mayiladuthurai,Red Soil,Kharif (Monsoon),568.6,31.0,6.12,Low,Low,High,Low
+Tiruppur,Sandy,Zaid (Summer),51.1,37.7,5.21,Low,Low,Medium,Low
+Chengalpattu,Sandy,Rabi (Winter),187.3,25.6,5.57,Low,Medium,Medium,Low
+Kallakurichi,Alluvial,Kharif (Monsoon),313.9,26.7,6.15,High,Medium,Low,High
+Thiruvarur,Clay,Kharif (Monsoon),680.6,34.9,7.16,Low,Low,High,Low
+Thanjavur,Loamy,Zaid (Summer),94.6,31.2,6.85,High,Low,Medium,High
+Kallakurichi,Red Soil,Kharif (Monsoon),305.3,33.3,6.13,Medium,Low,Medium,Medium
+Virudhunagar,Alluvial,Zaid (Summer),18.7,39.7,6.0,High,High,Medium,High
+Cuddalore,Loamy,Zaid (Summer),20.2,39.8,6.5,High,Medium,Low,High
+Perambalur,Alluvial,Kharif (Monsoon),839.2,27.7,6.86,High,High,Medium,High
+Madurai,Alluvial,Rabi (Winter),199.7,25.6,6.71,Medium,High,Low,Medium
+Dharmapuri,Loamy,Rabi (Winter),115.6,26.2,6.98,High,Low,Low,High
+Tiruchirappalli,Red Soil,Kharif (Monsoon),997.4,26.7,5.6,Medium,Low,High,Medium
+Krishnagiri,Loamy,Zaid (Summer),26.8,31.4,6.95,Medium,Low,Low,Medium
+Erode,Clay,Zaid (Summer),83.0,34.6,7.82,Medium,Low,High,Medium
+Mayiladuthurai,Loamy,Zaid (Summer),61.6,34.0,6.15,Medium,Medium,Medium,Medium
+Ramanathapuram,Alluvial,Kharif (Monsoon),450.3,28.0,7.81,High,Medium,Medium,High
+Tiruchirappalli,Loamy,Rabi (Winter),188.4,25.6,7.4,High,Medium,Medium,High
+Tirupathur,Clay,Rabi (Winter),85.4,24.3,7.08,Low,Medium,High,Low
+Thoothukudi,Loamy,Zaid (Summer),26.7,32.4,7.32,High,Medium,Medium,High
+Erode,Alluvial,Rabi (Winter),162.2,28.1,6.43,High,High,Medium,High
+Chengalpattu,Loamy,Rabi (Winter),87.7,25.4,7.17,High,Medium,Low,High
+Sivaganga,Loamy,Zaid (Summer),5.8,36.4,7.13,Medium,Low,Low,Medium
+Namakkal,Red Soil,Rabi (Winter),160.2,20.2,6.01,Medium,Low,High,Medium
+Karur,Clay,Zaid (Summer),20.0,31.3,7.14,Medium,Low,High,Medium
+Ramanathapuram,Clay,Rabi (Winter),181.4,25.8,7.1,Low,Medium,High,Low
+Ramanathapuram,Clay,Kharif (Monsoon),445.3,29.4,7.17,Medium,Low,High,Medium
+Thiruvarur,Sandy,Kharif (Monsoon),808.2,27.8,5.66,Low,Low,Medium,Low
+Vellore,Red Soil,Rabi (Winter),152.2,20.3,6.13,Low,Low,High,Low
+Madurai,Clay,Zaid (Summer),15.6,31.2,7.03,Medium,Low,Medium,Medium
+Madurai,Alluvial,Rabi (Winter),157.9,21.1,6.92,High,High,Medium,High
+Chengalpattu,Loamy,Zaid (Summer),3.1,35.7,6.19,High,Medium,Medium,High
+Sivaganga,Red Soil,Rabi (Winter),110.1,28.1,6.12,Low,Medium,Medium,Low
+Kallakurichi,Red Soil,Rabi (Winter),74.0,26.3,6.76,Low,Medium,Medium,Low
+Kallakurichi,Black Soil,Zaid (Summer),54.2,32.3,7.82,Low,High,High,Low
+Thiruvarur,Black Soil,Zaid (Summer),55.0,30.7,6.6,Low,Medium,High,Low
+Karur,Alluvial,Zaid (Summer),74.4,31.5,7.29,High,High,Low,High
+Tiruvannamalai,Sandy,Kharif (Monsoon),599.0,27.6,6.12,Low,Low,Low,Low
+Tirunelveli,Sandy,Zaid (Summer),8.2,37.8,5.19,Medium,Low,Medium,Medium
+The Nilgiris,Loamy,Rabi (Winter),72.1,27.8,6.94,High,Medium,Low,High
+Ramanathapuram,Loamy,Kharif (Monsoon),777.6,30.3,7.04,Medium,Low,Low,Medium
+Chengalpattu,Loamy,Zaid (Summer),12.4,37.1,7.13,Medium,Medium,Low,Medium
+Thiruvallur,Alluvial,Rabi (Winter),178.9,24.7,6.89,Medium,High,Medium,Medium
+Viluppuram,Sandy,Zaid (Summer),35.8,31.2,6.26,Medium,Medium,Low,Medium
+Kancheepuram,Loamy,Rabi (Winter),124.8,25.9,7.36,Medium,Low,Low,Medium
+Mayiladuthurai,Black Soil,Zaid (Summer),85.1,36.7,7.81,Low,Medium,High,Low
+Thanjavur,Alluvial,Zaid (Summer),63.8,36.3,6.19,High,Medium,Low,High
+Kallakurichi,Loamy,Rabi (Winter),104.8,28.0,7.38,Medium,Low,Low,Medium
+Thoothukudi,Loamy,Zaid (Summer),57.3,38.9,7.29,Medium,Medium,Low,Medium
+Tiruvannamalai,Sandy,Zaid (Summer),78.7,32.7,5.7,Low,Medium,Medium,Low
+Coimbatore,Black Soil,Kharif (Monsoon),744.3,25.5,8.49,Medium,Medium,High,Medium
+Tiruchirappalli,Alluvial,Rabi (Winter),174.3,26.0,7.5,Medium,Medium,Medium,Medium
+Viluppuram,Alluvial,Rabi (Winter),78.4,24.1,6.68,High,High,Low,High
+Sivaganga,Alluvial,Rabi (Winter),51.6,24.9,7.02,High,Medium,Medium,High
+Viluppuram,Alluvial,Kharif (Monsoon),516.3,30.3,6.48,High,High,Medium,High
+Theni,Alluvial,Rabi (Winter),156.7,26.3,7.28,High,Medium,Medium,High
+Dindigul,Clay,Zaid (Summer),33.2,31.0,8.49,Medium,Medium,Medium,Medium
+Chengalpattu,Clay,Zaid (Summer),16.6,38.5,7.9,Low,Low,High,Low
+Ramanathapuram,Sandy,Kharif (Monsoon),988.9,32.1,6.54,Low,Low,Low,Low
+Nagapattinam,Clay,Kharif (Monsoon),371.9,25.1,7.64,Low,Medium,High,Low
+Namakkal,Clay,Rabi (Winter),195.4,25.9,8.12,Low,Medium,High,Low
+Tirunelveli,Clay,Zaid (Summer),30.1,35.5,7.16,Medium,Low,High,Medium
+Theni,Black Soil,Zaid (Summer),99.9,39.4,7.31,Low,High,High,Low
+Karur,Loamy,Kharif (Monsoon),573.5,28.4,6.69,High,Medium,Medium,High
+Virudhunagar,Red Soil,Kharif (Monsoon),608.1,29.8,6.74,Low,Low,Medium,Low
+Cuddalore,Sandy,Zaid (Summer),36.8,31.8,5.08,Medium,Medium,Medium,Medium
+Dharmapuri,Alluvial,Zaid (Summer),14.4,38.3,7.35,High,Medium,Low,High
+Perambalur,Red Soil,Zaid (Summer),32.4,38.6,6.09,Medium,Low,Medium,Medium
+Ariyalur,Clay,Zaid (Summer),25.9,30.2,7.34,Low,Medium,High,Low
+Nagapattinam,Sandy,Kharif (Monsoon),836.2,26.6,5.18,Low,Low,Low,Low
+Vellore,Alluvial,Rabi (Winter),82.8,22.8,7.68,Medium,Medium,Low,Medium
+Tiruchirappalli,Alluvial,Rabi (Winter),198.7,20.2,6.08,Medium,High,Medium,Medium
+Virudhunagar,Sandy,Zaid (Summer),8.8,35.9,5.17,Medium,Low,Low,Medium
+Tirunelveli,Loamy,Kharif (Monsoon),519.9,28.4,7.06,High,Medium,Medium,High
+Vellore,Sandy,Zaid (Summer),34.1,39.6,5.16,Low,Medium,Medium,Low
+Kallakurichi,Alluvial,Kharif (Monsoon),691.3,29.0,7.57,High,High,Low,High
+Thiruvallur,Clay,Zaid (Summer),72.7,35.5,7.77,Low,Medium,Medium,Low
+Thoothukudi,Red Soil,Rabi (Winter),167.6,25.0,6.21,Medium,Medium,Medium,Medium
+Viluppuram,Black Soil,Zaid (Summer),67.5,30.9,7.44,Medium,High,High,Medium
+Dharmapuri,Clay,Kharif (Monsoon),600.7,25.4,8.33,Medium,Low,Medium,Medium
+Kallakurichi,Red Soil,Kharif (Monsoon),876.2,26.8,6.41,Low,Low,Medium,Low
+Kanyakumari,Red Soil,Rabi (Winter),95.6,24.7,6.39,Low,Low,High,Low
+Thanjavur,Sandy,Zaid (Summer),23.1,30.5,6.65,Medium,Low,Medium,Medium
+Karur,Loamy,Zaid (Summer),78.2,35.7,7.03,Medium,Low,Medium,Medium
+Karur,Red Soil,Zaid (Summer),13.2,32.6,6.6,Low,Low,Medium,Low
+Viluppuram,Loamy,Rabi (Winter),133.8,20.8,7.39,High,Low,Low,High
+Salem,Sandy,Kharif (Monsoon),405.0,31.7,6.81,Low,Medium,Low,Low
+Erode,Red Soil,Kharif (Monsoon),520.0,26.4,6.32,Low,Low,Medium,Low
+Karur,Clay,Zaid (Summer),52.2,31.6,8.1,Low,Low,Medium,Low
+Thiruvarur,Black Soil,Rabi (Winter),163.8,21.6,8.33,Medium,High,High,Medium
+Chennai,Loamy,Rabi (Winter),76.6,21.5,6.46,High,Low,Low,High
+Chengalpattu,Sandy,Zaid (Summer),21.2,37.6,6.44,Low,Low,Low,Low
+Dharmapuri,Sandy,Rabi (Winter),124.6,28.0,5.89,Low,Low,Medium,Low
+Tirunelveli,Loamy,Kharif (Monsoon),738.6,33.1,7.33,High,Medium,Medium,High
+Ranipet,Clay,Rabi (Winter),140.8,29.6,8.23,Low,Low,High,Low
+Cuddalore,Alluvial,Zaid (Summer),11.0,38.6,6.49,High,Medium,Low,High
+Krishnagiri,Black Soil,Zaid (Summer),7.1,36.4,6.56,Low,High,High,Low
+Madurai,Red Soil,Kharif (Monsoon),495.1,25.1,6.31,Low,Medium,Medium,Low
+Tirunelveli,Clay,Rabi (Winter),120.4,27.1,7.7,Medium,Medium,High,Medium
+Thiruvarur,Sandy,Zaid (Summer),95.1,38.1,6.88,Low,Medium,Low,Low
+Perambalur,Loamy,Kharif (Monsoon),516.0,30.4,6.69,High,Low,Medium,High
+Mayiladuthurai,Alluvial,Kharif (Monsoon),711.6,33.9,7.28,High,Medium,Medium,High
+Virudhunagar,Alluvial,Kharif (Monsoon),645.6,25.3,7.41,High,High,Medium,High
+Tirunelveli,Loamy,Kharif (Monsoon),415.1,31.4,7.35,Medium,Medium,Low,Medium
+Kancheepuram,Sandy,Rabi (Winter),163.2,29.8,5.52,Low,Low,Low,Low
+Ranipet,Black Soil,Zaid (Summer),82.4,37.4,8.33,Low,Medium,High,Low
+Chengalpattu,Loamy,Kharif (Monsoon),670.3,30.8,7.37,Medium,Medium,Medium,Medium
+Thanjavur,Alluvial,Zaid (Summer),76.3,32.4,6.75,High,Medium,Low,High
+Viluppuram,Black Soil,Kharif (Monsoon),336.2,32.1,7.58,Low,High,High,Low
+Namakkal,Loamy,Zaid (Summer),62.9,39.9,6.67,Medium,Low,Low,Medium
+The Nilgiris,Loamy,Zaid (Summer),29.6,33.4,6.65,Medium,Low,Medium,Medium
+Tiruppur,Red Soil,Zaid (Summer),97.0,31.3,5.85,Low,Low,Medium,Low
+Tiruvannamalai,Loamy,Rabi (Winter),167.9,25.0,6.58,High,Low,Medium,High
+Mayiladuthurai,Loamy,Kharif (Monsoon),453.5,26.2,6.74,High,Medium,Medium,High
+Ranipet,Clay,Zaid (Summer),60.5,36.1,7.05,Medium,Medium,High,Medium
+Thiruvarur,Red Soil,Zaid (Summer),36.3,35.6,6.52,Low,Low,Medium,Low
+Kancheepuram,Alluvial,Rabi (Winter),152.6,25.7,6.41,High,High,Low,High
+Thoothukudi,Loamy,Kharif (Monsoon),477.8,29.9,6.6,High,Medium,Medium,High
+Perambalur,Loamy,Zaid (Summer),84.9,30.8,6.32,High,Low,Medium,High
+Krishnagiri,Clay,Zaid (Summer),66.7,32.3,7.62,Low,Low,High,Low
+Thoothukudi,Clay,Rabi (Winter),127.5,24.2,8.21,Low,Low,High,Low
+Tirunelveli,Sandy,Rabi (Winter),191.4,29.0,5.82,Low,Medium,Low,Low
+Coimbatore,Clay,Rabi (Winter),90.5,24.1,7.3,Low,Medium,Medium,Low
+Mayiladuthurai,Red Soil,Kharif (Monsoon),781.6,33.1,6.83,Low,Medium,Medium,Low
+Madurai,Black Soil,Kharif (Monsoon),333.9,25.7,6.65,Medium,Medium,Medium,Medium
+Krishnagiri,Black Soil,Kharif (Monsoon),789.9,33.6,6.75,Low,High,Medium,Low
+Chennai,Alluvial,Rabi (Winter),143.9,21.6,6.37,Medium,High,Medium,Medium
+Thanjavur,Alluvial,Kharif (Monsoon),632.0,33.1,6.1,Medium,High,Medium,Medium
+Madurai,Black Soil,Zaid (Summer),73.1,31.8,8.17,Medium,Medium,High,Medium
+Thiruvallur,Red Soil,Kharif (Monsoon),962.8,28.5,6.73,Low,Low,Medium,Low
+Kallakurichi,Clay,Kharif (Monsoon),489.3,30.6,7.34,Low,Low,High,Low
+Ramanathapuram,Alluvial,Kharif (Monsoon),762.0,28.0,6.13,High,High,Low,High
+Kanyakumari,Clay,Kharif (Monsoon),871.3,34.0,8.15,Low,Medium,High,Low
+Viluppuram,Alluvial,Rabi (Winter),198.0,25.6,7.67,Medium,High,Medium,Medium
+Karur,Loamy,Zaid (Summer),71.4,38.1,6.14,High,Low,Medium,High
+Theni,Clay,Rabi (Winter),118.0,28.6,7.71,Medium,Low,Medium,Medium
+Thoothukudi,Sandy,Kharif (Monsoon),995.7,29.1,5.88,Low,Medium,Low,Low
+Cuddalore,Red Soil,Rabi (Winter),76.7,25.2,6.42,Low,Low,High,Low
+Madurai,Loamy,Kharif (Monsoon),500.0,30.6,6.65,Medium,Low,Low,Medium
+Perambalur,Black Soil,Rabi (Winter),83.1,28.2,7.93,Medium,High,High,Medium
+Tirunelveli,Red Soil,Zaid (Summer),56.4,31.9,6.3,Low,Low,Medium,Low
+Tiruchirappalli,Alluvial,Rabi (Winter),80.6,21.7,7.24,High,Medium,Medium,High
+Cuddalore,Alluvial,Rabi (Winter),168.7,24.1,6.02,Medium,Medium,Low,Medium
+Tirupathur,Black Soil,Rabi (Winter),186.6,29.0,7.82,Low,Medium,High,Low
+Kancheepuram,Alluvial,Kharif (Monsoon),472.6,34.7,6.34,High,High,Medium,High
+The Nilgiris,Clay,Rabi (Winter),93.2,27.1,8.02,Medium,Low,High,Medium
+Thanjavur,Clay,Zaid (Summer),55.6,33.1,8.14,Medium,Low,High,Medium
+The Nilgiris,Black Soil,Rabi (Winter),131.1,20.1,7.94,Low,Medium,High,Low
+Thiruvarur,Clay,Kharif (Monsoon),924.6,33.9,8.17,Low,Low,High,Low
+Thiruvallur,Red Soil,Kharif (Monsoon),391.9,29.0,6.11,Low,Medium,High,Low
+Dindigul,Sandy,Rabi (Winter),187.1,20.7,5.41,Low,Low,Low,Low
+Dindigul,Red Soil,Kharif (Monsoon),584.2,25.4,6.24,Low,Low,High,Low
+Mayiladuthurai,Red Soil,Rabi (Winter),195.4,21.8,6.19,Low,Low,Medium,Low
+Salem,Red Soil,Zaid (Summer),50.6,32.4,5.92,Medium,Medium,Medium,Medium
+Karur,Red Soil,Kharif (Monsoon),428.6,25.1,6.42,Low,Low,Medium,Low
+Virudhunagar,Clay,Zaid (Summer),44.2,30.0,7.22,Medium,Low,Medium,Medium
+Dindigul,Loamy,Kharif (Monsoon),667.8,30.9,6.6,High,Low,Medium,High
+Thiruvarur,Clay,Zaid (Summer),71.0,32.2,8.2,Low,Medium,High,Low
+Thiruvarur,Loamy,Rabi (Winter),133.3,21.7,6.08,High,Medium,Medium,High
+Krishnagiri,Black Soil,Kharif (Monsoon),825.8,33.8,8.36,Low,Medium,High,Low
+Kancheepuram,Alluvial,Rabi (Winter),123.0,29.3,6.35,Medium,High,Low,Medium
+Krishnagiri,Black Soil,Rabi (Winter),144.9,20.7,7.54,Low,High,High,Low
+Thanjavur,Sandy,Kharif (Monsoon),612.1,34.7,5.91,Low,Low,Low,Low
+Nagapattinam,Red Soil,Kharif (Monsoon),717.2,34.2,6.18,Low,Medium,Medium,Low
+Mayiladuthurai,Sandy,Zaid (Summer),67.2,37.8,5.67,Low,Medium,Low,Low
+Thiruvallur,Clay,Kharif (Monsoon),463.5,26.2,8.43,Medium,Low,Medium,Medium
+Thiruvarur,Sandy,Zaid (Summer),47.0,36.1,6.66,Medium,Medium,Low,Medium
+Karur,Black Soil,Kharif (Monsoon),528.6,33.4,7.03,Low,High,High,Low
+Madurai,Clay,Rabi (Winter),170.9,30.0,8.4,Low,Medium,Medium,Low
+Sivaganga,Loamy,Zaid (Summer),56.8,34.4,6.08,Medium,Medium,Low,Medium
+Tiruppur,Red Soil,Kharif (Monsoon),704.6,34.3,6.59,Medium,Low,Medium,Medium
+Mayiladuthurai,Red Soil,Zaid (Summer),92.5,35.9,6.67,Medium,Low,High,Medium
+Mayiladuthurai,Sandy,Rabi (Winter),93.1,23.1,6.15,Low,Low,Low,Low
+Mayiladuthurai,Black Soil,Kharif (Monsoon),614.5,29.1,8.16,Low,Medium,High,Low
+Madurai,Red Soil,Rabi (Winter),91.7,29.9,6.77,Low,Low,Medium,Low
+Thoothukudi,Black Soil,Rabi (Winter),146.2,20.1,7.6,Low,Medium,Medium,Low
+Perambalur,Clay,Kharif (Monsoon),792.1,29.2,8.37,Low,Medium,High,Low
+Kanyakumari,Alluvial,Kharif (Monsoon),490.1,27.4,6.96,High,High,Medium,High
+Thoothukudi,Loamy,Rabi (Winter),107.1,25.2,6.22,Medium,Medium,Low,Medium
+Kallakurichi,Alluvial,Zaid (Summer),24.7,39.3,7.86,High,High,Medium,High
+Kancheepuram,Alluvial,Kharif (Monsoon),859.1,28.5,6.41,Medium,High,Medium,Medium
+Tenkasi,Loamy,Zaid (Summer),45.9,35.6,6.84,Medium,Low,Medium,Medium
+Dindigul,Sandy,Kharif (Monsoon),420.6,33.8,6.73,Medium,Medium,Medium,Medium
+Viluppuram,Red Soil,Kharif (Monsoon),734.2,31.2,6.21,Low,Low,High,Low
+Thoothukudi,Loamy,Kharif (Monsoon),325.7,25.5,7.47,High,Medium,Medium,High
+Krishnagiri,Clay,Kharif (Monsoon),614.0,30.8,8.06,Low,Medium,High,Low
+Kanyakumari,Loamy,Zaid (Summer),31.7,40.0,6.68,High,Low,Low,High
+Chennai,Loamy,Zaid (Summer),44.6,38.9,6.43,High,Low,Low,High
+Kancheepuram,Alluvial,Rabi (Winter),124.6,25.1,7.06,High,Medium,Low,High
+Ariyalur,Black Soil,Kharif (Monsoon),355.2,27.7,8.24,Medium,Medium,High,Medium
+Kanyakumari,Alluvial,Zaid (Summer),55.6,30.8,7.13,High,High,Low,High
+Vellore,Clay,Zaid (Summer),72.2,31.0,7.18,Medium,Low,Medium,Medium
+Kallakurichi,Alluvial,Kharif (Monsoon),363.7,31.3,6.56,High,High,Low,High
+Vellore,Sandy,Zaid (Summer),12.1,38.6,6.96,Low,Low,Medium,Low
+Kallakurichi,Sandy,Kharif (Monsoon),580.7,32.9,5.81,Low,Medium,Low,Low
+Ranipet,Loamy,Rabi (Winter),192.6,27.0,6.93,Medium,Low,Medium,Medium
+Thiruvallur,Clay,Kharif (Monsoon),599.6,27.5,8.29,Low,Low,Medium,Low
+Perambalur,Loamy,Zaid (Summer),61.7,30.3,7.38,High,Low,Low,High
+Chennai,Red Soil,Rabi (Winter),124.4,28.7,6.79,Medium,Low,High,Medium
+Ranipet,Red Soil,Rabi (Winter),70.2,21.8,5.73,Medium,Medium,Medium,Medium
+Tiruppur,Alluvial,Kharif (Monsoon),742.1,26.8,6.32,High,High,Low,High
+Theni,Sandy,Kharif (Monsoon),581.8,32.2,6.9,Low,Low,Low,Low
+Nagapattinam,Alluvial,Rabi (Winter),92.1,29.2,7.43,High,High,Medium,High
+Perambalur,Sandy,Rabi (Winter),148.4,23.3,5.57,Low,Low,Medium,Low
+Tenkasi,Black Soil,Rabi (Winter),156.1,29.0,6.91,Low,High,Medium,Low
+Ariyalur,Clay,Zaid (Summer),32.9,34.7,7.13,Low,Medium,High,Low
+Viluppuram,Clay,Kharif (Monsoon),548.2,34.7,7.66,Low,Low,High,Low
+Theni,Loamy,Rabi (Winter),128.1,21.0,6.58,High,Medium,Medium,High
+Kanyakumari,Black Soil,Kharif (Monsoon),749.5,27.6,8.22,Low,Medium,High,Low
+Sivaganga,Red Soil,Zaid (Summer),54.8,39.1,6.71,Medium,Low,High,Medium
+Tiruchirappalli,Clay,Kharif (Monsoon),895.3,27.3,7.76,Low,Medium,High,Low
+Thanjavur,Red Soil,Rabi (Winter),197.9,29.2,6.27,Low,Medium,Medium,Low
+Kanyakumari,Black Soil,Zaid (Summer),75.2,32.8,8.15,Low,Medium,High,Low
+Perambalur,Alluvial,Rabi (Winter),68.6,26.2,7.8,High,High,Medium,High
+Perambalur,Red Soil,Kharif (Monsoon),812.3,33.5,5.97,Medium,Medium,Medium,Medium
+Viluppuram,Sandy,Rabi (Winter),113.8,28.6,6.8,Medium,Medium,Low,Medium
+Viluppuram,Clay,Rabi (Winter),82.9,27.7,8.11,Low,Low,Medium,Low
+Salem,Sandy,Rabi (Winter),123.7,21.5,6.88,Medium,Medium,Low,Medium
+Tiruvannamalai,Red Soil,Kharif (Monsoon),386.3,34.8,6.73,Low,Low,High,Low
+Ranipet,Alluvial,Rabi (Winter),102.0,23.1,7.84,High,Medium,Low,High
+Tiruvannamalai,Alluvial,Rabi (Winter),62.7,29.5,6.2,High,High,Medium,High
+Thiruvallur,Red Soil,Kharif (Monsoon),774.7,30.8,6.13,Medium,Medium,Medium,Medium
+Kanyakumari,Loamy,Rabi (Winter),164.0,23.1,6.61,Medium,Medium,Low,Medium
+Salem,Sandy,Zaid (Summer),9.4,38.3,6.08,Low,Low,Low,Low
+Dindigul,Red Soil,Zaid (Summer),92.7,38.7,6.58,Low,Medium,High,Low
+Madurai,Sandy,Zaid (Summer),70.2,33.7,5.7,Low,Low,Medium,Low
+Cuddalore,Clay,Kharif (Monsoon),786.2,29.1,7.2,Low,Medium,High,Low
+Tiruvannamalai,Black Soil,Kharif (Monsoon),912.4,29.3,6.73,Medium,Medium,High,Medium
+Cuddalore,Sandy,Kharif (Monsoon),822.8,28.7,5.45,Low,Medium,Medium,Low
+Namakkal,Black Soil,Rabi (Winter),159.5,25.9,6.64,Medium,High,Medium,Medium
+Thiruvarur,Red Soil,Kharif (Monsoon),385.2,28.3,5.81,Low,Medium,Medium,Low
+Vellore,Sandy,Rabi (Winter),171.7,26.1,5.4,Low,Low,Medium,Low
+Tirupathur,Black Soil,Rabi (Winter),190.6,21.8,6.81,Medium,Medium,High,Medium
+Tiruvannamalai,Sandy,Zaid (Summer),33.5,38.4,6.12,Low,Low,Medium,Low
+Tirunelveli,Loamy,Zaid (Summer),76.9,31.0,6.88,High,Medium,Medium,High
+Perambalur,Loamy,Zaid (Summer),90.4,30.9,6.43,High,Low,Medium,High
+Coimbatore,Red Soil,Kharif (Monsoon),436.5,32.0,6.0,Low,Medium,High,Low
+Tenkasi,Loamy,Kharif (Monsoon),372.9,30.1,7.4,High,Medium,Medium,High
+Thiruvallur,Black Soil,Zaid (Summer),63.9,34.1,6.77,Low,Medium,Medium,Low
+Kallakurichi,Red Soil,Kharif (Monsoon),980.2,28.7,6.01,Medium,Low,High,Medium
+Tenkasi,Loamy,Zaid (Summer),37.7,33.3,7.3,High,Medium,Low,High
+Sivaganga,Red Soil,Zaid (Summer),45.5,39.8,6.86,Low,Low,Medium,Low
+Tiruchirappalli,Loamy,Kharif (Monsoon),967.4,27.4,6.14,Medium,Medium,Low,Medium
+Chennai,Alluvial,Kharif (Monsoon),818.9,29.6,7.56,Medium,Medium,Low,Medium
+Kallakurichi,Sandy,Zaid (Summer),14.7,33.9,5.78,Medium,Medium,Low,Medium
+Coimbatore,Alluvial,Zaid (Summer),50.9,30.8,7.25,High,Medium,Medium,High
+Coimbatore,Black Soil,Kharif (Monsoon),962.0,26.5,8.11,Low,High,High,Low
+Chennai,Loamy,Zaid (Summer),85.4,37.1,6.68,Medium,Low,Low,Medium
+Viluppuram,Alluvial,Kharif (Monsoon),555.3,31.6,7.77,High,High,Medium,High
+Ramanathapuram,Alluvial,Rabi (Winter),62.4,27.6,6.26,High,Medium,Medium,High
+Ariyalur,Black Soil,Kharif (Monsoon),968.3,27.0,6.89,Low,High,Medium,Low
+Tirunelveli,Sandy,Rabi (Winter),162.9,27.1,5.38,Low,Low,Medium,Low
+Cuddalore,Black Soil,Kharif (Monsoon),688.5,26.8,7.48,Medium,Medium,High,Medium
+Thiruvallur,Sandy,Kharif (Monsoon),873.5,32.1,5.47,Low,Low,Medium,Low
+Nagapattinam,Clay,Zaid (Summer),62.4,38.6,7.25,Medium,Low,High,Medium
+Erode,Sandy,Kharif (Monsoon),989.9,29.4,6.27,Low,Low,Low,Low
+Chengalpattu,Black Soil,Kharif (Monsoon),541.7,26.8,6.68,Medium,Medium,Medium,Medium
+Sivaganga,Black Soil,Zaid (Summer),96.9,31.2,7.92,Low,High,High,Low
+Dharmapuri,Loamy,Rabi (Winter),90.6,20.2,6.92,Medium,Low,Low,Medium
+Kancheepuram,Alluvial,Rabi (Winter),174.6,29.6,6.38,High,High,Low,High
+Tiruvannamalai,Alluvial,Rabi (Winter),164.9,29.2,7.19,High,High,Medium,High
+Salem,Sandy,Rabi (Winter),62.6,28.6,5.02,Low,Low,Medium,Low
+Krishnagiri,Black Soil,Zaid (Summer),98.8,31.6,8.18,Low,High,High,Low
+Krishnagiri,Red Soil,Zaid (Summer),16.2,31.7,5.58,Medium,Low,High,Medium
+Cuddalore,Loamy,Zaid (Summer),87.4,36.2,6.15,High,Medium,Low,High
+Vellore,Loamy,Zaid (Summer),40.3,36.3,6.17,Medium,Medium,Low,Medium
+Ariyalur,Clay,Rabi (Winter),137.6,25.4,8.21,Low,Medium,High,Low
+Ranipet,Red Soil,Rabi (Winter),113.7,20.3,6.01,Medium,Low,Medium,Medium
+Kallakurichi,Red Soil,Rabi (Winter),193.7,20.6,5.97,Low,Low,High,Low
+Cuddalore,Clay,Zaid (Summer),18.6,35.7,8.48,Medium,Low,High,Medium
+Krishnagiri,Loamy,Zaid (Summer),58.7,37.2,6.41,Medium,Low,Low,Medium
+Erode,Sandy,Kharif (Monsoon),862.3,32.5,5.57,Low,Low,Low,Low
+Kancheepuram,Sandy,Rabi (Winter),51.3,23.7,5.16,Low,Low,Medium,Low
+Chengalpattu,Clay,Kharif (Monsoon),860.6,32.8,8.01,Low,Medium,High,Low
+Thiruvallur,Black Soil,Kharif (Monsoon),842.7,27.1,6.63,Low,Medium,High,Low
+Dharmapuri,Sandy,Zaid (Summer),39.3,39.4,5.29,Medium,Low,Medium,Medium
+Tiruppur,Loamy,Rabi (Winter),188.7,24.5,6.81,Medium,Medium,Low,Medium
+Ramanathapuram,Clay,Rabi (Winter),75.8,23.6,8.05,Low,Low,High,Low
+Thiruvallur,Red Soil,Rabi (Winter),157.1,26.5,5.91,Low,Low,Medium,Low
+Cuddalore,Sandy,Kharif (Monsoon),936.0,26.6,5.12,Medium,Low,Low,Medium
+Erode,Clay,Rabi (Winter),135.9,25.1,7.25,Low,Low,High,Low
+Pudukkottai,Black Soil,Rabi (Winter),178.5,20.9,6.93,Medium,Medium,High,Medium
+Thiruvallur,Loamy,Kharif (Monsoon),435.7,31.3,7.05,Medium,Low,Medium,Medium
+Tirupathur,Loamy,Rabi (Winter),153.3,24.4,7.15,High,Low,Medium,High
+Tiruppur,Loamy,Kharif (Monsoon),476.2,33.7,6.09,High,Low,Low,High
+Tirunelveli,Black Soil,Zaid (Summer),88.7,30.8,7.73,Medium,High,High,Medium
+Coimbatore,Loamy,Zaid (Summer),93.9,39.6,7.36,High,Medium,Medium,High
+Vellore,Black Soil,Rabi (Winter),154.3,20.1,6.86,Medium,High,High,Medium
+Dindigul,Loamy,Rabi (Winter),90.2,30.0,7.36,High,Low,Medium,High
+Sivaganga,Black Soil,Kharif (Monsoon),835.0,31.3,7.49,Low,High,High,Low
+Thiruvarur,Black Soil,Zaid (Summer),13.7,35.9,6.56,Low,Medium,High,Low
+Mayiladuthurai,Sandy,Rabi (Winter),177.0,27.6,5.34,Low,Low,Low,Low
+Perambalur,Alluvial,Kharif (Monsoon),329.2,26.6,7.67,Medium,High,Low,Medium
+Mayiladuthurai,Clay,Zaid (Summer),7.1,34.1,7.58,Low,Low,High,Low
+Tirunelveli,Loamy,Kharif (Monsoon),419.8,25.5,6.02,High,Low,Medium,High
+Ariyalur,Black Soil,Kharif (Monsoon),346.5,33.8,7.61,Medium,Medium,High,Medium
+Virudhunagar,Loamy,Zaid (Summer),78.9,38.7,6.89,Medium,Low,Medium,Medium
+Ariyalur,Sandy,Zaid (Summer),38.5,35.8,5.35,Low,Medium,Medium,Low
+Chengalpattu,Red Soil,Zaid (Summer),37.2,37.0,5.65,Low,Low,Medium,Low
+Dharmapuri,Sandy,Rabi (Winter),172.1,27.8,5.81,Low,Low,Low,Low
+Tiruppur,Loamy,Rabi (Winter),188.4,24.2,7.22,Medium,Low,Medium,Medium
+The Nilgiris,Sandy,Rabi (Winter),123.5,21.9,6.74,Low,Medium,Low,Low
+The Nilgiris,Loamy,Rabi (Winter),114.3,21.2,6.05,High,Low,Medium,High
+Theni,Clay,Rabi (Winter),108.6,23.6,7.5,Low,Low,Medium,Low
+Madurai,Loamy,Zaid (Summer),85.1,35.5,7.02,Medium,Low,Medium,Medium
+Thoothukudi,Alluvial,Kharif (Monsoon),538.6,27.0,6.49,High,Medium,Medium,High
+Thiruvarur,Red Soil,Kharif (Monsoon),925.4,26.4,5.95,Low,Low,High,Low
+Pudukkottai,Alluvial,Kharif (Monsoon),796.6,33.0,7.75,High,Medium,Medium,High
+Nagapattinam,Black Soil,Zaid (Summer),13.0,39.0,7.87,Low,High,High,Low
+Salem,Red Soil,Kharif (Monsoon),408.0,29.9,5.74,Medium,Low,High,Medium
+Theni,Black Soil,Rabi (Winter),172.7,21.4,7.7,Medium,Medium,High,Medium
+Tiruppur,Red Soil,Rabi (Winter),195.7,21.9,6.47,Low,Low,Medium,Low
+Tiruchirappalli,Alluvial,Rabi (Winter),145.4,22.0,7.93,Medium,Medium,Medium,Medium
+Thiruvarur,Loamy,Kharif (Monsoon),729.8,28.5,6.64,High,Medium,Low,High
+The Nilgiris,Red Soil,Zaid (Summer),46.8,31.4,5.69,Low,Low,High,Low
+Tiruchirappalli,Black Soil,Kharif (Monsoon),984.8,26.7,8.33,Low,Medium,High,Low
+Salem,Loamy,Zaid (Summer),66.1,32.0,6.07,High,Medium,Low,High
+Cuddalore,Black Soil,Zaid (Summer),86.0,37.7,6.6,Medium,High,High,Medium
+Madurai,Loamy,Zaid (Summer),97.5,37.9,6.83,High,Medium,Medium,High
+Thanjavur,Alluvial,Rabi (Winter),150.2,24.9,7.98,High,High,Low,High
+Tiruppur,Clay,Zaid (Summer),98.3,30.1,7.05,Low,Low,High,Low
+Ranipet,Sandy,Rabi (Winter),145.2,25.7,5.93,Medium,Medium,Medium,Medium
+Pudukkottai,Red Soil,Zaid (Summer),96.3,35.8,5.86,Low,Low,High,Low
+Dindigul,Red Soil,Rabi (Winter),152.5,26.3,5.62,Medium,Low,High,Medium
+Tirupathur,Alluvial,Rabi (Winter),86.2,23.8,7.58,High,High,Low,High
+Kancheepuram,Red Soil,Kharif (Monsoon),380.1,33.7,5.72,Low,Low,Medium,Low
+Nagapattinam,Black Soil,Zaid (Summer),6.0,30.8,7.17,Low,High,High,Low
+Viluppuram,Red Soil,Rabi (Winter),168.6,28.1,6.51,Low,Low,High,Low
+Ranipet,Clay,Zaid (Summer),83.2,34.9,7.12,Medium,Low,High,Medium
+Krishnagiri,Black Soil,Kharif (Monsoon),872.2,29.0,6.68,Medium,High,High,Medium
+Krishnagiri,Loamy,Kharif (Monsoon),811.9,25.6,6.78,High,Low,Medium,High
+Tirupathur,Alluvial,Kharif (Monsoon),561.6,34.6,6.67,High,Medium,Medium,High
+Dharmapuri,Alluvial,Kharif (Monsoon),502.5,26.2,6.4,Medium,Medium,Low,Medium
+Perambalur,Clay,Zaid (Summer),97.4,39.1,7.4,Low,Medium,Medium,Low
+Chengalpattu,Clay,Rabi (Winter),164.1,29.3,7.88,Low,Medium,High,Low
+Karur,Sandy,Rabi (Winter),127.8,27.7,6.53,Low,Low,Low,Low
+Chengalpattu,Clay,Rabi (Winter),99.4,25.0,7.77,Low,Low,Medium,Low
+Kanyakumari,Black Soil,Zaid (Summer),11.9,31.2,7.45,Low,Medium,Medium,Low
+Madurai,Clay,Zaid (Summer),35.3,37.4,8.42,Low,Medium,High,Low
+Thanjavur,Black Soil,Kharif (Monsoon),952.2,31.9,6.59,Low,Medium,Medium,Low
+Thanjavur,Red Soil,Rabi (Winter),173.3,28.9,6.41,Low,Medium,Medium,Low
+Thiruvarur,Red Soil,Kharif (Monsoon),706.1,33.0,6.88,Medium,Medium,Medium,Medium
+Namakkal,Loamy,Kharif (Monsoon),936.1,32.5,6.14,High,Low,Low,High
+Thanjavur,Black Soil,Kharif (Monsoon),814.9,25.3,8.22,Low,High,Medium,Low
+Kallakurichi,Loamy,Rabi (Winter),112.9,29.0,6.85,High,Low,Medium,High
+Ariyalur,Loamy,Kharif (Monsoon),800.2,28.6,6.84,High,Medium,Medium,High
+Erode,Black Soil,Kharif (Monsoon),508.5,30.5,6.76,Low,High,High,Low
+Mayiladuthurai,Red Soil,Zaid (Summer),48.3,36.4,6.01,Low,Low,High,Low
+Ranipet,Clay,Rabi (Winter),173.9,21.5,8.2,Low,Low,High,Low
+Tiruppur,Sandy,Rabi (Winter),86.3,27.4,5.15,Medium,Low,Low,Medium
+Kanyakumari,Sandy,Zaid (Summer),59.5,30.7,6.33,Low,Low,Low,Low
+Sivaganga,Black Soil,Zaid (Summer),93.6,33.2,6.53,Medium,Medium,High,Medium
+Ranipet,Loamy,Zaid (Summer),65.9,33.3,6.38,High,Medium,Medium,High
+Ramanathapuram,Black Soil,Rabi (Winter),136.4,21.8,8.34,Low,Medium,High,Low
+Salem,Red Soil,Kharif (Monsoon),911.7,33.8,6.23,Low,Low,Medium,Low
+Coimbatore,Black Soil,Kharif (Monsoon),871.0,25.7,8.29,Low,High,High,Low
+Tirunelveli,Clay,Kharif (Monsoon),700.0,31.3,7.26,Low,Medium,High,Low
+Tirupathur,Alluvial,Zaid (Summer),15.4,31.8,6.12,Medium,High,Medium,Medium
+Pudukkottai,Sandy,Zaid (Summer),78.1,35.1,5.33,Medium,Low,Low,Medium
+Pudukkottai,Alluvial,Zaid (Summer),28.4,39.1,7.92,Medium,High,Low,Medium
+Thoothukudi,Alluvial,Rabi (Winter),106.3,29.1,6.88,High,High,Medium,High
+Mayiladuthurai,Sandy,Rabi (Winter),126.3,23.3,6.15,Medium,Medium,Low,Medium
+Chennai,Alluvial,Kharif (Monsoon),644.5,32.9,6.13,High,High,Medium,High
+The Nilgiris,Black Soil,Zaid (Summer),28.6,32.7,8.5,Low,Medium,High,Low
+Tiruchirappalli,Black Soil,Zaid (Summer),95.7,36.7,6.85,Medium,Medium,Medium,Medium
+Pudukkottai,Red Soil,Rabi (Winter),118.5,27.8,5.58,Low,Low,Medium,Low
+Kallakurichi,Red Soil,Kharif (Monsoon),775.8,27.1,6.95,Low,Low,High,Low
+Mayiladuthurai,Red Soil,Zaid (Summer),48.8,38.9,6.11,Medium,Low,High,Medium
+Ramanathapuram,Sandy,Zaid (Summer),0.3,32.4,6.56,Medium,Medium,Low,Medium
+Thanjavur,Clay,Zaid (Summer),0.3,30.4,7.14,Medium,Medium,High,Medium
+Tirunelveli,Alluvial,Kharif (Monsoon),713.5,32.0,6.59,High,High,Medium,High
+Mayiladuthurai,Loamy,Rabi (Winter),64.9,23.5,7.1,Medium,Medium,Medium,Medium
+Nagapattinam,Sandy,Kharif (Monsoon),630.9,31.8,6.82,Low,Low,Medium,Low
+Thiruvarur,Red Soil,Zaid (Summer),26.3,38.4,6.69,Low,Low,High,Low
+Mayiladuthurai,Alluvial,Rabi (Winter),99.0,30.0,7.62,Medium,High,Medium,Medium
+Viluppuram,Red Soil,Zaid (Summer),87.8,39.3,6.67,Medium,Low,Medium,Medium
+Namakkal,Black Soil,Zaid (Summer),91.0,34.9,8.22,Medium,High,High,Medium
+Karur,Loamy,Zaid (Summer),27.2,36.1,6.55,Medium,Medium,Medium,Medium
+Thoothukudi,Alluvial,Kharif (Monsoon),445.9,30.1,7.07,Medium,High,Low,Medium
+Dindigul,Alluvial,Zaid (Summer),8.2,34.5,6.83,High,High,Medium,High
+Kancheepuram,Red Soil,Zaid (Summer),59.2,31.2,6.19,Low,Low,Medium,Low
+Krishnagiri,Loamy,Rabi (Winter),186.4,20.1,6.47,High,Medium,Low,High
+Chennai,Black Soil,Kharif (Monsoon),648.4,30.0,7.13,Medium,High,High,Medium
+Thanjavur,Loamy,Kharif (Monsoon),374.6,33.1,6.14,High,Medium,Low,High
+Kanyakumari,Red Soil,Zaid (Summer),2.1,39.9,5.99,Low,Medium,Medium,Low
+Tiruchirappalli,Red Soil,Zaid (Summer),7.0,31.0,6.09,Low,Medium,Medium,Low
+Ranipet,Clay,Rabi (Winter),116.9,25.5,8.05,Low,Low,High,Low
+Krishnagiri,Red Soil,Zaid (Summer),2.3,35.9,6.82,Low,Low,Medium,Low
+Thiruvallur,Clay,Zaid (Summer),57.2,33.4,8.02,Low,Low,High,Low
+Karur,Red Soil,Kharif (Monsoon),364.5,25.0,6.51,Low,Low,Medium,Low
+Virudhunagar,Loamy,Zaid (Summer),33.1,34.9,6.33,High,Medium,Low,High
+Namakkal,Red Soil,Kharif (Monsoon),392.6,34.6,6.18,Low,Low,High,Low
+Dharmapuri,Black Soil,Rabi (Winter),150.0,26.0,7.45,Medium,High,High,Medium
+Nagapattinam,Black Soil,Zaid (Summer),48.9,39.0,6.51,Low,Medium,High,Low
+Mayiladuthurai,Alluvial,Kharif (Monsoon),591.3,32.3,7.51,Medium,Medium,Medium,Medium
+Tenkasi,Red Soil,Kharif (Monsoon),468.0,33.4,6.56,Low,Low,Medium,Low
+Namakkal,Black Soil,Rabi (Winter),133.7,23.8,7.97,Low,High,High,Low
+Namakkal,Alluvial,Zaid (Summer),67.7,36.6,6.98,High,Medium,Medium,High
+Virudhunagar,Red Soil,Kharif (Monsoon),960.9,33.7,6.63,Low,Low,Medium,Low
+Kanyakumari,Sandy,Rabi (Winter),197.0,24.3,5.71,Low,Low,Medium,Low
+Ranipet,Sandy,Kharif (Monsoon),931.1,30.9,5.9,Low,Low,Low,Low
+Perambalur,Alluvial,Kharif (Monsoon),319.3,26.2,6.37,High,High,Medium,High
+Nagapattinam,Sandy,Zaid (Summer),47.7,38.3,5.28,Low,Medium,Low,Low
+Thoothukudi,Black Soil,Zaid (Summer),53.7,37.1,7.83,Medium,Medium,High,Medium
+Thiruvallur,Red Soil,Zaid (Summer),1.7,35.0,6.2,Low,Medium,Medium,Low
+Tiruppur,Black Soil,Rabi (Winter),98.7,27.6,7.99,Low,High,High,Low
+Tiruvannamalai,Clay,Zaid (Summer),56.7,36.3,7.33,Low,Low,High,Low
+Thanjavur,Alluvial,Zaid (Summer),34.1,30.5,6.63,Medium,High,Low,Medium
+Karur,Sandy,Kharif (Monsoon),980.2,32.3,5.24,Low,Low,Low,Low
+Nagapattinam,Red Soil,Rabi (Winter),184.9,22.8,5.55,Low,Low,Medium,Low
+Tiruppur,Loamy,Rabi (Winter),158.2,29.6,7.44,Medium,Low,Low,Medium
+Chengalpattu,Loamy,Rabi (Winter),98.4,25.6,6.72,High,Medium,Low,High
+Dharmapuri,Sandy,Zaid (Summer),44.9,35.1,6.36,Medium,Low,Medium,Medium
+Krishnagiri,Sandy,Kharif (Monsoon),457.2,30.1,6.81,Low,Low,Low,Low
+Kallakurichi,Clay,Zaid (Summer),32.4,36.5,8.22,Low,Medium,High,Low
+Viluppuram,Loamy,Zaid (Summer),9.7,37.0,7.06,High,Low,Low,High
+Namakkal,Sandy,Kharif (Monsoon),972.0,30.9,6.32,Low,Low,Low,Low
+Tirupathur,Clay,Zaid (Summer),87.0,34.1,8.04,Medium,Medium,High,Medium
+Mayiladuthurai,Sandy,Zaid (Summer),23.7,38.2,6.52,Low,Low,Medium,Low
+Karur,Red Soil,Rabi (Winter),69.9,25.6,6.39,Low,Medium,Medium,Low
+Tiruvannamalai,Sandy,Rabi (Winter),123.4,21.9,5.49,Medium,Low,Medium,Medium
+Thanjavur,Clay,Zaid (Summer),15.9,32.7,7.74,Medium,Medium,High,Medium
+Tiruvannamalai,Clay,Kharif (Monsoon),540.6,30.8,8.23,Low,Low,High,Low
+Dindigul,Clay,Kharif (Monsoon),856.3,34.3,7.66,Low,Low,High,Low
+Karur,Alluvial,Rabi (Winter),78.4,28.3,7.17,Medium,High,Low,Medium
+Thoothukudi,Red Soil,Kharif (Monsoon),786.1,29.9,6.38,Low,Low,Medium,Low
+Kancheepuram,Red Soil,Kharif (Monsoon),747.5,31.7,5.54,Low,Low,High,Low
+The Nilgiris,Alluvial,Rabi (Winter),97.0,23.0,7.73,Medium,Medium,Low,Medium
+Erode,Loamy,Kharif (Monsoon),989.6,25.3,6.07,High,Low,Low,High
+Theni,Loamy,Zaid (Summer),34.4,36.2,6.63,Medium,Medium,Low,Medium
+Nagapattinam,Alluvial,Kharif (Monsoon),493.2,34.7,6.69,High,High,Low,High
+Kallakurichi,Loamy,Zaid (Summer),23.5,38.9,7.05,High,Medium,Medium,High
+Tiruchirappalli,Loamy,Kharif (Monsoon),309.4,26.1,7.44,Medium,Low,Medium,Medium
+Ramanathapuram,Loamy,Rabi (Winter),131.7,29.7,6.33,High,Low,Low,High
+Ranipet,Clay,Kharif (Monsoon),962.3,32.8,8.12,Low,Low,Medium,Low
+Virudhunagar,Sandy,Kharif (Monsoon),674.3,34.2,5.96,Low,Medium,Low,Low
+Madurai,Clay,Zaid (Summer),56.1,38.2,7.4,Low,Low,High,Low
+Dharmapuri,Red Soil,Kharif (Monsoon),593.6,31.6,6.15,Low,Low,High,Low
+Kallakurichi,Clay,Rabi (Winter),162.2,21.9,7.82,Medium,Low,Medium,Medium
+Thiruvarur,Sandy,Rabi (Winter),98.5,21.4,5.52,Low,Low,Medium,Low
+Thiruvallur,Sandy,Zaid (Summer),24.1,32.3,5.91,Low,Low,Low,Low
+Thiruvarur,Alluvial,Rabi (Winter),86.6,27.8,6.82,Medium,Medium,Low,Medium
+Thanjavur,Alluvial,Zaid (Summer),6.4,34.3,7.03,High,High,Low,High
+Vellore,Red Soil,Zaid (Summer),72.4,30.6,5.6,Medium,Low,Medium,Medium
+Virudhunagar,Loamy,Zaid (Summer),25.9,33.8,7.15,High,Medium,Low,High
+Salem,Clay,Kharif (Monsoon),706.7,29.4,8.5,Low,Low,High,Low
+Mayiladuthurai,Sandy,Rabi (Winter),107.5,21.4,6.38,Low,Medium,Low,Low
+Virudhunagar,Loamy,Rabi (Winter),75.4,28.2,6.08,High,Low,Medium,High
+Thoothukudi,Sandy,Rabi (Winter),66.6,20.1,5.87,Low,Low,Low,Low
+Dharmapuri,Clay,Zaid (Summer),1.2,31.0,7.96,Low,Medium,Medium,Low
+Thanjavur,Clay,Rabi (Winter),192.0,28.3,8.22,Medium,Low,High,Medium
+Erode,Alluvial,Kharif (Monsoon),869.3,30.5,7.88,High,Medium,Low,High
+Tiruppur,Black Soil,Rabi (Winter),164.5,24.2,6.75,Low,High,High,Low
+Thiruvallur,Alluvial,Rabi (Winter),177.7,28.9,7.95,High,Medium,Medium,High
+Erode,Clay,Rabi (Winter),73.8,28.7,7.07,Low,Medium,High,Low
+Salem,Alluvial,Kharif (Monsoon),346.0,28.5,6.24,Medium,High,Low,Medium
+Erode,Alluvial,Zaid (Summer),49.3,39.0,6.34,High,High,Low,High
+Thiruvarur,Clay,Zaid (Summer),60.1,33.3,8.25,Low,Medium,Medium,Low
+Chengalpattu,Clay,Rabi (Winter),169.7,23.3,7.24,Low,Low,High,Low
+Viluppuram,Loamy,Kharif (Monsoon),915.0,31.1,6.36,Medium,Low,Medium,Medium
+Vellore,Loamy,Zaid (Summer),44.6,31.7,6.63,High,Medium,Medium,High
+Ranipet,Loamy,Rabi (Winter),157.6,20.0,7.43,High,Low,Medium,High
+Theni,Loamy,Rabi (Winter),128.0,29.4,6.87,Medium,Low,Medium,Medium
+Tiruvannamalai,Clay,Kharif (Monsoon),738.5,28.2,8.47,Low,Low,Medium,Low
+Karur,Sandy,Rabi (Winter),141.1,21.0,5.15,Low,Low,Medium,Low
+Tiruppur,Loamy,Zaid (Summer),22.3,32.4,7.26,High,Low,Medium,High
+Kancheepuram,Sandy,Kharif (Monsoon),840.5,26.6,5.58,Low,Low,Medium,Low
+Virudhunagar,Alluvial,Rabi (Winter),99.6,27.8,7.76,High,High,Medium,High
+Chengalpattu,Sandy,Rabi (Winter),71.8,29.2,6.3,Low,Low,Low,Low
+Ranipet,Sandy,Rabi (Winter),101.6,29.3,5.0,Low,Medium,Medium,Low
+Nagapattinam,Black Soil,Zaid (Summer),69.9,32.2,7.15,Low,High,High,Low
+Madurai,Sandy,Kharif (Monsoon),515.3,29.1,6.48,Low,Low,Low,Low
+Chengalpattu,Loamy,Rabi (Winter),90.0,23.4,6.58,High,Low,Low,High
+Tiruchirappalli,Sandy,Rabi (Winter),64.4,27.3,6.29,Low,Low,Medium,Low
+Dindigul,Sandy,Rabi (Winter),118.3,25.4,6.88,Low,Medium,Medium,Low
+Chengalpattu,Loamy,Kharif (Monsoon),384.4,28.3,6.78,High,Low,Low,High
+Thoothukudi,Loamy,Kharif (Monsoon),681.2,31.5,6.38,Medium,Low,Medium,Medium
+Virudhunagar,Red Soil,Rabi (Winter),121.5,27.8,5.85,Low,Low,High,Low
+Ranipet,Black Soil,Zaid (Summer),0.8,30.4,6.59,Low,Medium,High,Low
+Chennai,Red Soil,Zaid (Summer),43.6,38.2,5.79,Medium,Low,Medium,Medium
+Kancheepuram,Loamy,Kharif (Monsoon),645.8,30.4,6.18,High,Medium,Medium,High
+Madurai,Alluvial,Zaid (Summer),60.8,31.4,6.24,Medium,Medium,Low,Medium
+Theni,Alluvial,Kharif (Monsoon),884.4,25.6,7.91,High,Medium,Medium,High
+Vellore,Clay,Rabi (Winter),163.5,26.4,7.57,Low,Medium,Medium,Low
+Madurai,Red Soil,Kharif (Monsoon),611.4,34.5,6.02,Medium,Low,High,Medium
+Ramanathapuram,Alluvial,Zaid (Summer),26.4,39.7,7.53,Medium,Medium,Low,Medium
+Kanyakumari,Alluvial,Kharif (Monsoon),438.2,34.4,6.91,High,High,Medium,High
+Kallakurichi,Loamy,Kharif (Monsoon),535.0,32.9,6.04,Medium,Medium,Medium,Medium
+Virudhunagar,Sandy,Rabi (Winter),196.5,26.2,5.65,Medium,Low,Low,Medium
+Theni,Clay,Rabi (Winter),122.5,26.1,7.57,Low,Low,High,Low
+Nagapattinam,Alluvial,Rabi (Winter),144.9,21.2,6.24,Medium,High,Medium,Medium
+Krishnagiri,Alluvial,Rabi (Winter),178.5,28.4,6.11,Medium,Medium,Medium,Medium
+Thiruvallur,Alluvial,Rabi (Winter),172.5,24.3,6.77,Medium,High,Medium,Medium
+Dindigul,Sandy,Zaid (Summer),70.8,35.6,6.76,Medium,Medium,Medium,Medium
+Ariyalur,Red Soil,Rabi (Winter),103.8,28.6,6.09,Medium,Medium,High,Medium
+Tiruvannamalai,Clay,Rabi (Winter),178.9,29.2,8.05,Low,Low,High,Low
+Perambalur,Clay,Rabi (Winter),198.0,20.0,7.63,Medium,Low,High,Medium
+Namakkal,Alluvial,Kharif (Monsoon),489.4,25.3,6.44,High,Medium,Medium,High
+Erode,Clay,Zaid (Summer),72.3,30.6,7.18,Low,Medium,High,Low
+Mayiladuthurai,Clay,Rabi (Winter),166.8,22.4,7.83,Low,Low,High,Low
+Thoothukudi,Sandy,Rabi (Winter),143.0,27.2,6.85,Low,Low,Low,Low
+Tiruvannamalai,Clay,Rabi (Winter),189.2,26.1,7.16,Low,Medium,Medium,Low
+Vellore,Red Soil,Zaid (Summer),32.2,37.4,6.9,Low,Medium,Medium,Low
+Dindigul,Alluvial,Kharif (Monsoon),650.8,32.4,7.58,High,High,Low,High
+Mayiladuthurai,Red Soil,Kharif (Monsoon),846.0,25.4,5.82,Low,Medium,Medium,Low
+Krishnagiri,Sandy,Zaid (Summer),41.4,32.9,5.1,Low,Medium,Low,Low
+Ranipet,Loamy,Kharif (Monsoon),822.8,33.4,6.62,High,Medium,Low,High
+Erode,Loamy,Zaid (Summer),40.4,32.2,7.0,High,Medium,Low,High
+Viluppuram,Red Soil,Rabi (Winter),153.0,27.0,6.27,Low,Medium,Medium,Low
+Thoothukudi,Alluvial,Rabi (Winter),85.8,20.3,7.46,High,Medium,Low,High
+Krishnagiri,Clay,Zaid (Summer),80.9,39.6,7.39,Medium,Medium,High,Medium
+Dharmapuri,Alluvial,Zaid (Summer),63.0,30.9,6.73,Medium,High,Low,Medium
+Tiruvannamalai,Clay,Zaid (Summer),0.0,34.1,7.19,Low,Medium,High,Low
+Salem,Alluvial,Zaid (Summer),45.3,31.4,6.62,Medium,High,Medium,Medium
+Thiruvallur,Black Soil,Rabi (Winter),82.5,21.4,7.73,Medium,Medium,High,Medium
+Coimbatore,Red Soil,Kharif (Monsoon),850.6,33.4,6.57,Medium,Low,High,Medium
+The Nilgiris,Alluvial,Rabi (Winter),99.8,29.8,6.26,High,High,Medium,High
+Cuddalore,Alluvial,Kharif (Monsoon),394.9,25.3,7.75,Medium,High,Low,Medium
+Sivaganga,Clay,Zaid (Summer),68.4,35.8,7.66,Medium,Low,High,Medium
+Chengalpattu,Black Soil,Rabi (Winter),90.0,21.2,7.51,Low,High,High,Low
+Ranipet,Alluvial,Zaid (Summer),72.1,33.4,6.13,Medium,Medium,Low,Medium
+Tiruchirappalli,Alluvial,Zaid (Summer),74.6,31.5,7.08,Medium,Medium,Medium,Medium
+Dharmapuri,Red Soil,Kharif (Monsoon),877.3,30.5,6.44,Low,Low,Medium,Low
+Chengalpattu,Red Soil,Zaid (Summer),74.5,39.5,6.83,Medium,Low,Medium,Medium
+Pudukkottai,Clay,Rabi (Winter),70.6,29.0,8.28,Low,Medium,High,Low
+The Nilgiris,Alluvial,Kharif (Monsoon),623.3,34.2,7.68,Medium,High,Medium,Medium
+Tiruchirappalli,Sandy,Kharif (Monsoon),576.1,26.7,6.91,Medium,Low,Medium,Medium
+Nagapattinam,Black Soil,Zaid (Summer),79.9,39.1,7.33,Medium,High,High,Medium
+Karur,Alluvial,Kharif (Monsoon),358.6,31.7,7.99,High,High,Medium,High
+Tenkasi,Clay,Zaid (Summer),36.8,38.4,7.86,Medium,Medium,High,Medium
+Nagapattinam,Black Soil,Zaid (Summer),75.8,39.4,7.84,Medium,High,High,Medium
+Ariyalur,Black Soil,Rabi (Winter),85.7,22.4,7.04,Medium,High,High,Medium
+Thiruvallur,Alluvial,Rabi (Winter),182.6,25.9,7.35,Medium,Medium,Low,Medium
+Nagapattinam,Loamy,Rabi (Winter),84.2,20.4,6.94,Medium,Low,Medium,Medium
+Thiruvarur,Loamy,Kharif (Monsoon),325.3,31.8,7.43,High,Low,Low,High
+Thanjavur,Sandy,Kharif (Monsoon),335.9,28.0,5.51,Low,Low,Medium,Low
+Tenkasi,Black Soil,Kharif (Monsoon),537.2,27.0,8.24,Low,High,High,Low
+Erode,Red Soil,Zaid (Summer),82.0,33.5,6.05,Low,Medium,High,Low
+Thiruvarur,Alluvial,Kharif (Monsoon),560.0,32.4,6.98,High,High,Medium,High
+Namakkal,Sandy,Zaid (Summer),71.5,39.0,6.78,Low,Low,Medium,Low
+Namakkal,Alluvial,Rabi (Winter),170.3,23.6,6.79,High,High,Low,High
+Coimbatore,Loamy,Rabi (Winter),70.0,24.3,7.12,High,Low,Medium,High
+Ramanathapuram,Loamy,Rabi (Winter),101.3,27.4,7.5,High,Medium,Medium,High
+Tenkasi,Loamy,Kharif (Monsoon),917.7,30.4,7.29,High,Medium,Low,High
+Thanjavur,Red Soil,Rabi (Winter),128.2,20.9,5.82,Low,Low,Medium,Low
+Tenkasi,Red Soil,Kharif (Monsoon),945.1,27.3,6.07,Low,Medium,Medium,Low
+Dharmapuri,Red Soil,Kharif (Monsoon),561.0,29.6,6.86,Low,Low,High,Low
+Kallakurichi,Clay,Rabi (Winter),85.2,22.4,8.13,Medium,Low,High,Medium
+The Nilgiris,Red Soil,Kharif (Monsoon),330.6,30.4,6.01,Medium,Medium,Medium,Medium
+Chengalpattu,Alluvial,Rabi (Winter),85.6,21.7,7.9,Medium,Medium,Medium,Medium
+Coimbatore,Alluvial,Rabi (Winter),71.9,20.4,7.62,High,High,Medium,High
+Viluppuram,Clay,Kharif (Monsoon),618.3,33.9,8.07,Medium,Medium,High,Medium
+Tiruvannamalai,Red Soil,Zaid (Summer),87.7,34.7,6.41,Low,Low,High,Low
+Sivaganga,Clay,Zaid (Summer),57.3,37.4,7.18,Low,Medium,High,Low
+Erode,Clay,Rabi (Winter),60.4,23.9,7.5,Medium,Medium,High,Medium
+Karur,Red Soil,Rabi (Winter),96.9,26.7,6.15,Low,Low,High,Low
+Thanjavur,Clay,Kharif (Monsoon),597.0,27.1,7.64,Medium,Low,High,Medium
+The Nilgiris,Clay,Kharif (Monsoon),686.1,32.2,7.49,Medium,Medium,High,Medium
+Thanjavur,Loamy,Rabi (Winter),187.8,27.2,7.45,High,Medium,Medium,High
+Kallakurichi,Alluvial,Zaid (Summer),90.7,39.3,7.52,High,High,Medium,High
+Virudhunagar,Clay,Kharif (Monsoon),772.5,27.4,8.39,Medium,Low,High,Medium
+Dharmapuri,Sandy,Rabi (Winter),119.4,27.5,6.14,Medium,Medium,Medium,Medium
+Perambalur,Red Soil,Rabi (Winter),123.6,21.9,6.24,Medium,Low,High,Medium
+Perambalur,Clay,Rabi (Winter),69.3,25.2,8.24,Low,Medium,High,Low
+Theni,Sandy,Zaid (Summer),88.6,32.1,5.75,Low,Low,Medium,Low
+Thoothukudi,Clay,Zaid (Summer),34.0,34.3,7.51,Low,Low,High,Low
+Theni,Clay,Zaid (Summer),29.6,33.0,7.8,Low,Low,Medium,Low
+Tiruchirappalli,Sandy,Zaid (Summer),65.2,33.7,5.41,Low,Low,Low,Low
+Tirunelveli,Red Soil,Rabi (Winter),141.7,25.9,5.88,Medium,Low,High,Medium
+Vellore,Clay,Kharif (Monsoon),589.4,27.3,8.24,Low,Medium,High,Low
+Dindigul,Black Soil,Kharif (Monsoon),980.4,31.8,6.68,Low,Medium,High,Low
+Ariyalur,Black Soil,Zaid (Summer),39.1,36.1,7.8,Low,Medium,High,Low
+Perambalur,Red Soil,Kharif (Monsoon),325.9,33.6,5.55,Low,Low,Medium,Low
+Mayiladuthurai,Alluvial,Rabi (Winter),58.4,26.0,7.26,High,High,Medium,High
+Mayiladuthurai,Clay,Rabi (Winter),84.9,24.9,7.16,Low,Medium,Medium,Low
+Chennai,Clay,Kharif (Monsoon),635.1,34.6,7.37,Medium,Medium,Medium,Medium
+Krishnagiri,Alluvial,Rabi (Winter),190.1,27.5,6.96,High,High,Low,High
+Tiruchirappalli,Alluvial,Rabi (Winter),84.8,28.2,7.8,High,High,Low,High
+Viluppuram,Sandy,Rabi (Winter),184.7,23.4,5.28,Low,Medium,Low,Low
+Theni,Sandy,Zaid (Summer),38.5,37.7,6.8,Medium,Medium,Medium,Medium
+Dharmapuri,Alluvial,Rabi (Winter),159.1,23.2,6.43,High,High,Low,High
+Perambalur,Loamy,Zaid (Summer),17.9,32.5,7.13,High,Low,Medium,High
+Tirupathur,Alluvial,Rabi (Winter),144.5,22.2,7.22,Medium,Medium,Medium,Medium
+Dindigul,Sandy,Rabi (Winter),81.6,21.0,6.55,Low,Medium,Low,Low
+Ariyalur,Black Soil,Zaid (Summer),2.4,34.6,7.3,Low,High,Medium,Low
+Thiruvarur,Black Soil,Kharif (Monsoon),365.4,25.6,8.38,Low,Medium,High,Low
+Thanjavur,Sandy,Kharif (Monsoon),732.9,25.4,5.32,Low,Low,Medium,Low
+Viluppuram,Red Soil,Rabi (Winter),160.2,29.6,5.53,Medium,Low,Medium,Medium
+Tiruppur,Sandy,Kharif (Monsoon),992.2,32.6,6.32,Low,Medium,Medium,Low
+Theni,Alluvial,Kharif (Monsoon),723.0,33.8,6.85,Medium,High,Low,Medium
+Kallakurichi,Red Soil,Kharif (Monsoon),572.8,28.3,6.82,Low,Low,Medium,Low
+Vellore,Clay,Rabi (Winter),59.7,21.5,8.28,Medium,Low,High,Medium
+Kancheepuram,Black Soil,Rabi (Winter),60.0,22.9,6.74,Low,High,Medium,Low
+Thiruvarur,Loamy,Kharif (Monsoon),448.4,31.0,6.35,Medium,Medium,Low,Medium
+Virudhunagar,Sandy,Rabi (Winter),75.5,20.4,5.15,Low,Medium,Medium,Low
+Ariyalur,Loamy,Rabi (Winter),67.7,26.0,6.11,High,Medium,Medium,High
+Kanyakumari,Sandy,Zaid (Summer),49.4,31.1,5.25,Low,Low,Medium,Low
+Kallakurichi,Red Soil,Kharif (Monsoon),821.1,30.0,6.96,Medium,Low,Medium,Medium
+Kallakurichi,Red Soil,Rabi (Winter),199.1,20.7,6.53,Low,Low,Medium,Low
+Tenkasi,Loamy,Zaid (Summer),46.3,37.0,6.79,High,Medium,Low,High
+Salem,Alluvial,Rabi (Winter),187.6,29.6,7.15,High,Medium,Low,High
+Ariyalur,Alluvial,Rabi (Winter),184.9,20.3,7.3,Medium,High,Low,Medium
+Thoothukudi,Red Soil,Kharif (Monsoon),802.1,27.3,6.65,Low,Low,Medium,Low
+Tiruvannamalai,Sandy,Rabi (Winter),100.7,24.6,6.67,Low,Low,Low,Low
+Viluppuram,Black Soil,Rabi (Winter),193.3,20.3,6.6,Low,High,High,Low
+Viluppuram,Black Soil,Kharif (Monsoon),631.3,26.0,7.54,Low,High,High,Low
+Thoothukudi,Loamy,Zaid (Summer),45.2,30.2,6.19,Medium,Medium,Medium,Medium
+Tirunelveli,Red Soil,Zaid (Summer),87.6,38.4,5.61,Low,Low,High,Low
+Thoothukudi,Clay,Zaid (Summer),25.9,39.8,8.15,Medium,Medium,Medium,Medium
+Karur,Clay,Rabi (Winter),152.9,22.0,8.38,Medium,Medium,High,Medium
+Cuddalore,Red Soil,Zaid (Summer),77.3,35.0,6.41,Low,Medium,Medium,Low
+Krishnagiri,Red Soil,Rabi (Winter),103.8,20.4,5.91,Low,Medium,High,Low
+The Nilgiris,Sandy,Rabi (Winter),193.2,26.7,6.06,Low,Medium,Medium,Low
+Karur,Sandy,Zaid (Summer),26.1,33.0,6.24,Medium,Low,Low,Medium
+Chengalpattu,Alluvial,Rabi (Winter),190.8,23.4,7.98,High,High,Low,High
+Cuddalore,Alluvial,Rabi (Winter),69.8,21.6,6.95,High,Medium,Low,High
+Ariyalur,Red Soil,Zaid (Summer),37.8,38.3,6.73,Low,Low,Medium,Low
+Theni,Clay,Zaid (Summer),78.4,38.5,7.61,Low,Low,High,Low
+Ariyalur,Sandy,Rabi (Winter),197.9,20.4,6.03,Medium,Medium,Low,Medium
+Perambalur,Black Soil,Kharif (Monsoon),602.0,29.7,7.13,Low,High,High,Low
+Namakkal,Sandy,Rabi (Winter),195.4,28.1,6.8,Low,Medium,Medium,Low
+Tirunelveli,Sandy,Rabi (Winter),163.4,28.2,6.34,Low,Low,Medium,Low
+Karur,Alluvial,Kharif (Monsoon),327.3,31.7,6.57,Medium,High,Medium,Medium
+Kallakurichi,Sandy,Zaid (Summer),19.8,38.6,5.26,Low,Low,Medium,Low
+Chennai,Clay,Zaid (Summer),2.4,37.8,8.01,Low,Low,High,Low
+Chengalpattu,Red Soil,Rabi (Winter),181.8,30.0,6.76,Low,Low,Medium,Low
+Erode,Alluvial,Kharif (Monsoon),337.5,31.9,6.28,High,High,Low,High
+Coimbatore,Red Soil,Zaid (Summer),9.3,38.6,5.64,Low,Low,High,Low
+Krishnagiri,Sandy,Rabi (Winter),63.1,26.6,5.37,Low,Low,Medium,Low
+Thiruvarur,Loamy,Kharif (Monsoon),628.4,30.4,7.15,Medium,Low,Low,Medium
+Vellore,Red Soil,Kharif (Monsoon),559.1,26.3,5.84,Low,Medium,Medium,Low
+Ariyalur,Sandy,Zaid (Summer),64.3,33.8,6.91,Low,Low,Medium,Low
+The Nilgiris,Red Soil,Zaid (Summer),24.7,31.9,6.19,Low,Low,Medium,Low
+Ramanathapuram,Black Soil,Kharif (Monsoon),757.7,28.4,7.79,Medium,Medium,High,Medium
+Karur,Alluvial,Rabi (Winter),147.0,28.8,7.32,Medium,High,Medium,Medium
+Viluppuram,Clay,Rabi (Winter),57.3,26.1,8.41,Low,Low,High,Low
+Ranipet,Alluvial,Zaid (Summer),51.8,33.6,7.9,High,High,Low,High
+Cuddalore,Clay,Kharif (Monsoon),720.5,32.5,7.26,Low,Low,High,Low
+Tirunelveli,Black Soil,Kharif (Monsoon),408.8,32.7,7.5,Low,High,High,Low
+Tiruvannamalai,Clay,Kharif (Monsoon),719.4,25.6,7.97,Medium,Medium,High,Medium
+Dharmapuri,Alluvial,Zaid (Summer),92.0,39.5,6.56,High,High,Low,High
+Coimbatore,Red Soil,Zaid (Summer),6.4,39.3,6.22,Medium,Low,High,Medium
+Mayiladuthurai,Loamy,Zaid (Summer),48.7,32.1,6.14,High,Medium,Medium,High
+Ranipet,Alluvial,Zaid (Summer),44.9,31.1,6.71,High,Medium,Low,High
+The Nilgiris,Loamy,Kharif (Monsoon),467.7,34.4,6.64,High,Low,Medium,High
+Kallakurichi,Loamy,Rabi (Winter),52.0,28.0,6.08,Medium,Low,Low,Medium
+Mayiladuthurai,Black Soil,Zaid (Summer),29.1,36.7,7.0,Low,Medium,High,Low
+Chengalpattu,Black Soil,Kharif (Monsoon),596.4,29.2,8.28,Medium,Medium,High,Medium
+Ariyalur,Black Soil,Zaid (Summer),21.8,34.4,6.58,Low,Medium,High,Low
+Sivaganga,Black Soil,Zaid (Summer),65.3,35.1,8.16,Low,Medium,High,Low
+Tiruchirappalli,Alluvial,Kharif (Monsoon),519.4,33.8,6.48,Medium,High,Low,Medium
+Thanjavur,Clay,Zaid (Summer),33.3,32.3,8.29,Low,Low,Medium,Low
+Mayiladuthurai,Loamy,Kharif (Monsoon),754.0,32.0,7.11,High,Low,Medium,High
+Tiruchirappalli,Loamy,Kharif (Monsoon),554.5,26.8,6.72,Medium,Low,Medium,Medium
+The Nilgiris,Sandy,Kharif (Monsoon),337.1,34.5,5.41,Low,Low,Low,Low
+The Nilgiris,Clay,Zaid (Summer),42.8,31.5,7.69,Medium,Low,High,Medium
+Karur,Alluvial,Rabi (Winter),143.5,26.2,7.01,High,Medium,Low,High
+Tenkasi,Red Soil,Rabi (Winter),150.1,28.4,5.5,Medium,Medium,Medium,Medium
+Tenkasi,Clay,Zaid (Summer),1.4,36.9,8.26,Medium,Medium,High,Medium
+Perambalur,Sandy,Kharif (Monsoon),457.3,32.9,6.8,Medium,Medium,Medium,Medium
+Vellore,Clay,Kharif (Monsoon),456.9,33.3,7.99,Low,Low,High,Low
+Nagapattinam,Black Soil,Rabi (Winter),183.9,27.7,6.95,Low,High,High,Low
+Sivaganga,Loamy,Rabi (Winter),109.4,20.3,6.2,High,Low,Medium,High
+Vellore,Alluvial,Kharif (Monsoon),968.5,27.4,7.74,Medium,High,Low,Medium
+Chennai,Sandy,Rabi (Winter),168.0,25.8,6.71,Medium,Medium,Medium,Medium
+Mayiladuthurai,Loamy,Rabi (Winter),72.0,25.7,6.42,High,Low,Low,High
+Kallakurichi,Clay,Kharif (Monsoon),451.7,34.0,8.5,Medium,Medium,High,Medium
+Tenkasi,Clay,Zaid (Summer),74.2,33.1,7.16,Low,Low,Medium,Low
+Ramanathapuram,Alluvial,Zaid (Summer),32.0,36.4,7.86,Medium,High,Low,Medium
+Viluppuram,Loamy,Rabi (Winter),92.8,24.7,7.15,High,Low,Medium,High
+Namakkal,Alluvial,Rabi (Winter),93.6,26.6,6.75,Medium,Medium,Low,Medium
+The Nilgiris,Clay,Rabi (Winter),143.2,21.9,7.1,Low,Medium,Medium,Low
+Salem,Loamy,Zaid (Summer),96.9,34.2,6.11,High,Medium,Low,High
+Vellore,Clay,Rabi (Winter),190.0,24.1,7.62,Low,Medium,High,Low
+Tiruppur,Alluvial,Kharif (Monsoon),612.4,30.8,7.62,High,High,Medium,High
+Karur,Clay,Zaid (Summer),24.6,36.4,8.45,Low,Medium,High,Low
+Kanyakumari,Alluvial,Kharif (Monsoon),969.7,27.4,7.95,High,High,Medium,High
+Cuddalore,Sandy,Kharif (Monsoon),785.3,26.9,6.65,Low,Low,Low,Low
+Nagapattinam,Alluvial,Zaid (Summer),99.0,38.5,6.04,High,Medium,Low,High
+Pudukkottai,Alluvial,Zaid (Summer),2.8,33.0,7.2,High,Medium,Medium,High
+Ranipet,Loamy,Rabi (Winter),134.7,27.8,6.07,Medium,Low,Low,Medium
+Coimbatore,Black Soil,Kharif (Monsoon),901.3,31.3,7.33,Medium,Medium,High,Medium
+Kallakurichi,Sandy,Rabi (Winter),80.0,25.1,6.18,Low,Medium,Low,Low
+Dharmapuri,Loamy,Rabi (Winter),164.8,26.4,6.03,Medium,Medium,Medium,Medium
+Tiruppur,Alluvial,Rabi (Winter),91.3,21.6,7.12,High,Medium,Medium,High
+Namakkal,Sandy,Kharif (Monsoon),684.4,25.4,5.61,Low,Low,Medium,Low
+Ariyalur,Black Soil,Zaid (Summer),87.3,32.4,7.44,Low,Medium,High,Low
+Theni,Red Soil,Zaid (Summer),58.5,38.3,6.89,Low,Low,Medium,Low
+Kallakurichi,Loamy,Zaid (Summer),59.6,32.0,6.81,Medium,Medium,Low,Medium
+Dharmapuri,Red Soil,Rabi (Winter),149.5,23.4,6.54,Low,Low,High,Low
+Thoothukudi,Alluvial,Kharif (Monsoon),738.6,33.5,7.08,Medium,Medium,Low,Medium
+Tiruchirappalli,Red Soil,Rabi (Winter),117.7,23.2,6.54,Medium,Low,Medium,Medium
+Dindigul,Clay,Rabi (Winter),139.3,28.0,7.48,Low,Medium,High,Low
+Theni,Black Soil,Zaid (Summer),59.6,33.4,8.25,Low,High,Medium,Low
+Ariyalur,Alluvial,Zaid (Summer),99.1,37.8,7.33,Medium,High,Medium,Medium
+Erode,Loamy,Zaid (Summer),39.3,38.6,6.43,High,Medium,Low,High
+Tenkasi,Loamy,Kharif (Monsoon),519.3,28.5,7.28,High,Low,Low,High
+Dharmapuri,Black Soil,Zaid (Summer),75.2,37.7,7.5,Low,High,High,Low
+Tiruppur,Loamy,Rabi (Winter),175.1,23.4,7.36,High,Medium,Low,High
+Kallakurichi,Clay,Rabi (Winter),112.5,24.9,7.11,Low,Medium,High,Low
+Ramanathapuram,Red Soil,Kharif (Monsoon),812.5,33.1,5.7,Medium,Low,High,Medium
+Salem,Loamy,Zaid (Summer),77.0,40.0,6.8,High,Medium,Low,High
+Sivaganga,Red Soil,Kharif (Monsoon),956.2,29.9,6.03,Low,Low,High,Low
+Ramanathapuram,Sandy,Zaid (Summer),38.3,38.0,5.08,Low,Medium,Medium,Low
+Chennai,Black Soil,Rabi (Winter),65.2,26.1,7.06,Medium,Medium,High,Medium
+Kancheepuram,Red Soil,Zaid (Summer),20.8,37.1,6.54,Low,Low,Medium,Low
+Krishnagiri,Sandy,Rabi (Winter),166.5,20.2,6.89,Medium,Low,Medium,Medium
+Tirunelveli,Red Soil,Zaid (Summer),76.9,39.1,6.41,Medium,Low,High,Medium
+Pudukkottai,Alluvial,Zaid (Summer),37.9,38.2,7.63,High,High,Medium,High
+Tenkasi,Black Soil,Kharif (Monsoon),398.6,31.4,7.58,Low,High,High,Low
+Ramanathapuram,Sandy,Kharif (Monsoon),572.4,34.9,6.48,Low,Low,Medium,Low
+Tirupathur,Loamy,Rabi (Winter),108.5,29.7,6.04,Medium,Low,Medium,Medium
+Ramanathapuram,Clay,Rabi (Winter),85.7,24.1,7.52,Low,Low,High,Low
+Tiruppur,Red Soil,Kharif (Monsoon),314.7,26.9,6.63,Medium,Low,Medium,Medium
+Erode,Sandy,Rabi (Winter),164.8,27.0,5.0,Low,Low,Low,Low
+Coimbatore,Red Soil,Zaid (Summer),1.0,30.2,6.77,Low,Low,Medium,Low
+Dindigul,Alluvial,Kharif (Monsoon),697.3,29.8,7.76,High,High,Medium,High
+Kanyakumari,Sandy,Kharif (Monsoon),637.7,25.1,6.63,Medium,Medium,Low,Medium
+Tiruvannamalai,Clay,Kharif (Monsoon),380.9,34.9,8.09,Low,Medium,High,Low
+Thanjavur,Sandy,Kharif (Monsoon),833.0,33.4,5.31,Low,Low,Low,Low
+Virudhunagar,Red Soil,Kharif (Monsoon),335.7,25.9,5.74,Medium,Low,Medium,Medium
+Perambalur,Loamy,Zaid (Summer),30.4,30.7,7.21,High,Low,Low,High
+Tiruchirappalli,Red Soil,Zaid (Summer),36.6,30.6,5.74,Low,Low,High,Low
+Tiruchirappalli,Black Soil,Rabi (Winter),57.6,21.7,6.91,Low,High,High,Low
+Tenkasi,Black Soil,Kharif (Monsoon),910.4,26.7,7.48,Low,Medium,High,Low
+Thoothukudi,Loamy,Rabi (Winter),193.2,26.5,6.24,High,Low,Low,High
+Dharmapuri,Red Soil,Zaid (Summer),17.6,33.4,6.9,Low,Medium,High,Low
+Vellore,Red Soil,Rabi (Winter),183.8,22.2,5.97,Low,Medium,High,Low
+Cuddalore,Clay,Zaid (Summer),57.0,31.9,7.16,Medium,Low,High,Medium
+Thoothukudi,Red Soil,Rabi (Winter),195.8,26.3,6.28,Low,Low,High,Low
+Nagapattinam,Red Soil,Zaid (Summer),16.3,35.3,6.13,Low,Low,Medium,Low
+Pudukkottai,Red Soil,Zaid (Summer),69.4,35.8,6.18,Low,Low,High,Low
+Mayiladuthurai,Loamy,Rabi (Winter),185.6,26.7,7.08,Medium,Low,Low,Medium
+Theni,Alluvial,Rabi (Winter),190.9,25.1,7.73,Medium,High,Medium,Medium
+Kancheepuram,Sandy,Kharif (Monsoon),736.8,30.6,5.06,Medium,Low,Medium,Medium
+Dharmapuri,Alluvial,Zaid (Summer),26.7,36.4,7.15,High,High,Medium,High
+Pudukkottai,Black Soil,Rabi (Winter),116.0,24.0,7.98,Medium,Medium,High,Medium
+Thiruvarur,Sandy,Zaid (Summer),46.6,36.7,5.05,Low,Medium,Medium,Low
+Tiruchirappalli,Sandy,Rabi (Winter),108.1,25.9,5.28,Low,Low,Medium,Low
+Pudukkottai,Sandy,Kharif (Monsoon),449.7,26.1,5.53,Low,Medium,Medium,Low
+Cuddalore,Sandy,Rabi (Winter),85.5,26.3,5.03,Low,Medium,Low,Low
+Tenkasi,Sandy,Rabi (Winter),153.4,20.3,5.93,Low,Low,Low,Low
+Kanyakumari,Black Soil,Zaid (Summer),28.7,32.8,7.26,Medium,Medium,High,Medium
+Kancheepuram,Red Soil,Kharif (Monsoon),320.6,28.5,5.54,Low,Medium,High,Low
+Perambalur,Red Soil,Rabi (Winter),175.2,26.9,7.0,Medium,Low,High,Medium
+Tirupathur,Clay,Rabi (Winter),79.2,25.5,7.91,Medium,Low,High,Medium
+Ariyalur,Clay,Kharif (Monsoon),434.5,31.4,8.1,Low,Low,High,Low
+Viluppuram,Red Soil,Rabi (Winter),198.7,27.3,6.14,Medium,Low,Medium,Medium
+Namakkal,Red Soil,Zaid (Summer),93.5,36.2,5.63,Low,Medium,Medium,Low
+Thiruvarur,Loamy,Rabi (Winter),70.2,20.3,7.15,High,Low,Low,High
+Karur,Sandy,Zaid (Summer),84.4,39.7,6.44,Low,Medium,Low,Low
+Kancheepuram,Clay,Kharif (Monsoon),526.8,29.7,8.41,Low,Low,High,Low
+Tiruppur,Clay,Kharif (Monsoon),406.0,28.9,8.13,Low,Medium,High,Low
+Erode,Loamy,Zaid (Summer),77.1,33.2,7.42,Medium,Low,Low,Medium
+Dharmapuri,Sandy,Zaid (Summer),27.4,32.6,6.16,Low,Low,Medium,Low
+Perambalur,Loamy,Zaid (Summer),7.1,31.9,7.25,High,Medium,Medium,High
+Sivaganga,Loamy,Zaid (Summer),94.4,31.2,7.39,High,Medium,Medium,High
+Kanyakumari,Clay,Kharif (Monsoon),880.3,33.1,7.89,Medium,Medium,High,Medium
+Thoothukudi,Alluvial,Rabi (Winter),127.4,29.9,6.11,High,Medium,Low,High
+Viluppuram,Black Soil,Zaid (Summer),81.5,39.4,7.41,Low,High,High,Low
+Namakkal,Sandy,Kharif (Monsoon),836.3,33.9,5.02,Low,Medium,Low,Low
+Perambalur,Sandy,Zaid (Summer),38.3,36.5,6.0,Medium,Low,Medium,Medium
+Madurai,Sandy,Zaid (Summer),95.9,30.6,5.49,Low,Low,Low,Low
+Kanyakumari,Loamy,Rabi (Winter),165.7,26.2,6.55,High,Medium,Low,High
+Coimbatore,Black Soil,Rabi (Winter),93.8,22.4,7.96,Low,Medium,High,Low
+Tenkasi,Red Soil,Zaid (Summer),67.3,37.4,6.43,Low,Low,Medium,Low
+Viluppuram,Red Soil,Zaid (Summer),0.4,39.3,6.48,Low,Medium,Medium,Low
+Tiruppur,Alluvial,Zaid (Summer),49.9,37.6,7.76,High,Medium,Low,High
+Kallakurichi,Loamy,Zaid (Summer),91.4,36.9,6.54,High,Medium,Medium,High
+Erode,Black Soil,Kharif (Monsoon),810.0,25.8,7.14,Low,Medium,High,Low
+Ranipet,Alluvial,Rabi (Winter),102.0,26.0,7.4,High,Medium,Low,High
+Karur,Loamy,Zaid (Summer),76.5,34.5,6.91,High,Low,Low,High
+Erode,Black Soil,Rabi (Winter),163.3,22.9,8.31,Low,High,Medium,Low
+Tenkasi,Sandy,Zaid (Summer),43.9,36.5,6.87,Low,Medium,Low,Low
+Ranipet,Clay,Kharif (Monsoon),700.1,25.6,7.56,Medium,Low,High,Medium
+Tiruppur,Sandy,Rabi (Winter),129.0,24.4,5.36,Medium,Medium,Low,Medium
+Chengalpattu,Red Soil,Kharif (Monsoon),926.5,27.9,6.12,Medium,Low,High,Medium
+Tirupathur,Red Soil,Rabi (Winter),160.8,23.8,6.38,Low,Low,Medium,Low
+Cuddalore,Alluvial,Kharif (Monsoon),531.8,26.0,7.94,High,High,Low,High
+Tiruppur,Red Soil,Kharif (Monsoon),307.4,32.7,6.89,Low,Low,Medium,Low
+Chennai,Loamy,Kharif (Monsoon),869.3,31.5,6.45,High,Low,Medium,High
+Vellore,Alluvial,Rabi (Winter),166.2,25.0,7.18,High,Medium,Medium,High
+The Nilgiris,Red Soil,Kharif (Monsoon),695.2,27.2,5.5,Low,Low,Medium,Low
+Chengalpattu,Alluvial,Kharif (Monsoon),727.1,29.9,7.79,High,High,Medium,High
+Pudukkottai,Loamy,Rabi (Winter),133.2,21.8,7.08,High,Low,Low,High
+Kancheepuram,Loamy,Zaid (Summer),13.0,31.8,6.18,Medium,Low,Medium,Medium
+Coimbatore,Loamy,Rabi (Winter),195.7,24.1,6.33,Medium,Low,Medium,Medium
+Tiruvannamalai,Red Soil,Rabi (Winter),170.4,26.6,6.34,Low,Medium,Medium,Low
+Tiruvannamalai,Sandy,Rabi (Winter),169.9,26.9,5.02,Low,Low,Medium,Low
+Perambalur,Clay,Rabi (Winter),183.6,24.4,7.95,Low,Low,High,Low
+Thanjavur,Alluvial,Rabi (Winter),95.3,21.3,6.88,High,Medium,Medium,High
+Vellore,Red Soil,Rabi (Winter),135.1,23.1,6.98,Medium,Low,Medium,Medium
+Erode,Alluvial,Zaid (Summer),73.9,32.5,6.42,High,Medium,Medium,High
+Kancheepuram,Red Soil,Rabi (Winter),102.5,25.1,6.32,Medium,Medium,Medium,Medium
+Ariyalur,Black Soil,Kharif (Monsoon),517.6,32.8,6.72,Low,Medium,Medium,Low
+Cuddalore,Loamy,Kharif (Monsoon),588.4,28.5,7.18,High,Low,Medium,High
+Vellore,Clay,Rabi (Winter),155.9,29.7,7.37,Low,Low,High,Low
+Tirupathur,Black Soil,Rabi (Winter),146.7,21.0,6.94,Low,High,Medium,Low
+Ariyalur,Red Soil,Zaid (Summer),56.2,38.1,6.04,Medium,Low,Medium,Medium
+Dharmapuri,Loamy,Kharif (Monsoon),889.6,33.3,7.01,Medium,Low,Low,Medium
+Virudhunagar,Red Soil,Kharif (Monsoon),563.3,29.6,6.84,Low,Low,High,Low
+Pudukkottai,Black Soil,Kharif (Monsoon),385.5,29.4,8.23,Low,High,High,Low
+Krishnagiri,Clay,Zaid (Summer),53.8,39.2,7.89,Low,Low,High,Low
+Thiruvarur,Loamy,Zaid (Summer),45.1,31.1,6.83,Medium,Low,Low,Medium
+Karur,Clay,Kharif (Monsoon),982.3,28.5,7.25,Low,Low,High,Low
+Cuddalore,Alluvial,Zaid (Summer),11.9,39.4,7.46,Medium,Medium,Low,Medium
+Thoothukudi,Alluvial,Zaid (Summer),42.3,31.5,6.45,High,Medium,Medium,High
+Thanjavur,Black Soil,Zaid (Summer),41.9,39.9,7.45,Low,Medium,High,Low
+Theni,Black Soil,Rabi (Winter),106.1,20.1,8.33,Low,Medium,Medium,Low
+Coimbatore,Red Soil,Kharif (Monsoon),993.1,28.9,6.78,Medium,Low,High,Medium
+Dindigul,Sandy,Kharif (Monsoon),631.9,30.5,6.24,Medium,Low,Medium,Medium
+Ariyalur,Black Soil,Kharif (Monsoon),969.6,27.3,6.5,Low,Medium,High,Low
+The Nilgiris,Clay,Kharif (Monsoon),380.2,31.7,8.45,Low,Low,High,Low
+The Nilgiris,Loamy,Zaid (Summer),88.8,32.0,6.37,Medium,Low,Low,Medium
+Thanjavur,Sandy,Kharif (Monsoon),595.1,30.5,6.61,Low,Low,Low,Low
+Chengalpattu,Clay,Rabi (Winter),159.1,20.1,7.15,Low,Low,High,Low
+Thiruvarur,Red Soil,Rabi (Winter),164.0,22.2,6.16,Low,Medium,Medium,Low
+Salem,Black Soil,Zaid (Summer),74.6,32.7,7.91,Low,High,High,Low
+Viluppuram,Black Soil,Zaid (Summer),57.9,35.7,7.92,Medium,High,High,Medium
+Tiruvannamalai,Red Soil,Zaid (Summer),32.6,34.3,6.06,Low,Low,Medium,Low
+Thanjavur,Red Soil,Zaid (Summer),33.1,35.3,6.34,Medium,Low,High,Medium
+Namakkal,Loamy,Zaid (Summer),53.5,38.8,6.88,Medium,Medium,Medium,Medium
+Tenkasi,Sandy,Kharif (Monsoon),427.0,30.5,6.99,Low,Medium,Low,Low
+Virudhunagar,Red Soil,Zaid (Summer),73.8,39.2,5.77,Low,Low,High,Low
+Kanyakumari,Black Soil,Rabi (Winter),168.6,23.3,7.18,Low,Medium,High,Low
+Virudhunagar,Alluvial,Kharif (Monsoon),548.2,31.8,6.24,High,Medium,Medium,High
+Vellore,Loamy,Kharif (Monsoon),735.9,29.2,6.85,Medium,Medium,Low,Medium
+Tiruchirappalli,Loamy,Zaid (Summer),37.7,32.2,6.2,High,Low,Medium,High
+Kancheepuram,Black Soil,Kharif (Monsoon),619.7,28.2,7.67,Medium,High,High,Medium
+Nagapattinam,Alluvial,Kharif (Monsoon),511.5,30.5,7.77,High,High,Medium,High
+Ramanathapuram,Alluvial,Zaid (Summer),49.5,34.8,7.67,Medium,Medium,Low,Medium
+Theni,Alluvial,Rabi (Winter),174.8,24.8,7.03,Medium,High,Medium,Medium
+Vellore,Clay,Kharif (Monsoon),895.7,29.1,7.27,Medium,Low,High,Medium
+Perambalur,Clay,Zaid (Summer),74.0,36.6,7.18,Low,Low,High,Low
+Thiruvarur,Black Soil,Zaid (Summer),73.3,30.1,8.17,Low,High,High,Low
+Karur,Black Soil,Rabi (Winter),195.6,25.2,7.15,Low,Medium,High,Low
+Karur,Alluvial,Kharif (Monsoon),594.4,33.4,6.95,Medium,Medium,Low,Medium
+Virudhunagar,Black Soil,Zaid (Summer),12.7,30.9,7.84,Medium,Medium,Medium,Medium
+Pudukkottai,Alluvial,Zaid (Summer),40.9,31.9,7.66,Medium,Medium,Medium,Medium
+Kancheepuram,Red Soil,Kharif (Monsoon),816.2,30.2,6.76,Low,Medium,Medium,Low
+Pudukkottai,Alluvial,Kharif (Monsoon),638.5,29.2,6.48,Medium,Medium,Medium,Medium
+Dharmapuri,Black Soil,Rabi (Winter),142.0,26.7,6.52,Medium,Medium,High,Medium
+Tiruvannamalai,Sandy,Kharif (Monsoon),626.3,27.2,6.07,Medium,Medium,Medium,Medium
+Thiruvallur,Loamy,Rabi (Winter),147.3,26.7,7.2,Medium,Low,Medium,Medium
+The Nilgiris,Black Soil,Kharif (Monsoon),673.0,30.2,6.86,Low,High,High,Low
+Dharmapuri,Sandy,Rabi (Winter),91.5,21.8,5.77,Medium,Medium,Low,Medium
+The Nilgiris,Red Soil,Kharif (Monsoon),941.0,30.8,6.94,Low,Low,High,Low
+Tenkasi,Black Soil,Kharif (Monsoon),616.6,31.6,8.46,Medium,High,High,Medium
+Ranipet,Alluvial,Zaid (Summer),59.6,38.2,7.73,High,Medium,Low,High
+Sivaganga,Loamy,Zaid (Summer),80.4,36.5,6.35,High,Medium,Medium,High
+Thoothukudi,Black Soil,Rabi (Winter),158.0,20.9,7.82,Medium,Medium,Medium,Medium
+Thoothukudi,Sandy,Zaid (Summer),51.5,38.2,5.99,Low,Medium,Medium,Low
+Kancheepuram,Clay,Rabi (Winter),143.0,24.9,7.79,Low,Low,Medium,Low
+Tirupathur,Loamy,Rabi (Winter),111.6,20.4,7.06,High,Low,Medium,High
+Chengalpattu,Clay,Kharif (Monsoon),838.0,32.9,7.87,Medium,Medium,High,Medium
+Thanjavur,Clay,Zaid (Summer),64.1,36.6,8.37,Low,Low,High,Low
+Kallakurichi,Loamy,Zaid (Summer),71.0,35.3,7.24,High,Low,Low,High
+Viluppuram,Black Soil,Rabi (Winter),119.9,25.9,8.47,Medium,High,High,Medium
+Tiruvannamalai,Sandy,Zaid (Summer),38.1,32.7,5.47,Low,Low,Low,Low
+Ranipet,Loamy,Kharif (Monsoon),939.8,31.5,7.2,Medium,Low,Medium,Medium
+Thiruvarur,Sandy,Zaid (Summer),86.0,31.9,6.28,Low,Low,Medium,Low
+Perambalur,Clay,Zaid (Summer),64.6,30.2,8.35,Low,Medium,High,Low
+Dindigul,Red Soil,Zaid (Summer),28.1,37.6,5.95,Medium,Low,Medium,Medium
+Chengalpattu,Clay,Zaid (Summer),93.0,30.1,7.18,Low,Low,High,Low
+Tiruppur,Loamy,Kharif (Monsoon),944.7,29.0,7.02,High,Low,Medium,High
+Thiruvarur,Sandy,Rabi (Winter),118.3,28.0,5.01,Low,Medium,Low,Low
+Tenkasi,Sandy,Zaid (Summer),85.0,34.9,6.53,Low,Medium,Medium,Low
+Namakkal,Red Soil,Zaid (Summer),80.1,37.9,6.67,Medium,Low,Medium,Medium
+Krishnagiri,Loamy,Kharif (Monsoon),763.0,29.8,6.76,Medium,Medium,Low,Medium
+Mayiladuthurai,Sandy,Zaid (Summer),94.6,31.9,6.84,Low,Low,Low,Low
+Krishnagiri,Black Soil,Rabi (Winter),171.3,28.5,7.8,Low,High,Medium,Low
+Vellore,Loamy,Kharif (Monsoon),831.2,26.9,6.84,Medium,Low,Low,Medium
+The Nilgiris,Red Soil,Kharif (Monsoon),749.5,29.7,5.6,Medium,Low,High,Medium
+Karur,Alluvial,Kharif (Monsoon),330.3,30.8,6.56,High,High,Low,High
+Virudhunagar,Black Soil,Rabi (Winter),192.0,29.8,7.65,Low,Medium,Medium,Low
+Thanjavur,Loamy,Kharif (Monsoon),824.0,31.0,7.08,Medium,Medium,Medium,Medium
+The Nilgiris,Clay,Rabi (Winter),96.3,20.9,7.3,Low,Medium,High,Low
+Kallakurichi,Black Soil,Rabi (Winter),96.1,25.2,8.28,Medium,High,High,Medium
+Viluppuram,Clay,Kharif (Monsoon),912.4,30.1,7.52,Low,Low,Medium,Low
+Kancheepuram,Alluvial,Zaid (Summer),86.3,38.1,7.31,Medium,Medium,Medium,Medium
+Kallakurichi,Clay,Zaid (Summer),56.4,34.0,8.16,Low,Medium,Medium,Low
+Viluppuram,Red Soil,Rabi (Winter),160.6,21.2,5.76,Medium,Low,Medium,Medium
+Mayiladuthurai,Loamy,Kharif (Monsoon),586.6,26.6,6.22,High,Low,Low,High
+Coimbatore,Alluvial,Rabi (Winter),163.9,26.6,6.96,Medium,High,Low,Medium
+Tirunelveli,Loamy,Rabi (Winter),110.0,24.2,6.25,High,Low,Medium,High
+Dindigul,Black Soil,Zaid (Summer),53.4,34.3,7.82,Low,Medium,High,Low
+Madurai,Red Soil,Kharif (Monsoon),564.8,33.9,6.51,Low,Low,Medium,Low
+Dindigul,Loamy,Rabi (Winter),187.3,23.4,7.38,High,Low,Low,High
+Erode,Loamy,Zaid (Summer),93.9,30.4,6.9,High,Medium,Low,High
+Mayiladuthurai,Clay,Rabi (Winter),87.3,27.5,7.98,Low,Low,Medium,Low
+The Nilgiris,Clay,Zaid (Summer),35.2,38.1,7.99,Low,Low,Medium,Low
+Chennai,Sandy,Kharif (Monsoon),412.9,34.5,6.6,Low,Low,Low,Low
+Thiruvarur,Loamy,Rabi (Winter),72.5,29.7,6.91,Medium,Low,Low,Medium
+Kanyakumari,Red Soil,Kharif (Monsoon),831.2,28.3,6.93,Low,Low,High,Low
+Chennai,Alluvial,Zaid (Summer),0.9,36.2,6.22,Medium,Medium,Medium,Medium
+Krishnagiri,Black Soil,Zaid (Summer),19.8,38.3,7.91,Low,Medium,High,Low
+Thanjavur,Clay,Kharif (Monsoon),335.6,30.8,8.22,Low,Medium,High,Low
+Perambalur,Loamy,Kharif (Monsoon),717.5,29.3,6.64,Medium,Low,Medium,Medium
+Dharmapuri,Black Soil,Kharif (Monsoon),935.9,26.9,8.42,Low,High,High,Low
+Erode,Black Soil,Rabi (Winter),149.2,25.3,6.71,Low,High,High,Low
+Perambalur,Black Soil,Kharif (Monsoon),844.3,34.0,7.26,Low,High,High,Low
+Mayiladuthurai,Black Soil,Rabi (Winter),105.7,23.4,7.38,Low,High,High,Low
+Karur,Sandy,Zaid (Summer),34.1,31.0,5.13,Medium,Low,Low,Medium
+Tenkasi,Black Soil,Zaid (Summer),46.7,31.0,6.54,Low,High,High,Low
+Salem,Clay,Rabi (Winter),193.0,28.6,7.1,Medium,Low,Medium,Medium
+Salem,Red Soil,Kharif (Monsoon),681.7,26.4,6.7,Low,Low,High,Low
+Ariyalur,Alluvial,Kharif (Monsoon),366.1,34.2,7.91,Medium,Medium,Medium,Medium
+Tiruchirappalli,Clay,Rabi (Winter),131.8,27.8,7.92,Low,Medium,High,Low
+Thiruvallur,Red Soil,Zaid (Summer),18.3,37.4,5.5,Low,Low,High,Low
+Kanyakumari,Black Soil,Zaid (Summer),95.9,37.4,7.16,Low,Medium,High,Low
+Theni,Loamy,Kharif (Monsoon),553.7,32.7,6.77,Medium,Low,Medium,Medium
+Cuddalore,Alluvial,Kharif (Monsoon),865.8,28.6,6.8,High,High,Medium,High
+Tiruchirappalli,Red Soil,Rabi (Winter),158.7,21.6,6.81,Low,Medium,Medium,Low
+Tiruvannamalai,Red Soil,Zaid (Summer),31.6,38.0,6.59,Medium,Low,Medium,Medium
+Madurai,Clay,Rabi (Winter),61.2,23.9,8.19,Low,Low,High,Low
+Karur,Alluvial,Zaid (Summer),2.6,36.3,7.35,Medium,High,Low,Medium
+Ranipet,Alluvial,Kharif (Monsoon),564.4,27.5,6.71,High,Medium,Low,High
+Salem,Red Soil,Kharif (Monsoon),695.1,29.2,6.76,Low,Medium,High,Low
+Virudhunagar,Red Soil,Zaid (Summer),3.2,34.4,6.11,Low,Low,Medium,Low
+Thoothukudi,Loamy,Zaid (Summer),92.4,38.5,6.83,Medium,Low,Low,Medium
+Kanyakumari,Loamy,Zaid (Summer),62.5,31.1,6.33,High,Low,Medium,High
+Mayiladuthurai,Loamy,Zaid (Summer),42.9,39.2,7.2,Medium,Low,Low,Medium
+Cuddalore,Sandy,Zaid (Summer),14.9,39.7,6.66,Low,Low,Low,Low
+Theni,Black Soil,Rabi (Winter),188.5,28.9,7.7,Medium,Medium,High,Medium
+Erode,Black Soil,Rabi (Winter),189.3,29.4,8.23,Low,Medium,High,Low
+Pudukkottai,Sandy,Zaid (Summer),89.1,33.9,6.86,Low,Medium,Low,Low
+Krishnagiri,Red Soil,Zaid (Summer),36.5,34.8,5.99,Low,Low,Medium,Low
+Nagapattinam,Sandy,Kharif (Monsoon),309.4,32.1,5.12,Medium,Medium,Low,Medium
+Chengalpattu,Sandy,Kharif (Monsoon),700.1,29.6,6.46,Low,Medium,Low,Low
+Virudhunagar,Clay,Rabi (Winter),107.2,24.9,7.21,Low,Medium,High,Low
+Vellore,Sandy,Zaid (Summer),73.9,37.5,6.69,Medium,Medium,Medium,Medium
+Viluppuram,Red Soil,Kharif (Monsoon),931.5,28.2,5.78,Low,Low,Medium,Low
+Chengalpattu,Red Soil,Zaid (Summer),63.3,35.7,6.42,Low,Medium,Medium,Low
+Namakkal,Black Soil,Zaid (Summer),27.6,33.8,7.94,Medium,Medium,Medium,Medium
+Chengalpattu,Red Soil,Zaid (Summer),11.9,32.6,6.04,Medium,Medium,High,Medium
+Viluppuram,Loamy,Rabi (Winter),166.1,22.6,6.75,High,Low,Medium,High
+Viluppuram,Sandy,Rabi (Winter),153.4,21.7,5.27,Medium,Medium,Low,Medium
+Thiruvarur,Loamy,Zaid (Summer),38.0,38.7,6.15,High,Medium,Medium,High
+Dindigul,Black Soil,Rabi (Winter),82.1,27.0,7.51,Low,Medium,High,Low
+Tiruppur,Sandy,Rabi (Winter),164.4,25.5,5.63,Low,Medium,Low,Low
+Thanjavur,Clay,Rabi (Winter),129.5,24.2,7.1,Medium,Low,High,Medium
+Virudhunagar,Loamy,Zaid (Summer),82.8,39.2,6.67,High,Low,Low,High
+Sivaganga,Black Soil,Rabi (Winter),77.6,25.8,7.57,Low,Medium,High,Low
+Sivaganga,Sandy,Zaid (Summer),89.6,38.9,6.25,Low,Medium,Low,Low
+Tenkasi,Alluvial,Kharif (Monsoon),850.7,25.0,6.09,Medium,Medium,Low,Medium
